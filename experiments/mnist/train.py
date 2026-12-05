@@ -11,9 +11,10 @@ from torch.utils.data import DataLoader, TensorDataset
 
 from common.adam_hd import AdamHD
 from common.log import Log
-from experiments.mnist.optim import AdamWHD
+from experiments.mnist.optim import AdamHDM, AdamWHD
 
-METHODS = ("adam", "adam-hd", "adamw", "adamw-hd")
+METHODS = ("adam", "adam-hd", "adamw", "adamw-hd", "adam-hdm", "adamw-hdm")
+BETA = {"adam-hd": 1e-7, "adamw-hd": 1e-7, "adam-hdm": .02, "adamw-hdm": .02}
 
 
 def dataset(root, train):
@@ -38,11 +39,14 @@ def dataset(root, train):
 def optimizer(model, method):
     kwargs = dict(lr=.001, weight_decay=.0001)
     cls = {"adam": torch.optim.Adam, "adam-hd": AdamHD,
-           "adamw": torch.optim.AdamW, "adamw-hd": AdamWHD}[method]
+           "adamw": torch.optim.AdamW, "adamw-hd": AdamWHD,
+           "adam-hdm": AdamHDM, "adamw-hdm": AdamWHD}[method]
     if method == "adam-hd":
-        kwargs["hypergrad_lr"] = 1e-7
+        kwargs["hypergrad_lr"] = BETA[method]
     if method == "adamw-hd":
-        kwargs["beta"] = 1e-7
+        kwargs["beta"] = BETA[method]
+    if method.endswith("-hdm"):
+        kwargs.update(beta=BETA[method], mode="multiplicative")
     if method in ("adam", "adamw"):
         kwargs["foreach"] = False
     return cls(model.parameters(), **kwargs)
@@ -111,7 +115,7 @@ def main():
     if a.epochs < 1:
         p.error("--epochs must be positive")
     log = Log(a.output, dict(vars(a), seed=1, lr=.001, batch_size=128,
-                             weight_decay=.0001, beta=1e-7 if a.method.endswith("-hd") else 0,
+                             weight_decay=.0001, beta=BETA.get(a.method, 0),
                              architecture=[784, 1000, 1000, 10], torch_version=torch.__version__))
     try:
         train(a, log)

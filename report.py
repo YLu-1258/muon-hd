@@ -10,6 +10,11 @@ def runs(root):
     return json.loads((root / "suite.json").read_text())
 
 
+def run_paths(root, suite):
+    return {**{name: Path(path) for name, path in suite.get("references", {}).items()},
+            **{name: root / name for name in suite["jobs"]}}
+
+
 def metrics(path):
     if not path.exists():
         return []
@@ -26,8 +31,11 @@ def plot(root):
     suite = runs(root)
     fields = ("train_loss", "validation_loss", "rates")
     fig, axes = plt.subplots(1, 3, figsize=(18, 5), layout="constrained")
-    for name in suite["jobs"]:
-        rows = metrics(root / name / "metrics.jsonl")
+    beta_job = next((args for name, args in suite["jobs"].items() if name.startswith("beta-")), None)
+    reference_lr = float(beta_job[beta_job.index("--lr") + 1]) if beta_job else None
+    for name, path in run_paths(root, suite).items():
+        rows = metrics(path / "metrics.jsonl")
+        style = dict(linestyle="--", zorder=5, marker="o", markevery=10, markersize=3) if name.startswith("Fixed (") else {}
         for axis, field in zip(axes, fields):
             key = "epoch_train_loss" if field == "train_loss" and suite["suite"] == "mnist" else field
             points = [(r["step"], r[key]) for r in rows if key in r]
@@ -35,16 +43,21 @@ def plot(root):
                 continue
             x, y = zip(*points)
             if field == "rates":
-                line, = axis.plot(x, [statistics.mean(v.values()) for v in y], label=name)
-                if len(y[0]) > 1:
+                values = [statistics.mean(v.values()) for v in y]
+                if reference_lr is not None:
+                    values = [100 * (v / reference_lr - 1) for v in values]
+                line, = axis.plot(x, values, label=name, **style)
+                if len(y[0]) > 1 and reference_lr is None:
                     axis.fill_between(x, [min(v.values()) for v in y], [max(v.values()) for v in y],
                                       color=line.get_color(), alpha=.12)
             else:
-                axis.plot(x, y, label=name)
+                axis.plot(x, y, label=name, **style)
     for axis, title in zip(axes, ["Training cross-entropy", "Validation cross-entropy", "Learning rate"]):
         axis.set(title=title, xlabel="Optimizer step")
         axis.grid(alpha=.2)
-    if axes[-1].has_data():
+    if reference_lr is not None:
+        axes[-1].set_title(f"LR relative to {reference_lr:g} (%)")
+    elif axes[-1].has_data():
         axes[-1].set_yscale("symlog", linthresh=1e-4)
     if axes[0].has_data():
         axes[0].legend(fontsize=7, ncol=2)
@@ -56,15 +69,15 @@ def display(root):
     print(root)
     print(f"{'Run':<24} {'State':<11} {'Step':>7} {'Train CE':>10} {'Val CE':>10} {'Mean LR':>11}")
     colors = dict(complete=32, running=36, failed=31, starting=33)
-    for name in runs(root)["jobs"]:
-        status = root / name / "status.json"
+    for name, path in run_paths(root, runs(root)).items():
+        status = path / "status.json"
         output = root / "logs" / f"{name}.log"
         state = json.loads(status.read_text())["state"] if status.exists() else (
             "starting" if output.exists() else "queued"
         )
         if (root / "logs" / f"{name}.failed").exists():
             state = "failed"
-        rows = metrics(root / name / "metrics.jsonl")
+        rows = metrics(path / "metrics.jsonl")
         row = rows[-1] if rows else {}
         val = next((r["validation_loss"] for r in reversed(rows) if "validation_loss" in r), None)
         lr = statistics.mean(row["rates"].values()) if rows else None

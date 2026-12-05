@@ -1,0 +1,34 @@
+{
+  "suite": "mnist",
+  "jobs": {
+    "adam": [
+      "--method",
+      "adam"
+    ],
+    "adam-hd": [
+      "--method",
+      "adam-hd"
+    ],
+    "adamw": [
+      "--method",
+      "adamw"
+    ],
+    "adamw-hd": [
+      "--method",
+      "adamw-hd"
+    ],
+    "adam-hdm": [
+      "--method",
+      "adam-hdm"
+    ],
+    "adamw-hdm": [
+      "--method",
+      "adamw-hdm"
+    ]
+  },
+  "extra": [],
+  "job_extra": {
+    "adam-hdm": [],
+    "adamw-hdm": []
+  }
+}

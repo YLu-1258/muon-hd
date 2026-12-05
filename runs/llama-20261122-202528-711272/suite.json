@@ -1,0 +1,96 @@
+{
+  "suite": "llama",
+  "jobs": {
+    "fixed-0.002": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.002"
+    ],
+    "additive-0.002": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.002"
+    ],
+    "multiplicative-0.002": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.002"
+    ],
+    "fixed-0.006": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.006"
+    ],
+    "additive-0.006": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.006"
+    ],
+    "multiplicative-0.006": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.006"
+    ],
+    "fixed-0.02": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.02"
+    ],
+    "additive-0.02": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.02"
+    ],
+    "multiplicative-0.02": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.02"
+    ],
+    "fixed-0.06": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.06"
+    ],
+    "additive-0.06": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.06"
+    ],
+    "multiplicative-0.06": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.06"
+    ],
+    "fixed-0.2": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.2"
+    ],
+    "additive-0.2": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.2"
+    ],
+    "multiplicative-0.2": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.2"
+    ]
+  },
+  "extra": []
+}

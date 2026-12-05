@@ -20,6 +20,25 @@ PY=/data/alexl/miniconda3/env/muonp/bin/python
 "$PY" run.py llama --gpus 1 2 3 4
 ```
 
+To run just the two multiplicative MNIST variants on a free GPU:
+
+```bash
+"$PY" run.py mnist --gpus 4 --mnist-methods adam-hdm adamw-hdm
+```
+
+Both use the normalized multiplicative rule with beta 0.02, an initial rate of
+0.001, and the same 100-epoch MNIST setup. Adam-HDM uses coupled L2 decay and
+AdamW-HDM uses decoupled decay. The launcher creates a fresh results directory by default.
+To include the new jobs in an existing MNIST dashboard and comparison plot, use:
+
+```bash
+"$PY" run.py mnist --gpus 4 --mnist-methods adam-hdm adamw-hdm \
+  --append --output runs/<existing-mnist-directory>
+```
+
+The launcher starts only the named new jobs and rejects names already in the suite.
+Wait for GPU 4 to become free before using it again.
+
 Run either suite independently. The launcher prints an absolute run path and a monitor command. Open the monitor in another terminal from the repo root.
 
 ```bash
@@ -31,6 +50,17 @@ Each suite writes `comparison.png` after its jobs finish. Use `"$PY" -m report /
 `--modes fixed`, `--modes additive`, and `--modes multiplicative` select individual sweeps. `--rates` takes exactly five distinct values. Put shared training overrides last, for example `--train-args --steps 120 --eval-every 10 --microbatch 1`. Use `--train-args --granularity matrix` for separate adaptive rates per eligible weight matrix. The default is one shared Muon rate. Every actual rate is recorded, and the plot shows the matrix mean and min–max range when applicable.
 
 `run.py mnist --smoke` and `run.py llama --smoke` exercise the full launcher and plotting paths using synthetic CPU data without model or dataset downloads.
+
+## Multiplicative beta ablation
+
+```bash
+"$PY" run.py llama --gpus 5 6 7 --initial-lr 0.002 --betas 0.1 0.2 0.5 \
+  --reference-suite runs/llama-20261122-202528-711272
+```
+
+The new suite trains only the requested betas. The dashboard and PNG reuse the
+completed fixed and beta 0.02 results at the same initial rate. New jobs inherit
+the reference training settings, and the plot shows the percentage change in LR.
 
 ## Experimental settings
 
