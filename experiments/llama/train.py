@@ -1,6 +1,7 @@
 import argparse
 import contextlib
 import math
+import time
 
 import torch
 from torch import nn
@@ -9,6 +10,13 @@ from torch.nn.functional import cross_entropy
 from common.log import Log
 from experiments.llama import data
 from experiments.llama.optim import Muon
+
+GEMMA = {
+    "google/gemma-3-270m-it": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+    "google/gemma-3-1b-it": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+}
+LLAMA = "meta-llama/Llama-3.2-1B"
+LLAMA_REVISION = "4e20de362430cd3b72f300e6b0f18e50e7166e08"
 
 
 class TinyLM(nn.Module):
@@ -31,9 +39,22 @@ class TinyLM(nn.Module):
         return self.head
 
 
+def gemma_loss(model, input_ids, attention_mask, labels):
+    # Project only supervised positions through Gemma's large vocabulary head.
+    hidden = model.model(input_ids=input_ids, attention_mask=attention_mask, use_cache=False).last_hidden_state
+    targets = labels[:, 1:]
+    supervised = targets != -100
+    logits = model.lm_head(hidden[:, :-1][supervised])
+    cap = model.config.final_logit_softcapping
+    if cap is not None:
+        logits = torch.tanh(logits / cap) * cap
+    return cross_entropy(logits.float(), targets[supervised])
+
+
 def loss_pass(model, rows, a, pad, backward=False):
     counts = [sum(token != -100 for token in row["labels"][1:]) for row in rows]
     total = sum(counts)
+    is_gemma = getattr(getattr(model, "config", None), "model_type", None) == "gemma3_text"
     losses = []
     for start in range(0, len(rows), a.microbatch):
         end = start + a.microbatch
@@ -41,7 +62,8 @@ def loss_pass(model, rows, a, pad, backward=False):
         autocast = (torch.autocast("cuda", dtype=torch.bfloat16)
                     if a.device.startswith("cuda") else contextlib.nullcontext())
         with autocast:
-            loss = model(**batch).loss * (sum(counts[start:end]) / total)
+            batch_loss = gemma_loss(model, **batch) if is_gemma else model(**batch).loss
+            loss = batch_loss * (sum(counts[start:end]) / total)
         if backward:
             loss.backward()
         losses.append(loss.detach())
@@ -61,12 +83,13 @@ def train(a, log):
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
         tokenizer = AutoTokenizer.from_pretrained(a.model, revision=a.model_revision)
-        pad = tokenizer.eos_token_id
+        pad = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id
         model = AutoModelForCausalLM.from_pretrained(
             a.model, revision=a.model_revision, dtype=torch.float32, attn_implementation="sdpa"
         )
         model.config.use_cache = False
-        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+        if not a.no_gradient_checkpointing:
+            model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
 
     model.to(a.device)
     excluded = {id(model.get_input_embeddings().weight), id(model.get_output_embeddings().weight)}
@@ -87,17 +110,23 @@ def train(a, log):
         return loss_pass(model, rows["validation"], a, pad)
 
     log.record(step=0, validation_loss=validate(), rates=opt.rates())
+    update_seconds = 0.0
     for step in range(1, a.steps + 1):
+        start = time.monotonic()
         model.train()
         model.zero_grad(set_to_none=True)
         train_loss = loss_pass(model, data.sample(rows["train"], a.batch_size, generator), a, pad, True)
         opt.step()
         fallback.step()
-        row = dict(step=step, train_loss=train_loss, rates=opt.rates())
+        if a.device.startswith("cuda"):
+            torch.cuda.synchronize(a.device)
+        update_seconds += time.monotonic() - start
+        row = dict(step=step, train_loss=train_loss, rates=opt.rates(), update_seconds=update_seconds)
         if step % a.eval_every == 0 or step == a.steps:
             row["validation_loss"] = validate()
-            if a.save_best:
+            if a.save_best and row["validation_loss"] < log.best:
                 log.checkpoint(model, row["validation_loss"])
+                log.write("best.json", {"step": step, "validation_loss": log.best})
         log.record(**row)
 
 
@@ -117,15 +146,24 @@ def main():
     p.add_argument("--split-seed", type=int, default=42)
     p.add_argument("--val-size", type=int, default=256)
     p.add_argument("--max-length", type=int, default=1024)
-    p.add_argument("--model", default="meta-llama/Llama-3.2-1B")
-    p.add_argument("--model-revision", default="4e20de362430cd3b72f300e6b0f18e50e7166e08")
-    p.add_argument("--dataset-revision", default="main")
+    p.add_argument("--model", default=LLAMA)
+    p.add_argument("--model-revision")
+    p.add_argument("--task", choices=data.TRAIN_TASKS, default="gsm8k")
+    p.add_argument("--dataset-revision")
+    p.add_argument("--train-size", type=int, help="Cap the seeded training pool after splitting")
     p.add_argument("--device", default="cuda")
     p.add_argument("--save-best", action="store_true")
+    p.add_argument("--no-gradient-checkpointing", action="store_true")
     p.add_argument("--smoke", action="store_true")
     a = p.parse_args()
-    if min(a.steps, a.eval_every, a.batch_size, a.microbatch) < 1:
-        p.error("step counts and batch sizes must be positive")
+    if min(a.steps, a.eval_every, a.batch_size, a.microbatch, a.val_size, a.max_length) < 1:
+        p.error("step counts, batch sizes, validation size and context length must be positive")
+    if a.train_size is not None and a.train_size < 1:
+        p.error("--train-size must be positive")
+    if a.model_revision is None:
+        a.model_revision = LLAMA_REVISION if a.model == LLAMA else GEMMA.get(a.model, "main")
+    if a.dataset_revision is None:
+        a.dataset_revision = "main" if a.model == LLAMA and a.task == "gsm8k" else data.REVISIONS[a.task]
     if a.beta is None:
         a.beta = {"fixed": 0, "additive": .001, "multiplicative": .02}[a.mode]
     log = Log(a.output, dict(vars(a), ns_steps=5, muon_momentum=.95, warmup_steps=0,

@@ -66,28 +66,37 @@ def reference_jobs(root, lr):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("suite", choices=["mnist", "llama"])
+    p.add_argument("suite", choices=["mnist", "llama", "gemma"])
     p.add_argument("--output", type=Path)
     p.add_argument("--append", action="store_true", help="Add new jobs to an existing --output suite")
     p.add_argument("--gpus", nargs="+", default=["0"])
-    p.add_argument("--rates", nargs=5, type=float, default=RATES)
+    p.add_argument("--rates", nargs="+", type=float, default=RATES)
+    p.add_argument("--hd-starts", nargs="+", type=float, help="Starting rates for the Gemma HD comparison")
+    p.add_argument("--hd-beta", type=float, help="Gemma's multiplicative HD beta")
     p.add_argument("--betas", nargs="+", type=float, help="Sweep multiplicative HD beta")
     p.add_argument("--fixed-control-lr", type=float, help="Add a fixed-LR control to a beta sweep")
     p.add_argument("--initial-lr", type=float, default=.002, help="Shared starting LR for --betas")
     p.add_argument("--reference-suite", type=Path, help="Reuse finished fixed and beta=0.02 runs")
-    p.add_argument("--modes", nargs="+", choices=MODES, default=MODES)
+    p.add_argument("--modes", nargs="+", choices=MODES)
     p.add_argument("--mnist-methods", nargs="+",
                    choices=["adam", "adam-hd", "adamw", "adamw-hd", "adam-hdm", "adamw-hdm"],
                    default=["adam", "adam-hd", "adamw", "adamw-hd"])
     p.add_argument("--smoke", action="store_true")
     p.add_argument("--train-args", nargs=argparse.REMAINDER, default=[])
     a = p.parse_args()
+    a.modes = a.modes or (["fixed", "multiplicative"] if a.suite == "gemma" else MODES)
     if a.append and a.output is None:
         p.error("--append requires --output pointing to an existing suite")
     if len(set(a.gpus)) != len(a.gpus):
         p.error("--gpus must list distinct devices")
-    if len(set(a.rates)) != 5 or len(set(a.modes)) != len(a.modes):
-        p.error("Rates and modes must be distinct")
+    if (any(not math.isfinite(lr) or lr <= 0 for lr in a.rates)
+            or len({f"{lr:g}" for lr in a.rates}) != len(a.rates) or len(set(a.modes)) != len(a.modes)):
+        p.error("Rates must be finite and positive, and rates and modes must be distinct")
+    if a.hd_starts is not None and (a.suite != "gemma" or "multiplicative" not in a.modes
+            or not set(a.hd_starts) <= set(a.rates) or len(set(a.hd_starts)) != len(a.hd_starts)):
+        p.error("--hd-starts requires Gemma multiplicative HD and distinct values from --rates")
+    if a.hd_beta is not None and (a.suite != "gemma" or "multiplicative" not in a.modes or not 0 < a.hd_beta < 1):
+        p.error("--hd-beta requires Gemma multiplicative HD and a beta between 0 and 1")
     if a.fixed_control_lr is not None:
         if not a.betas or not math.isfinite(a.fixed_control_lr) or a.fixed_control_lr <= 0:
             p.error("--fixed-control-lr requires --betas and a finite positive rate")
@@ -114,8 +123,15 @@ def main():
         jobs = {m: ["--method", m] for m in a.mnist_methods}
         smoke = ["--epochs", "1"]
     else:
-        jobs = {f"{mode}-{lr:g}": ["--mode", mode, "--lr", str(lr)]
-                for lr in a.rates for mode in a.modes}
+        jobs = {
+            f"{mode}-{lr:g}": ["--mode", mode, "--lr", str(lr)]
+            for lr in a.rates for mode in a.modes
+            if mode != "multiplicative" or a.hd_starts is None or lr in a.hd_starts
+        }
+        if a.hd_beta is not None:
+            for name, args in jobs.items():
+                if name.startswith("multiplicative-"):
+                    args.extend(["--beta", str(a.hd_beta)])
         smoke = ["--steps", "3", "--eval-every", "1", "--batch-size", "4"]
 
     if a.betas:
@@ -125,7 +141,8 @@ def main():
             rate = str(a.fixed_control_lr)
             jobs[f"Fixed (LR={rate})"] = ["--mode", "fixed", "--lr", rate]
 
-    extra = (["--smoke", "--device", "cpu", *smoke] if a.smoke else []) + reference_args + a.train_args
+    model_args = ["--model", "google/gemma-3-1b-it"] if a.suite == "gemma" else []
+    extra = model_args + (["--smoke", "--device", "cpu", *smoke] if a.smoke else []) + reference_args + a.train_args
     prefix = "llama-beta" if a.betas else a.suite
     root = (a.output or Path(f"runs/{prefix}-{datetime.now():%Y%m%d-%H%M%S-%f}")).resolve()
     try:
@@ -152,7 +169,8 @@ def main():
                 if gpu in active or not pending:
                     continue
                 name = pending.popleft()
-                cmd = [sys.executable, "-m", f"experiments.{a.suite}.train",
+                module = "experiments.mnist.train" if a.suite == "mnist" else "experiments.llama.train"
+                cmd = [sys.executable, "-m", module,
                        *extra, *jobs[name], "--output", str(root / name)]
                 with (root / "logs" / f"{name}.log").open("w") as log:
                     proc = subprocess.Popen(cmd, env=dict(os.environ, CUDA_VISIBLE_DEVICES=gpu),

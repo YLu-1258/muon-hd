@@ -47,7 +47,7 @@ Run either suite independently. The launcher prints an absolute run path and a m
 
 Each suite writes `comparison.png` after its jobs finish. Use `"$PY" -m report /absolute/path/to/run --plot` to regenerate it. Each job writes `config.json`, `metrics.jsonl`, and a status file. Training logs are under `logs/`. Llama's optional `--save-best` saves one full model state dict per job by lowest post-update development loss. Enable it via `--train-args --save-best`.
 
-`--modes fixed`, `--modes additive`, and `--modes multiplicative` select individual sweeps. `--rates` takes exactly five distinct values. Put shared training overrides last, for example `--train-args --steps 120 --eval-every 10 --microbatch 1`. Use `--train-args --granularity matrix` for separate adaptive rates per eligible weight matrix. The default is one shared Muon rate. Every actual rate is recorded, and the plot shows the matrix mean and min–max range when applicable.
+`--modes fixed`, `--modes additive`, and `--modes multiplicative` select individual sweeps. `--rates` takes distinct positive values. Put shared training overrides last, for example `--train-args --steps 120 --eval-every 10 --microbatch 1`. Use `--train-args --granularity matrix` for separate adaptive rates per eligible weight matrix. The default is one shared Muon rate. Every actual rate is recorded, and the plot shows the matrix mean and min–max range when applicable.
 
 `run.py mnist --smoke` and `run.py llama --smoke` exercise the full launcher and plotting paths using synthetic CPU data without model or dataset downloads.
 
@@ -73,3 +73,42 @@ The default Muon rates are **0.002, 0.006, 0.02, 0.06, 0.2**, a screening grid a
 Let `D_prev` be the previous Muon direction after Newton–Schulz and shape scaling, and `g` the current training gradient. For a weight update `W -= lr * D`, the estimated hypergradient is `-dot(g, D_prev)`. Additive HD uses `lr += beta * dot(g, D_prev)`, with a starting beta of 0.001. Multiplicative HD uses `lr *= 1 + beta * cosine(g, D_prev)`, with beta 0.02. Global cosine uses the concatenated gradient and direction across all eligible matrices. The first step uses the initial rate. Later steps reuse the normal training backward pass. Additive HD can produce negative rates, which are recorded directly.
 
 The upstream source revisions are recorded in `vendor/sources.json`. The Baydin repo is the authors' PyTorch reimplementation of their original LuaTorch experiments. See the [paper](https://arxiv.org/abs/1703.04782), [authors' code](https://github.com/gbaydin/hypergradient-descent), and [upstream Muon](https://github.com/KellerJordan/Muon).
+
+## Gemma learning-rate comparison
+
+The `gemma` suite defaults to `google/gemma-3-1b-it`. Set `--model google/gemma-3-270m-it` after `--train-args` for a faster pilot. The two model revisions and benchmark dataset revisions are pinned in the code. Hugging Face requires accepting Google's Gemma terms for access to the official weights.
+
+See [RESULTS.md](RESULTS.md) for the completed sweeps and benchmark scores.
+
+```bash
+python run.py gemma --gpus 0 --output runs/gemma-1b-gsm8k \
+  --rates 0.00003 0.0001 0.0003 0.001 0.003 \
+  --hd-starts 0.0003 0.001 --hd-beta 0.5 \
+  --train-args --steps 40 --eval-every 5 --batch-size 8 --microbatch 1 \
+    --val-size 64 --train-size 1536 --max-length 512 --no-gradient-checkpointing --save-best
+python -m experiments.llama.compare runs/gemma-1b-gsm8k
+```
+
+The fixed and multiplicative HD runs use identical initial weights, example sampling, development examples, and fixed AdamW settings. Gemma uses its chat template and supervises the complete assistant response. Examples that exceed the training context are counted in `split.json`. `best.json` records the step of the lowest post-update development loss if `--save-best` is set.
+
+The cost report measures the updates and synchronized training time to get within 1% of the best post-update fixed-rate development loss. It reports each HD starting rate and also charges both runs for an HD portfolio. For either portfolio, the cost to target assumes all candidates get equal budget at each validation point. The report includes the full exhaustive cost and each run's initial, best, and terminal scores. `run_seconds` includes validation, loading, and any checkpoint writes after the training log starts. `update_seconds` includes forward, backward, and optimizer updates.
+
+## Benchmarks
+
+```bash
+python -m experiments.llama.evaluate --output runs/gemma-1b-base-eval --limit 256 --batch-size 16
+python -m experiments.llama.evaluate --checkpoint runs/gemma-1b-gsm8k/<job> \
+  --output runs/gemma-1b-selected-eval --limit 256 --batch-size 16
+```
+
+Choose checkpoints using development loss before scoring the test questions. Remove `--limit` for full test splits. `--tasks` accepts `gsm8k`, `math`, `mmlu`, `race`, `aime24`, and `aime25`.
+
+| Task | Data used for fine-tuning and development | Held-out scoring |
+| --- | --- | --- |
+| GSM8K | Seeded split of GSM8K Main train | Greedy generation and numeric accuracy, with a last-number fallback reported separately |
+| MATH | Seeded split of the combined seven training subjects | Greedy generation and Math-Verify equivalence |
+| MMLU | Auxiliary train and official validation | Zero-shot accuracy over the four answer-letter logits |
+| RACE | Official `all` train and validation | Zero-shot accuracy over the four answer-letter logits |
+| AIME | Evaluation only | Exact integer accuracy on all 30 questions per year for 2024 and 2025 |
+
+Pass `--task math`, `--task mmlu`, or `--task race` after `--train-args` for in-domain experiments. Use a context that accommodates the longer passages and solutions. The evaluator writes per-question predictions and a summary recording the test split, dataset revision, example counts, and parsed-answer counts. The zero-shot prompts and decoding limit define these scores.
