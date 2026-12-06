@@ -8,11 +8,70 @@ import subprocess
 import sys
 import time
 from collections import deque
+from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 
 RATES = [.002, .006, .02, .06, .2]
 MODES = ["fixed", "additive", "multiplicative"]
+
+
+@dataclass
+class Job:
+    name: str
+    command: list[str]
+    log: Path
+
+
+def execute_jobs(jobs, gpus):
+    """Schedule at most one subprocess on each listed device."""
+    pending = deque(jobs)
+    active = {}
+    failed = []
+    try:
+        while pending or active:
+            for gpu, (job, proc) in list(active.items()):
+                code = proc.poll()
+                if code is not None:
+                    if code:
+                        failed.append(job.name)
+                        job.log.with_suffix(".failed").write_text(str(code))
+                    print(f"{job.name}: {'failed' if code else 'complete'}", flush=True)
+                    del active[gpu]
+            for gpu in gpus:
+                if gpu in active or not pending:
+                    continue
+                job = pending.popleft()
+                with job.log.open("w") as log:
+                    proc = subprocess.Popen(job.command, env=dict(os.environ, CUDA_VISIBLE_DEVICES=gpu),
+                                            stdout=log, stderr=subprocess.STDOUT)
+                active[gpu] = (job, proc)
+            if active:
+                time.sleep(.25)
+    finally:
+        for _, proc in active.values():
+            proc.terminate()
+        for _, proc in active.values():
+            proc.wait()
+    return failed
+
+
+def lr_jobs(rates, modes, hd_starts=None, hd_beta=None):
+    jobs = {
+        f"{mode}-{lr:g}": ["--mode", mode, "--lr", str(lr)]
+        for lr in rates for mode in modes
+        if mode != "multiplicative" or hd_starts is None or lr in hd_starts
+    }
+    if hd_beta is not None:
+        for name, args in jobs.items():
+            if name.startswith("multiplicative-"):
+                args.extend(["--beta", str(hd_beta)])
+    return jobs
+
+
+def beta_jobs(initial_lr, betas):
+    return {f"beta-{beta}": ["--mode", "multiplicative", "--lr", str(initial_lr), "--beta", str(beta)]
+            for beta in betas}
 
 
 def register_jobs(root, suite, jobs, extra, append, references):
@@ -43,12 +102,16 @@ def register_jobs(root, suite, jobs, extra, append, references):
         tmp.replace(manifest)
 
 
-def reference_jobs(root, lr):
+def reference_jobs(root, lr, suite):
+    if json.loads((root / "suite.json").read_text())["suite"] != suite:
+        raise ValueError(f"Reference runs must come from a {suite} suite")
     references = {"Fixed (beta=0)": root / f"fixed-{lr:g}",
                   "Multiplicative beta=0.02": root / f"multiplicative-{lr:g}"}
     keys = ("steps", "eval_every", "batch_size", "microbatch", "aux_lr", "seed",
             "split_seed", "val_size", "max_length", "model", "model_revision",
             "dataset_revision", "device", "granularity")
+    optional = {"task": "gsm8k", "prompt_format": "auto", "train_size": None,
+                "no_gradient_checkpointing": False, "save_best": False, "checkpoint_dtype": "float32"}
     settings = []
     for (name, path), (mode, beta) in zip(references.items(), (("fixed", 0), ("multiplicative", .02))):
         config = json.loads((path / "config.json").read_text())
@@ -56,11 +119,17 @@ def reference_jobs(root, lr):
         if (status["state"] != "complete" or config["mode"] != mode
                 or config["lr"] != lr or config["beta"] != beta or config["smoke"]):
             raise ValueError(f"{name} is not a completed matching reference: {path}")
-        settings.append({key: config[key] for key in keys})
+        settings.append({**{key: config[key] for key in keys},
+                         **{key: config.get(key, default) for key, default in optional.items()}})
     if settings[0] != settings[1]:
         raise ValueError("The two reference runs have different training settings")
-    args = [token for key, value in settings[0].items()
-            for token in ("--" + key.replace("_", "-"), str(value))]
+    args = []
+    for key, value in settings[0].items():
+        flag = "--" + key.replace("_", "-")
+        if value is True:
+            args.append(flag)
+        elif value is not None and value is not False:
+            args.extend([flag, str(value)])
     return {name: str(path) for name, path in references.items()}, args
 
 
@@ -106,8 +175,8 @@ def main():
     if a.reference_suite and (not a.betas or a.smoke or a.train_args):
         p.error("--reference-suite requires --betas and uses the reference training settings")
     if a.betas:
-        if a.suite != "llama":
-            p.error("--betas requires the llama suite")
+        if a.suite == "mnist":
+            p.error("--betas requires the llama or gemma suite")
         if (not math.isfinite(a.initial_lr) or a.initial_lr <= 0
                 or any(not 0 < beta < 1 for beta in a.betas)
                 or len(set(a.betas)) != len(a.betas)):
@@ -116,34 +185,25 @@ def main():
             if .02 in a.betas:
                 p.error("The reference suite already supplies beta=0.02")
             try:
-                references, reference_args = reference_jobs(a.reference_suite.resolve(), a.initial_lr)
+                references, reference_args = reference_jobs(a.reference_suite.resolve(), a.initial_lr, a.suite)
             except (ValueError, KeyError, OSError) as error:
                 p.error(str(error))
     if a.suite == "mnist":
         jobs = {m: ["--method", m] for m in a.mnist_methods}
         smoke = ["--epochs", "1"]
     else:
-        jobs = {
-            f"{mode}-{lr:g}": ["--mode", mode, "--lr", str(lr)]
-            for lr in a.rates for mode in a.modes
-            if mode != "multiplicative" or a.hd_starts is None or lr in a.hd_starts
-        }
-        if a.hd_beta is not None:
-            for name, args in jobs.items():
-                if name.startswith("multiplicative-"):
-                    args.extend(["--beta", str(a.hd_beta)])
+        jobs = lr_jobs(a.rates, a.modes, a.hd_starts, a.hd_beta)
         smoke = ["--steps", "3", "--eval-every", "1", "--batch-size", "4"]
 
     if a.betas:
-        jobs = {f"beta-{beta}": ["--mode", "multiplicative", "--lr", str(a.initial_lr), "--beta", str(beta)]
-                for beta in a.betas}
+        jobs = beta_jobs(a.initial_lr, a.betas)
         if a.fixed_control_lr is not None:
             rate = str(a.fixed_control_lr)
             jobs[f"Fixed (LR={rate})"] = ["--mode", "fixed", "--lr", rate]
 
     model_args = ["--model", "google/gemma-3-1b-it"] if a.suite == "gemma" else []
     extra = model_args + (["--smoke", "--device", "cpu", *smoke] if a.smoke else []) + reference_args + a.train_args
-    prefix = "llama-beta" if a.betas else a.suite
+    prefix = f"{a.suite}-beta" if a.betas else a.suite
     root = (a.output or Path(f"runs/{prefix}-{datetime.now():%Y%m%d-%H%M%S-%f}")).resolve()
     try:
         register_jobs(root, a.suite, jobs, extra, a.append, references)
@@ -152,37 +212,12 @@ def main():
     print(f"Run directory: {root}", flush=True)
     print(f"Monitor: {sys.executable} -m report {root} --watch", flush=True)
 
-    pending = deque(jobs)
-    active = {}
-    failed = []
-    try:
-        while pending or active:
-            for gpu, (name, proc) in list(active.items()):
-                code = proc.poll()
-                if code is not None:
-                    if code:
-                        failed.append(name)
-                        (root / "logs" / f"{name}.failed").write_text(str(code))
-                    print(f"{name}: {'failed' if code else 'complete'}", flush=True)
-                    del active[gpu]
-            for gpu in a.gpus:
-                if gpu in active or not pending:
-                    continue
-                name = pending.popleft()
-                module = "experiments.mnist.train" if a.suite == "mnist" else "experiments.llama.train"
-                cmd = [sys.executable, "-m", module,
-                       *extra, *jobs[name], "--output", str(root / name)]
-                with (root / "logs" / f"{name}.log").open("w") as log:
-                    proc = subprocess.Popen(cmd, env=dict(os.environ, CUDA_VISIBLE_DEVICES=gpu),
-                                            stdout=log, stderr=subprocess.STDOUT)
-                active[gpu] = (name, proc)
-            if active:
-                time.sleep(.25)
-    finally:
-        for _, proc in active.values():
-            proc.terminate()
-        for _, proc in active.values():
-            proc.wait()
+    module = "experiments.mnist.train" if a.suite == "mnist" else "experiments.llama.train"
+    failed = execute_jobs([
+        Job(name, [sys.executable, "-m", module, *extra, *params, "--output", str(root / name)],
+            root / "logs" / f"{name}.log")
+        for name, params in jobs.items()
+    ], a.gpus)
     from report import plot
     plot(root)
     if failed:

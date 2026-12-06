@@ -67,10 +67,14 @@ def grade(task, completion, gold):
 
 
 @torch.inference_mode()
-def predict(model, tokenizer, task, examples, device, max_new_tokens):
-    prompts = [[{"role": "user", "content": question}] for question, _ in examples]
-    batch = tokenizer.apply_chat_template(prompts, tokenize=True, add_generation_prompt=True,
-                                          padding=True, return_dict=True, return_tensors="pt").to(device)
+def predict(model, tokenizer, task, examples, device, max_new_tokens, prompt_format="auto"):
+    if prompt_format == "plain":
+        prompts = [data.plain_prompt(question) for question, _ in examples]
+        batch = tokenizer(prompts, add_special_tokens=False, padding=True, return_tensors="pt").to(device)
+    else:
+        prompts = [[{"role": "user", "content": question}] for question, _ in examples]
+        batch = tokenizer.apply_chat_template(prompts, tokenize=True, add_generation_prompt=True,
+                                              padding=True, return_dict=True, return_tensors="pt").to(device)
     if task in ("mmlu", "race"):
         label_ids = [tokenizer.encode(letter, add_special_tokens=False) for letter in data.CHOICES]
         if any(len(ids) != 1 for ids in label_ids):
@@ -105,6 +109,7 @@ def run(args):
     args.output.mkdir(parents=True, exist_ok=False)
     manifest = dict(model=model_id, model_revision=revision, dtype=str(dtype), seed=args.seed,
                     limit_per_non_aime_task=args.limit, batch_size=args.batch_size,
+                    prompt_format=args.prompt_format,
                     max_new_tokens=args.max_new_tokens, checkpoint=str(args.checkpoint) if best else None,
                     best_checkpoint=best, tasks={})
     for task in args.tasks:
@@ -118,8 +123,12 @@ def run(args):
         with (args.output / f"{task}.jsonl").open("w") as output:
             for start_index in range(0, len(indices), args.batch_size):
                 batch = indices[start_index:start_index + args.batch_size]
-                examples = [data.prompt_and_answer(task, rows[i]) for i in batch]
-                completions = predict(model, tokenizer, task, examples, args.device, args.max_new_tokens)
+                if args.prompt_format == "plain":
+                    examples = [(rows[i]["question"], rows[i]["answer"]) for i in batch]
+                else:
+                    examples = [data.prompt_and_answer(task, rows[i]) for i in batch]
+                completions = predict(model, tokenizer, task, examples, args.device, args.max_new_tokens,
+                                      args.prompt_format)
                 for i, (_, gold), completion in zip(batch, examples, completions, strict=True):
                     hit, valid = (completion == gold, True) if task in ("mmlu", "race") else grade(task, completion, gold)
                     correct += hit
@@ -135,7 +144,10 @@ def run(args):
         if task == "gsm8k":
             manifest["tasks"][task].update(flexible_correct=flexible_correct,
                                            flexible_accuracy=flexible_correct / len(indices))
-        (args.output / "summary.json").write_text(json.dumps(manifest, indent=2) + "\n")
+        target = args.output / "summary.json"
+        temporary = target.with_suffix(".tmp")
+        temporary.write_text(json.dumps(manifest, indent=2) + "\n")
+        temporary.replace(target)
         print(f"{task}: {correct}/{len(indices)} (parsed {parsed}/{len(indices)})", flush=True)
 
 
@@ -144,6 +156,7 @@ def main():
     parser.add_argument("--model", default="google/gemma-3-1b-it")
     parser.add_argument("--model-revision")
     parser.add_argument("--checkpoint", type=Path, help="Use the best development checkpoint in this training run")
+    parser.add_argument("--prompt-format", choices=["auto", "plain"], default="auto")
     parser.add_argument("--tasks", nargs="+", choices=TASKS, default=TASKS)
     parser.add_argument("--limit", type=int, help="Seeded subset size per non-AIME task")
     parser.add_argument("--seed", type=int, default=17)
@@ -156,6 +169,8 @@ def main():
         parser.error("Batch size, token limit and example limit must be positive")
     if len(set(args.tasks)) != len(args.tasks):
         parser.error("Tasks must be distinct")
+    if args.prompt_format == "plain" and args.tasks != ["gsm8k"]:
+        parser.error("The plain paper prompt is only supported for GSM8K")
     run(args)
 
 

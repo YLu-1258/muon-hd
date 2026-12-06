@@ -11,7 +11,7 @@ def runs(root):
 
 
 def run_paths(root, suite):
-    return {**{name: Path(path) for name, path in suite.get("references", {}).items()},
+    return {**{name: root / path for name, path in suite.get("references", {}).items()},
             **{name: root / name for name in suite["jobs"]}}
 
 
@@ -23,7 +23,7 @@ def metrics(path):
             if line.endswith("\n")]
 
 
-def plot(root):
+def plot(root, every=1):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -38,7 +38,7 @@ def plot(root):
         style = dict(linestyle="--", zorder=5, marker="o", markevery=10, markersize=3) if name.startswith("Fixed (") else {}
         for axis, field in zip(axes, fields):
             key = "epoch_train_loss" if field == "train_loss" and suite["suite"] == "mnist" else field
-            points = [(r["step"], r[key]) for r in rows if key in r]
+            points = [(r["step"], r[key]) for r in rows if key in r and r["step"] % every == 0]
             if not points:
                 continue
             x, y = zip(*points)
@@ -92,9 +92,12 @@ if __name__ == "__main__":
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--watch", action="store_true")
     group.add_argument("--plot", action="store_true")
+    parser.add_argument("--plot-every", type=int, default=1, help="Plot logged points at this step interval")
     args = parser.parse_args()
+    if args.plot_every < 1:
+        parser.error("--plot-every must be positive")
     if args.plot:
-        plot(args.output)
+        plot(args.output, args.plot_every)
     else:
         try:
             while True:

@@ -56,6 +56,10 @@ The fixed and adaptive columns use the step-40 GSM8K checkpoints selected by dev
 
 On GSM8K, the starting checkpoint produced 108 parseable formatted answers, compared with 222 for fixed Muon and 218 for adaptive Muon. The last-number fallback uses the last number only when the formatted-answer parser finds none. On both scorings, the checkpoints with lower development loss solved fewer held-out problems. The checkpoint selection criterion was cross-entropy on reference solution tokens.
 
+The sampled training batches contained 290 distinct problems. Calculator markup appeared in 0 starting-model completions, 251 fixed-Muon completions, and 252 adaptive-Muon completions. On the matched test sample, each fine-tune lost 81 problems the starting checkpoint had solved. Fixed Muon gained six and adaptive Muon gained ten. For example, one fixed-Muon completion wrote `60+180+54=494`, exhibiting the reference format with incorrect arithmetic.
+
+A teacher-forced check on 64 of the same test questions supplied the reference derivations. Only 208 of 8,218 supervised tokens belonged to the final-answer field. Mean loss on that field was 1.4077 for the starting checkpoint, 0.0044 for fixed Muon, and 0.0047 for adaptive Muon. The models became better at completing correct derivations shown to them. Generating those derivations from the question alone remained a separate challenge. [Teacher-forcing probe data](runs/gemma-1b-paper-speed-check/teacher-forcing-probe.json)
+
 See the [starting checkpoint](runs/gemma-1b-eval-base/summary.json), [fixed-rate checkpoint](runs/gemma-1b-eval-fixed/summary.json), and [hypergradient checkpoint](runs/gemma-1b-eval-hd/summary.json) summaries for sample sizes and parsed-answer counts.
 
 ### AIME with a longer generation budget

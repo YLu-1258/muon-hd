@@ -61,9 +61,12 @@ def split_indices(length, val_size, seed):
     return dict(validation=indices[:val_size], train=indices[val_size:])
 
 
+def plain_prompt(question):
+    return f"Question: {question}\nAnswer: "
+
+
 def encode_example(tokenizer, question, answer, max_length):
-    prompt = f'Question: {question}\nAnswer: '
-    prefix = tokenizer.encode(prompt, add_special_tokens=False)
+    prefix = tokenizer.encode(plain_prompt(question), add_special_tokens=False)
     response = tokenizer.encode(answer, add_special_tokens=False) + [tokenizer.eos_token_id]
     ids = (prefix + response)[:max_length]
     labels = ([-100]*len(prefix) + ids[len(prefix):])[:len(ids)]
@@ -85,6 +88,7 @@ def encode_chat(tokenizer, task, row, max_length):
 
 
 def prepare(args, tokenizer=None):
+    chat = not args.smoke and args.prompt_format == "auto" and bool(tokenizer.chat_template)
     if args.smoke:
         generator = torch.Generator().manual_seed(args.seed+100)
         raw = []
@@ -117,7 +121,7 @@ def prepare(args, tokenizer=None):
             row = datasets[split][i]
             if args.smoke:
                 example = row
-            elif tokenizer.chat_template:
+            elif chat:
                 example = encode_chat(tokenizer, args.task, row, args.max_length)
             elif args.task == "gsm8k":
                 example = encode_example(tokenizer, row["question"], row["answer"], args.max_length)
@@ -130,7 +134,7 @@ def prepare(args, tokenizer=None):
         splits[split], result[split] = kept, encoded
         if not encoded:
             raise ValueError(f'No response tokens remain in {split} after truncation')
-    dropped_key = "dropped_no_response" if args.task == "gsm8k" and (args.smoke or not tokenizer.chat_template) else "dropped_examples"
+    dropped_key = "dropped_no_response" if args.task == "gsm8k" and not chat else "dropped_examples"
     return result, dict(indices=splits, source_splits=sources, **{dropped_key: dropped})
 
 

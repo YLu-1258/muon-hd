@@ -78,7 +78,7 @@ The upstream source revisions are recorded in `vendor/sources.json`. The Baydin 
 
 The `gemma` suite defaults to `google/gemma-3-1b-it`. Set `--model google/gemma-3-270m-it` after `--train-args` for a faster pilot. The two model revisions and benchmark dataset revisions are pinned in the code. Hugging Face requires accepting Google's Gemma terms for access to the official weights.
 
-See [RESULTS.md](RESULTS.md) for the completed sweeps and benchmark scores.
+See [RESULTS.md](RESULTS.md) for the earlier completed sweeps and benchmark scores. Use [HANDOFF.md](HANDOFF.md) for the full multi-GPU 250-update campaign, full-split evaluation, and restart instructions.
 
 ```bash
 python run.py gemma --gpus 0 --output runs/gemma-1b-gsm8k \
@@ -92,6 +92,19 @@ python -m experiments.llama.compare runs/gemma-1b-gsm8k
 The fixed and multiplicative HD runs use identical initial weights, example sampling, development examples, and fixed AdamW settings. Gemma uses its chat template and supervises the complete assistant response. Examples that exceed the training context are counted in `split.json`. `best.json` records the step of the lowest post-update development loss if `--save-best` is set.
 
 The cost report measures the updates and synchronized training time to get within 1% of the best post-update fixed-rate development loss. It reports each HD starting rate and also charges both runs for an HD portfolio. For either portfolio, the cost to target assumes all candidates get equal budget at each validation point. The report includes the full exhaustive cost and each run's initial, best, and terminal scores. `run_seconds` includes validation, loading, and any checkpoint writes after the training log starts. `update_seconds` includes forward, backward, and optimizer updates.
+
+### Reproduce the paper protocol with Gemma 1B
+
+```bash
+python run.py gemma --gpus 0 --output runs/gemma-1b-paper-grid \
+  --modes fixed additive multiplicative --train-args \
+    --steps 120 --eval-every 10 --prompt-format plain --microbatch 4
+python run.py gemma --gpus 0 --output runs/gemma-1b-paper-beta \
+  --initial-lr 0.002 --betas 0.1 0.2 0.5 0.75 0.95 \
+  --fixed-control-lr 0.00186 --reference-suite runs/gemma-1b-paper-grid
+```
+
+The first command crosses the five paper rates with fixed Muon, additive HD at beta `0.001`, and multiplicative HD at beta `0.02`. The second reuses the fixed and beta `0.02` runs at `0.002` and inherits their training settings. The paper used microbatch one and gradient checkpointing. The commands above keep its 128-example effective batch and use microbatch four with checkpointing enabled. Use `--microbatch 1` to match the archived setting. `--prompt-format plain` uses the original GSM8K Question/Answer format.
 
 ## Benchmarks
 

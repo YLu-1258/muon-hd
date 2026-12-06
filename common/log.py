@@ -28,9 +28,19 @@ class Log:
             f.write(json.dumps(row, allow_nan=False) + "\n")
         self.status("running", **row)
 
-    def checkpoint(self, model, loss):
+    def checkpoint(self, model, loss, dtype=None):
         if loss < self.best:
             tmp = self.path / "best.pt.tmp"
-            torch.save(model.state_dict(), tmp)
+            state = model.state_dict(keep_vars=dtype is not None)
+            if dtype is not None:
+                # Preserve shared embedding/head weights when converting the checkpoint.
+                converted = {}
+                for name, value in state.items():
+                    key = id(value)
+                    if key not in converted:
+                        target_dtype = dtype if value.is_floating_point() else value.dtype
+                        converted[key] = value.detach().to(device="cpu", dtype=target_dtype)
+                    state[name] = converted[key]
+            torch.save(state, tmp)
             tmp.replace(self.path / "best.pt")
             self.best = loss

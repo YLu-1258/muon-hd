@@ -125,7 +125,8 @@ def train(a, log):
         if step % a.eval_every == 0 or step == a.steps:
             row["validation_loss"] = validate()
             if a.save_best and row["validation_loss"] < log.best:
-                log.checkpoint(model, row["validation_loss"])
+                dtype = torch.bfloat16 if a.checkpoint_dtype == "bfloat16" else None
+                log.checkpoint(model, row["validation_loss"], dtype=dtype)
                 log.write("best.json", {"step": step, "validation_loss": log.best})
         log.record(**row)
 
@@ -149,10 +150,13 @@ def main():
     p.add_argument("--model", default=LLAMA)
     p.add_argument("--model-revision")
     p.add_argument("--task", choices=data.TRAIN_TASKS, default="gsm8k")
+    p.add_argument("--prompt-format", choices=["auto", "plain"], default="auto",
+                   help="Use plain Question/Answer prompts for the original GSM8K protocol")
     p.add_argument("--dataset-revision")
     p.add_argument("--train-size", type=int, help="Cap the seeded training pool after splitting")
     p.add_argument("--device", default="cuda")
     p.add_argument("--save-best", action="store_true")
+    p.add_argument("--checkpoint-dtype", choices=["float32", "bfloat16"], default="float32")
     p.add_argument("--no-gradient-checkpointing", action="store_true")
     p.add_argument("--smoke", action="store_true")
     a = p.parse_args()
@@ -171,7 +175,7 @@ def main():
     try:
         train(a, log)
     except BaseException as error:
-        log.status("failed", error=str(error))
+        log.status("failed", error=str(error), error_type=type(error).__name__)
         raise
     log.status("complete")
 
