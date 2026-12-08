@@ -1,0 +1,24 @@
+{
+  "state": "complete",
+  "pid": 4047365,
+  "dependency": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207",
+  "updated_utc": "2026-12-07T16:24:06Z",
+  "stages": {
+    "training": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 4560.636161991861
+    },
+    "evaluation": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 684.9293821761385
+    },
+    "report": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 0.5129657462239265
+    }
+  },
+  "superseded_pid": 3754085
+}

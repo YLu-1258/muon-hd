@@ -1,0 +1,19 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "steps": 250,
+  "eval_every": 2,
+  "microbatch": 1,
+  "eval_batch_size": 4,
+  "smoke": false,
+  "tasks": [
+    "gsm8k",
+    "math",
+    "mmlu",
+    "race"
+  ],
+  "training_overrides": [
+    "--validation-microbatch",
+    "4"
+  ]
+}

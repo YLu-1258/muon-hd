@@ -19,6 +19,7 @@ class Muon(torch.optim.Optimizer):
         )
         super().__init__(groups, dict(lr=lr))
         self.mode, self.beta = mode, beta
+        self.signals = {}
 
     @torch.no_grad()
     def step(self):
@@ -28,7 +29,17 @@ class Muon(torch.optim.Optimizer):
                 (p.grad, self.state[p]["previous"])
                 for p in params if "previous" in self.state[p]
             ]
-            group["lr"] = adapt(group["lr"], self.beta, self.mode, pairs)
+            old_lr = group["lr"]
+            group["lr"] = adapt(old_lr, self.beta, self.mode, pairs)
+            if pairs and self.beta and self.mode != "fixed":
+                signal = ((group["lr"] / old_lr - 1) / self.beta if self.mode == "multiplicative"
+                          else (group["lr"] - old_lr) / self.beta)
+                self.signals[group['name']] = dict(kind='cosine' if self.mode == 'multiplicative' else 'dot',
+                                                   value=signal)
+            # Do not retain every old direction while replacing optimizer state.
+            # The hypergradient has consumed them; retaining the list doubles
+            # direction storage during this loop for no mathematical benefit.
+            del pairs
             for p in params:
                 state = self.state[p]
                 if "momentum" not in state:

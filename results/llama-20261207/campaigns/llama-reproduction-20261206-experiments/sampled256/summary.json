@@ -1,0 +1,494 @@
+{
+  "gsm8k-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "gsm8k": {
+        "correct": 1,
+        "total": 256,
+        "available": 1319,
+        "parsed": 23,
+        "accuracy": 0.00390625,
+        "seconds": 275.6086025647819,
+        "dataset": "openai/gsm8k",
+        "revision": "740312add88f781978c0658806c59bc2815b9866",
+        "split": "test",
+        "flexible_correct": 8,
+        "flexible_accuracy": 0.03125
+      }
+    }
+  },
+  "gsm8k-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "gsm8k": {
+        "correct": 30,
+        "total": 256,
+        "available": 1319,
+        "parsed": 217,
+        "accuracy": 0.1171875,
+        "seconds": 208.59800014598295,
+        "dataset": "openai/gsm8k",
+        "revision": "740312add88f781978c0658806c59bc2815b9866",
+        "split": "test",
+        "flexible_correct": 30,
+        "flexible_accuracy": 0.1171875
+      }
+    }
+  },
+  "gsm8k-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "gsm8k": {
+        "correct": 18,
+        "total": 256,
+        "available": 1319,
+        "parsed": 215,
+        "accuracy": 0.0703125,
+        "seconds": 210.5359704340808,
+        "dataset": "openai/gsm8k",
+        "revision": "740312add88f781978c0658806c59bc2815b9866",
+        "split": "test",
+        "flexible_correct": 19,
+        "flexible_accuracy": 0.07421875
+      }
+    }
+  },
+  "math-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "math": {
+        "correct": 9,
+        "total": 256,
+        "available": 5000,
+        "parsed": 245,
+        "accuracy": 0.03515625,
+        "seconds": 287.31836839579046,
+        "dataset": "EleutherAI/hendrycks_math",
+        "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+        "split": "test"
+      }
+    }
+  },
+  "math-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "math": {
+        "correct": 12,
+        "total": 256,
+        "available": 5000,
+        "parsed": 247,
+        "accuracy": 0.046875,
+        "seconds": 274.7737041977234,
+        "dataset": "EleutherAI/hendrycks_math",
+        "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+        "split": "test"
+      }
+    }
+  },
+  "math-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "math": {
+        "correct": 7,
+        "total": 256,
+        "available": 5000,
+        "parsed": 252,
+        "accuracy": 0.02734375,
+        "seconds": 266.1100346343592,
+        "dataset": "EleutherAI/hendrycks_math",
+        "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+        "split": "test"
+      }
+    }
+  },
+  "mmlu-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "mmlu": {
+        "correct": 71,
+        "total": 256,
+        "available": 14042,
+        "parsed": 256,
+        "accuracy": 0.27734375,
+        "seconds": 3.0070632519200444,
+        "dataset": "cais/mmlu",
+        "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+        "split": "test"
+      }
+    }
+  },
+  "mmlu-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "mmlu": {
+        "correct": 67,
+        "total": 256,
+        "available": 14042,
+        "parsed": 256,
+        "accuracy": 0.26171875,
+        "seconds": 3.061284833122045,
+        "dataset": "cais/mmlu",
+        "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+        "split": "test"
+      }
+    }
+  },
+  "mmlu-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "mmlu": {
+        "correct": 69,
+        "total": 256,
+        "available": 14042,
+        "parsed": 256,
+        "accuracy": 0.26953125,
+        "seconds": 3.129447386134416,
+        "dataset": "cais/mmlu",
+        "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+        "split": "test"
+      }
+    }
+  },
+  "race-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "race": {
+        "correct": 84,
+        "total": 256,
+        "available": 4934,
+        "parsed": 256,
+        "accuracy": 0.328125,
+        "seconds": 6.06502380175516,
+        "dataset": "ehovy/race",
+        "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+        "split": "test"
+      }
+    }
+  },
+  "race-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "race": {
+        "correct": 58,
+        "total": 256,
+        "available": 4934,
+        "parsed": 256,
+        "accuracy": 0.2265625,
+        "seconds": 6.105155055876821,
+        "dataset": "ehovy/race",
+        "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+        "split": "test"
+      }
+    }
+  },
+  "race-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "race": {
+        "correct": 58,
+        "total": 256,
+        "available": 4934,
+        "parsed": 256,
+        "accuracy": 0.2265625,
+        "seconds": 6.1673409123905,
+        "dataset": "ehovy/race",
+        "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+        "split": "test"
+      }
+    }
+  },
+  "aime24-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "aime24": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 0,
+        "accuracy": 0.0,
+        "seconds": 40.6965794749558,
+        "dataset": "HuggingFaceH4/aime_2024",
+        "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+        "split": "train"
+      }
+    }
+  },
+  "aime24-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "aime24": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 10,
+        "accuracy": 0.0,
+        "seconds": 35.90084138698876,
+        "dataset": "HuggingFaceH4/aime_2024",
+        "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+        "split": "train"
+      }
+    }
+  },
+  "aime24-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "aime24": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 11,
+        "accuracy": 0.0,
+        "seconds": 36.05218854919076,
+        "dataset": "HuggingFaceH4/aime_2024",
+        "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+        "split": "train"
+      }
+    }
+  },
+  "aime25-base": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": null,
+    "best_checkpoint": null,
+    "tasks": {
+      "aime25": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 0,
+        "accuracy": 0.0,
+        "seconds": 36.019961417187005,
+        "dataset": "opencompass/AIME2025",
+        "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+        "split": "test"
+      }
+    }
+  },
+  "aime25-fixed": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.750055193901062
+    },
+    "tasks": {
+      "aime25": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 7,
+        "accuracy": 0.0,
+        "seconds": 35.77972250524908,
+        "dataset": "opencompass/AIME2025",
+        "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+        "split": "test"
+      }
+    }
+  },
+  "aime25-hd": {
+    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model_revision": "local",
+    "dtype": "torch.bfloat16",
+    "seed": 17,
+    "limit_per_non_aime_task": 256,
+    "batch_size": 4,
+    "prompt_format": "auto",
+    "max_new_tokens": 256,
+    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "best_checkpoint": {
+      "step": 40,
+      "validation_loss": 0.7612847089767456
+    },
+    "tasks": {
+      "aime25": {
+        "correct": 0,
+        "total": 30,
+        "available": 30,
+        "parsed": 10,
+        "accuracy": 0.0,
+        "seconds": 32.83608648600057,
+        "dataset": "opencompass/AIME2025",
+        "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+        "split": "test"
+      }
+    }
+  }
+}

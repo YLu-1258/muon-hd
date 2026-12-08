@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "smoke": false,
+  "previous": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207",
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "cosine_peaks": [
+    0.0005,
+    0.001,
+    0.0015,
+    0.001791,
+    0.002
+  ],
+  "beta": 0.75,
+  "initial_lr": 0.002,
+  "pilot_steps": [
+    20,
+    120
+  ],
+  "refit_steps": 120,
+  "schedule": "cosine to zero, no warmup; Muon only",
+  "selection": "best post-update dev CE"
+}

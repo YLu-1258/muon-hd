@@ -1,0 +1,55 @@
+{
+  "learned-endpoint": {
+    "path": "race/control/learned-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0014436211,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 156,
+      "train_loss": 0.473047137260437,
+      "rates": {
+        "global": 0.0014436211
+      },
+      "update_seconds": 2831.0066050849855,
+      "validation_loss": 0.4795859456062317,
+      "seconds": 3477.8455477212556
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.5018150806427002,
+      "rates": {
+        "global": 0.0014436211
+      },
+      "update_seconds": 2182.321422345005,
+      "validation_loss": 0.5386728048324585,
+      "seconds": 2712.4626696752384
+    },
+    "best_through_120_at_10": {
+      "step": 60,
+      "train_loss": 0.512347936630249,
+      "rates": {
+        "global": 0.0014436211
+      },
+      "update_seconds": 1097.1245066253468,
+      "validation_loss": 0.5145581960678101,
+      "seconds": 1451.8882098938338
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.44717150926589966,
+      "rates": {
+        "global": 0.0014436211
+      },
+      "update_seconds": 4533.856753100175,
+      "validation_loss": 0.5293321013450623,
+      "seconds": 5455.303275111131
+    }
+  }
+}

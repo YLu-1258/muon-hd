@@ -1,0 +1,9 @@
+{
+  "host": "somali",
+  "pid": 409037,
+  "cuda_visible_devices": "1",
+  "python": "3.11.16",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA RTX A5000"
+}

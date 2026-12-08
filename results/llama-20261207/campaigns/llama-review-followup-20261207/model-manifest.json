@@ -1,0 +1,38 @@
+{
+  "LICENSE.txt": {
+    "bytes": 7712,
+    "sha256": "0b4284c1f87029e67654c7953afa16279961632cf73dcfe33374c4c2f298fa35"
+  },
+  "Notice": {
+    "bytes": 116,
+    "sha256": "3bc2d1a6b360a03d172058198631b931c9aadf01650892fb0d25b93c6b8f0025"
+  },
+  "USE_POLICY.md": {
+    "bytes": 6021,
+    "sha256": "40e2777d7faa6beaf98400654170f414d8ab29b921b5163ad4ea0a1d39894201"
+  },
+  "config.json": {
+    "bytes": 843,
+    "sha256": "bfb5d39c327ee5c3a65e3574596ff30b052a445cfc59a25bdf3b4c0c5a44f4d2"
+  },
+  "generation_config.json": {
+    "bytes": 185,
+    "sha256": "da81b0dd4001a8e19fb5840d2b524f6957f44ddde6f5c3fe32b1f36cef5205bf"
+  },
+  "model.safetensors": {
+    "bytes": 2471645608,
+    "sha256": "68a2e4be76fa709455a60272fba8e512c02d81c46e6c671cc9449e374fd6809a"
+  },
+  "special_tokens_map.json": {
+    "bytes": 301,
+    "sha256": "cc2e013b7545f183ef03e079a3c91c6f364fa37e4068c512d7dd843e59024535"
+  },
+  "tokenizer.json": {
+    "bytes": 9085657,
+    "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+  },
+  "tokenizer_config.json": {
+    "bytes": 50500,
+    "sha256": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a"
+  }
+}

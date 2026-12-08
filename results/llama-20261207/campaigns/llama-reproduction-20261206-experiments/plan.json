@@ -1,0 +1,25 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "datasets": {
+    "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "math": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+    "mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "race": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+    "aime24": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+    "aime25": "a6ad95f611d72cf628a80b58bd0432ef6638f958"
+  },
+  "training_microbatch": 1,
+  "evaluation_batch": 4,
+  "protocols": [
+    "Gemma pilot24 on Llama 1B",
+    "short40",
+    "paired20",
+    "sampled256",
+    "aime1024",
+    "teacher-forcing64",
+    "MNIST100",
+    "paper120",
+    "full250"
+  ]
+}

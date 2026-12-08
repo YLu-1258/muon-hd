@@ -1,0 +1,7 @@
+{
+  "unit_tests": 7,
+  "smoke_root": "runs/llama-review-deadline-smoke-20261207",
+  "waiting_transition": "passed",
+  "deadline": "2026-12-07T18:00:00-08:00",
+  "source_manifest": "priority-source-manifest.json"
+}

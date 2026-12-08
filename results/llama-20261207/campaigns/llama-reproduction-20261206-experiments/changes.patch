@@ -1,0 +1,297 @@
+diff --git a/.gitignore b/.gitignore
+index 56297d3..8ee30dc 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -1,3 +1,8 @@
+ __pycache__/
+ data/
+ runs/gemma-*/
++.venv/
++.cache/
++Llama-3.2-checkpoints/
++runs/llama-reproduction-*/
++*.pt
+diff --git a/experiments/llama/campaign.py b/experiments/llama/campaign.py
+index a1a7245..6633880 100644
+--- a/experiments/llama/campaign.py
++++ b/experiments/llama/campaign.py
+@@ -11,7 +11,7 @@ from pathlib import Path
+ 
+ from experiments.llama.compare import compare
+ from experiments.llama.data import REVISIONS, TRAIN_TASKS
+-from experiments.llama.train import GEMMA
++from experiments.llama.train import GEMMA, LLAMA, LLAMA_REVISION
+ from report import metrics, plot
+ from run import MODES, RATES, Job, beta_jobs, execute_jobs, lr_jobs
+ 
+@@ -45,7 +45,7 @@ def archive_incomplete(output, log):
+ 
+ 
+ def training_args(args, task):
+-    result = ["--model", args.model, "--model-revision", GEMMA[args.model], "--task", task,
++    result = ["--model", args.model, "--model-revision", args.model_revision, "--task", task,
+               "--dataset-revision", REVISIONS[task], "--steps", str(args.steps),
+               "--eval-every", str(args.eval_every), "--microbatch", str(args.microbatch),
+               "--batch-size", "128", "--val-size", "256", "--max-length", "1024",
+@@ -54,6 +54,7 @@ def training_args(args, task):
+               "--save-best", "--checkpoint-dtype", "bfloat16"]
+     if args.smoke:
+         result.extend(["--smoke", "--device", "cpu", "--batch-size", "4"])
++    result.extend(getattr(args, "training_overrides", []))
+     return result
+ 
+ 
+@@ -91,7 +92,7 @@ def train_stage(args, phase, plans):
+         logs = directory / "logs"
+         logs.mkdir(parents=True, exist_ok=True)
+         extra = training_args(args, task)
+-        check_manifest(directory / "suite.json", dict(suite="gemma", jobs=jobs, extra=extra, references=references))
++        check_manifest(directory / "suite.json", dict(suite="llama" if "llama" in args.model.lower() else "gemma", jobs=jobs, extra=extra, references=references))
+         for name, options in jobs.items():
+             output, log = directory / name, logs / f"{name}.log"
+             if trial_result(output, args) is None:
+@@ -160,7 +161,7 @@ def evaluate(args, plan):
+             name = f"{task}-{role}"
+             output = directory / name
+             command = [sys.executable, "-m", "experiments.llama.evaluate", "--tasks", *tasks,
+-                       "--model", args.model, "--model-revision", GEMMA[args.model],
++                       "--model", args.model, "--model-revision", args.model_revision,
+                        "--output", str(output), "--batch-size", str(args.eval_batch_size),
+                        "--prompt-format", "plain" if task == "gsm8k" else "auto",
+                        "--max-new-tokens", "1024" if task == "aime" else "512"]
+@@ -235,7 +236,8 @@ def main():
+     parser.add_argument("--output", type=Path, required=True)
+     parser.add_argument("--gpus", nargs="+", help="Allocated CUDA device indices or GPU UUIDs")
+     parser.add_argument("--tasks", nargs="+", choices=TRAIN_TASKS, default=list(TRAIN_TASKS))
+-    parser.add_argument("--model", choices=GEMMA, default="google/gemma-3-1b-it")
++    parser.add_argument("--model", default="google/gemma-3-1b-it")
++    parser.add_argument("--model-revision")
+     parser.add_argument("--steps", type=int, default=250)
+     parser.add_argument("--eval-every", type=int, default=2)
+     parser.add_argument("--microbatch", type=int, default=4)
+@@ -243,6 +245,10 @@ def main():
+     parser.add_argument("--resume", action="store_true", help="Keep complete jobs and retry incomplete jobs")
+     parser.add_argument("--smoke", action="store_true", help="Run a synthetic CPU smoke test only")
+     args = parser.parse_args()
++    if Path(args.model).is_dir():
++        args.model = str(Path(args.model).resolve())
++    if args.model_revision is None:
++        args.model_revision = LLAMA_REVISION if args.model == LLAMA else GEMMA.get(args.model, "main")
+     if min(args.steps, args.eval_every, args.microbatch, args.eval_batch_size) < 1:
+         parser.error("Steps, evaluation interval, and batch sizes must be positive")
+     if len(set(args.tasks)) != len(args.tasks):
+diff --git a/experiments/llama/data.py b/experiments/llama/data.py
+index 35d2e82..beb7357 100644
+--- a/experiments/llama/data.py
++++ b/experiments/llama/data.py
+@@ -1,5 +1,10 @@
+ """Task formatting and disjoint training and development splits."""
+ import random
++import fcntl
++import hashlib
++import json
++import os
++from pathlib import Path
+ 
+ import torch
+ 
+@@ -65,9 +70,18 @@ def plain_prompt(question):
+     return f"Question: {question}\nAnswer: "
+ 
+ 
+-def encode_example(tokenizer, question, answer, max_length):
++def example_text(tokenizer, task, row, prompt_format="auto"):
++    # Preserve the archived base-Llama GSM8K prompt, including for local weights.
++    if task == "gsm8k" and (prompt_format == "plain" or not tokenizer.chat_template):
++        return row["question"], row["answer"]
++    return prompt_and_answer(task, row)
++
++
++def encode_example(tokenizer, question, answer, max_length, drop_long=False):
+     prefix = tokenizer.encode(plain_prompt(question), add_special_tokens=False)
+     response = tokenizer.encode(answer, add_special_tokens=False) + [tokenizer.eos_token_id]
++    if drop_long and len(prefix) + len(response) > max_length:
++        return None
+     ids = (prefix + response)[:max_length]
+     labels = ([-100]*len(prefix) + ids[len(prefix):])[:len(ids)]
+     return dict(input_ids=ids, labels=labels)
+@@ -88,6 +102,30 @@ def encode_chat(tokenizer, task, row, max_length):
+ 
+ 
+ def prepare(args, tokenizer=None):
++    cache = os.environ.get("MUON_DATA_CACHE")
++    if not cache or args.smoke:
++        return _prepare(args, tokenizer)
++    settings = {key: getattr(args, key) for key in (
++        "model", "model_revision", "task", "dataset_revision", "prompt_format",
++        "train_size", "val_size", "max_length", "split_seed")}
++    settings["code"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
++    settings["tokenizer"] = tokenizer.init_kwargs
++    key = hashlib.sha256(json.dumps(settings, sort_keys=True, default=str).encode()).hexdigest()
++    root = Path(cache)
++    root.mkdir(parents=True, exist_ok=True)
++    path = root / f"{key}.pt"
++    with (root / f"{key}.lock").open("a") as lock:
++        fcntl.flock(lock, fcntl.LOCK_EX)
++        if path.is_file():
++            return torch.load(path, weights_only=True)
++        result = _prepare(args, tokenizer)
++        tmp = path.with_suffix(".tmp")
++        torch.save(result, tmp)
++        tmp.replace(path)
++        return result
++
++
++def _prepare(args, tokenizer=None):
+     chat = not args.smoke and args.prompt_format == "auto" and bool(tokenizer.chat_template)
+     if args.smoke:
+         generator = torch.Generator().manual_seed(args.seed+100)
+@@ -126,7 +164,8 @@ def prepare(args, tokenizer=None):
+             elif args.task == "gsm8k":
+                 example = encode_example(tokenizer, row["question"], row["answer"], args.max_length)
+             else:
+-                example = encode_example(tokenizer, *prompt_and_answer(args.task, row), args.max_length)
++                example = encode_example(tokenizer, *prompt_and_answer(args.task, row), args.max_length,
++                                         drop_long=True)
+             if example and any(label != -100 for label in example["labels"][1:]):
+                 kept.append(i)
+                 encoded.append(example)
+diff --git a/experiments/llama/evaluate.py b/experiments/llama/evaluate.py
+index 131bb5e..2a3f6df 100644
+--- a/experiments/llama/evaluate.py
++++ b/experiments/llama/evaluate.py
+@@ -68,7 +68,7 @@ def grade(task, completion, gold):
+ 
+ @torch.inference_mode()
+ def predict(model, tokenizer, task, examples, device, max_new_tokens, prompt_format="auto"):
+-    if prompt_format == "plain":
++    if prompt_format == "plain" or not tokenizer.chat_template:
+         prompts = [data.plain_prompt(question) for question, _ in examples]
+         batch = tokenizer(prompts, add_special_tokens=False, padding=True, return_tensors="pt").to(device)
+     else:
+@@ -123,10 +123,7 @@ def run(args):
+         with (args.output / f"{task}.jsonl").open("w") as output:
+             for start_index in range(0, len(indices), args.batch_size):
+                 batch = indices[start_index:start_index + args.batch_size]
+-                if args.prompt_format == "plain":
+-                    examples = [(rows[i]["question"], rows[i]["answer"]) for i in batch]
+-                else:
+-                    examples = [data.prompt_and_answer(task, rows[i]) for i in batch]
++                examples = [data.example_text(tokenizer, task, rows[i], args.prompt_format) for i in batch]
+                 completions = predict(model, tokenizer, task, examples, args.device, args.max_new_tokens,
+                                       args.prompt_format)
+                 for i, (_, gold), completion in zip(batch, examples, completions, strict=True):
+@@ -138,6 +135,8 @@ def run(args):
+                         row["flexible_correct"] = gsm8k_flexible_correct(completion, gold)
+                         flexible_correct += row["flexible_correct"]
+                     output.write(json.dumps(row) + "\n")
++                output.flush()
++                print(f"{task}: {min(start_index + len(batch), len(indices))}/{len(indices)} scored", flush=True)
+         manifest["tasks"][task] = dict(correct=correct, total=len(indices), available=len(rows), parsed=parsed,
+                                        accuracy=correct / len(indices), seconds=time.monotonic() - start,
+                                        dataset=data.DATASETS[task], revision=data.REVISIONS[task], split=split)
+@@ -169,8 +168,6 @@ def main():
+         parser.error("Batch size, token limit and example limit must be positive")
+     if len(set(args.tasks)) != len(args.tasks):
+         parser.error("Tasks must be distinct")
+-    if args.prompt_format == "plain" and args.tasks != ["gsm8k"]:
+-        parser.error("The plain paper prompt is only supported for GSM8K")
+     run(args)
+ 
+ 
+diff --git a/experiments/llama/optim.py b/experiments/llama/optim.py
+index e185506..d536162 100644
+--- a/experiments/llama/optim.py
++++ b/experiments/llama/optim.py
+@@ -29,6 +29,10 @@ class Muon(torch.optim.Optimizer):
+                 for p in params if "previous" in self.state[p]
+             ]
+             group["lr"] = adapt(group["lr"], self.beta, self.mode, pairs)
++            # Do not retain every old direction while replacing optimizer state.
++            # The hypergradient has consumed them; retaining the list doubles
++            # direction storage during this loop for no mathematical benefit.
++            del pairs
+             for p in params:
+                 state = self.state[p]
+                 if "momentum" not in state:
+diff --git a/experiments/llama/train.py b/experiments/llama/train.py
+index 49f3cd4..0b1b1f0 100644
+--- a/experiments/llama/train.py
++++ b/experiments/llama/train.py
+@@ -39,13 +39,13 @@ class TinyLM(nn.Module):
+         return self.head
+ 
+ 
+-def gemma_loss(model, input_ids, attention_mask, labels):
+-    # Project only supervised positions through Gemma's large vocabulary head.
++def supervised_loss(model, input_ids, attention_mask, labels):
++    # The masked prompt contributes no CE: avoid materializing its vocabulary logits.
+     hidden = model.model(input_ids=input_ids, attention_mask=attention_mask, use_cache=False).last_hidden_state
+     targets = labels[:, 1:]
+     supervised = targets != -100
+     logits = model.lm_head(hidden[:, :-1][supervised])
+-    cap = model.config.final_logit_softcapping
++    cap = getattr(model.config, "final_logit_softcapping", None)
+     if cap is not None:
+         logits = torch.tanh(logits / cap) * cap
+     return cross_entropy(logits.float(), targets[supervised])
+@@ -54,15 +54,16 @@ def gemma_loss(model, input_ids, attention_mask, labels):
+ def loss_pass(model, rows, a, pad, backward=False):
+     counts = [sum(token != -100 for token in row["labels"][1:]) for row in rows]
+     total = sum(counts)
+-    is_gemma = getattr(getattr(model, "config", None), "model_type", None) == "gemma3_text"
++    selective = getattr(getattr(model, "config", None), "model_type", None) in ("gemma3_text", "llama")
+     losses = []
+-    for start in range(0, len(rows), a.microbatch):
+-        end = start + a.microbatch
++    microbatch = (getattr(a, "validation_microbatch", None) if not backward else None) or a.microbatch
++    for start in range(0, len(rows), microbatch):
++        end = start + microbatch
+         batch = data.collate(rows[start:end], pad, a.device)
+         autocast = (torch.autocast("cuda", dtype=torch.bfloat16)
+                     if a.device.startswith("cuda") else contextlib.nullcontext())
+         with autocast:
+-            batch_loss = gemma_loss(model, **batch) if is_gemma else model(**batch).loss
++            batch_loss = supervised_loss(model, **batch) if selective else model(**batch).loss
+             loss = batch_loss * (sum(counts[start:end]) / total)
+         if backward:
+             loss.backward()
+@@ -106,6 +107,7 @@ def train(a, log):
+ 
+     @torch.no_grad()
+     def validate():
++        model.zero_grad(set_to_none=True)
+         model.eval()
+         return loss_pass(model, rows["validation"], a, pad)
+ 
+@@ -142,6 +144,7 @@ def main():
+     p.add_argument("--eval-every", type=int, default=10)
+     p.add_argument("--batch-size", type=int, default=128)
+     p.add_argument("--microbatch", type=int, default=1)
++    p.add_argument("--validation-microbatch", type=int, help="Inference-only microbatch for development loss")
+     p.add_argument("--aux-lr", type=float, default=2e-5)
+     p.add_argument("--seed", type=int, default=0)
+     p.add_argument("--split-seed", type=int, default=42)
+@@ -164,6 +167,8 @@ def main():
+         p.error("step counts, batch sizes, validation size and context length must be positive")
+     if a.train_size is not None and a.train_size < 1:
+         p.error("--train-size must be positive")
++    if a.validation_microbatch is not None and a.validation_microbatch < 1:
++        p.error("--validation-microbatch must be positive")
+     if a.model_revision is None:
+         a.model_revision = LLAMA_REVISION if a.model == LLAMA else GEMMA.get(a.model, "main")
+     if a.dataset_revision is None:
+diff --git a/run.py b/run.py
+index 3798c12..d5e35f3 100644
+--- a/run.py
++++ b/run.py
+@@ -111,7 +111,8 @@ def reference_jobs(root, lr, suite):
+             "split_seed", "val_size", "max_length", "model", "model_revision",
+             "dataset_revision", "device", "granularity")
+     optional = {"task": "gsm8k", "prompt_format": "auto", "train_size": None,
+-                "no_gradient_checkpointing": False, "save_best": False, "checkpoint_dtype": "float32"}
++                "no_gradient_checkpointing": False, "save_best": False, "checkpoint_dtype": "float32",
++                "validation_microbatch": None}
+     settings = []
+     for (name, path), (mode, beta) in zip(references.items(), (("fixed", 0), ("multiplicative", .02))):
+         config = json.loads((path / "config.json").read_text())

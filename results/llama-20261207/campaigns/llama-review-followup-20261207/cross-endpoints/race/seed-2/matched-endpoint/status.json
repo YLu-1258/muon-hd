@@ -1,0 +1,12 @@
+{
+  "state": "running",
+  "step": 13,
+  "train_loss": 0.6222964525222778,
+  "rates": {
+    "global": 0.0011456818
+  },
+  "update_seconds": 239.66106587229297,
+  "training_peak_allocated_bytes": 18484173824,
+  "training_peak_reserved_bytes": 20394803200,
+  "seconds": 460.92806675098836
+}

@@ -1,0 +1,38 @@
+{
+  "math/seed-1/matched-endpoint": {
+    "source": "cross250/math/seed-1/hd-selected",
+    "rate": 0.0013643752
+  },
+  "math/seed-2/matched-endpoint": {
+    "source": "cross250/math/seed-2/hd-selected",
+    "rate": 0.0013354289
+  },
+  "math/seed-3/matched-endpoint": {
+    "source": "cross250/math/seed-3/hd-selected",
+    "rate": 0.0013203726
+  },
+  "mmlu/seed-1/matched-endpoint": {
+    "source": "cross250/mmlu/seed-1/hd-selected",
+    "rate": 0.0013740167
+  },
+  "mmlu/seed-2/matched-endpoint": {
+    "source": "cross250/mmlu/seed-2/hd-selected",
+    "rate": 0.0013134075
+  },
+  "mmlu/seed-3/matched-endpoint": {
+    "source": "cross250/mmlu/seed-3/hd-selected",
+    "rate": 0.0011623659
+  },
+  "race/seed-1/matched-endpoint": {
+    "source": "cross250/race/seed-1/hd-selected",
+    "rate": 0.0010738581
+  },
+  "race/seed-2/matched-endpoint": {
+    "source": "cross250/race/seed-2/hd-selected",
+    "rate": 0.0011456818
+  },
+  "race/seed-3/matched-endpoint": {
+    "source": "cross250/race/seed-3/hd-selected",
+    "rate": 0.0010430897
+  }
+}

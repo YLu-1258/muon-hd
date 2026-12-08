@@ -1,0 +1,14 @@
+{
+  "seed-1/learn20-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+  "seed-1/learn20-constant": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+  "seed-1/learn120-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+  "seed-2/learn20-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+  "seed-2/learn20-constant": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+  "seed-2/learn120-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+  "seed-3/learn20-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+  "seed-3/learn20-constant": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+  "seed-3/learn120-cosine": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+  "seed-1/cosine-grid-selected": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+  "seed-2/cosine-grid-selected": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+  "seed-3/cosine-grid-selected": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005"
+}

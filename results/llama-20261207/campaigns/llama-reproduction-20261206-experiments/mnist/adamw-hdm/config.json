@@ -1,0 +1,20 @@
+{
+  "method": "adamw-hdm",
+  "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adamw-hdm",
+  "data": "data/mnist",
+  "epochs": 100,
+  "device": "cuda",
+  "smoke": false,
+  "seed": 1,
+  "lr": 0.001,
+  "batch_size": 128,
+  "weight_decay": 0.0001,
+  "beta": 0.02,
+  "architecture": [
+    784,
+    1000,
+    1000,
+    10
+  ],
+  "torch_version": "2.7.1+cu126"
+}

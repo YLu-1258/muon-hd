@@ -1,0 +1,74 @@
+{
+  "seed-1/learn20-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 337.46998218400404,
+    "pilot_run_seconds": 498.43950041010976,
+    "learned_rate": 0.0019971751750187854,
+    "schedule": "cosine"
+  },
+  "seed-1/learn20-constant": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 337.46998218400404,
+    "pilot_run_seconds": 498.43950041010976,
+    "learned_rate": 0.0019971751750187854,
+    "schedule": "constant"
+  },
+  "seed-1/learn120-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/mult-0.75",
+    "pilot_updates": 120,
+    "pilot_update_seconds": 1846.6755911298096,
+    "pilot_run_seconds": 2172.264550370164,
+    "learned_rate": 0.001751989244839322,
+    "schedule": "cosine"
+  },
+  "seed-2/learn20-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 313.0075039160438,
+    "pilot_run_seconds": 534.2093681870028,
+    "learned_rate": 0.001990643612312845,
+    "schedule": "cosine"
+  },
+  "seed-2/learn20-constant": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 313.0075039160438,
+    "pilot_run_seconds": 534.2093681870028,
+    "learned_rate": 0.001990643612312845,
+    "schedule": "constant"
+  },
+  "seed-2/learn120-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/mult-0.75",
+    "pilot_updates": 120,
+    "pilot_update_seconds": 1810.5954403621145,
+    "pilot_run_seconds": 2195.828042599838,
+    "learned_rate": 0.0017824907356128494,
+    "schedule": "cosine"
+  },
+  "seed-3/learn20-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 318.6344474176876,
+    "pilot_run_seconds": 545.547418770846,
+    "learned_rate": 0.0019811671018424497,
+    "schedule": "cosine"
+  },
+  "seed-3/learn20-constant": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/mult-0.75",
+    "pilot_updates": 20,
+    "pilot_update_seconds": 318.6344474176876,
+    "pilot_run_seconds": 545.547418770846,
+    "learned_rate": 0.0019811671018424497,
+    "schedule": "constant"
+  },
+  "seed-3/learn120-cosine": {
+    "donor": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/mult-0.75",
+    "pilot_updates": 120,
+    "pilot_update_seconds": 1829.4193587172776,
+    "pilot_run_seconds": 2221.849816193804,
+    "learned_rate": 0.001769610435237549,
+    "schedule": "cosine"
+  }
+}

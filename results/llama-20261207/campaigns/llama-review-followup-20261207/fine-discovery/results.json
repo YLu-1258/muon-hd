@@ -1,0 +1,2207 @@
+{
+  "gsm8k/reviewer-literal": {
+    "path": "fine-discovery/gsm8k/reviewer-literal",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001791,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 20,
+      "train_loss": 0.5944925546646118,
+      "rates": {
+        "global": 0.001791
+      },
+      "update_seconds": 312.74276607390493,
+      "training_peak_allocated_bytes": 18772219904,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6645512580871582,
+      "seconds": 352.03770320210606
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.23360379040241241,
+      "rates": {
+        "global": 0.001791
+      },
+      "update_seconds": 1874.504943955224,
+      "training_peak_allocated_bytes": 18785763840,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7581051588058472,
+      "seconds": 1946.760295495391
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5944925546646118,
+      "rates": {
+        "global": 0.001791
+      },
+      "update_seconds": 312.74276607390493,
+      "training_peak_allocated_bytes": 18772219904,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6645512580871582,
+      "seconds": 352.03770320210606
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.23360379040241241,
+      "rates": {
+        "global": 0.001791
+      },
+      "update_seconds": 1874.504943955224,
+      "training_peak_allocated_bytes": 18785763840,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7581051588058472,
+      "seconds": 1946.760295495391
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/reviewer-literal",
+      "lr": 0.001791,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 10,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 15360,
+      "position_sha256": "c6b117b09168f28fab1e123fc9620998ba7bac932170680aba59c840df872ca3"
+    }
+  },
+  "gsm8k/replication-beta75-endpoint": {
+    "path": "fine-discovery/gsm8k/replication-beta75-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0018013968130296126,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 20,
+      "train_loss": 0.5933545827865601,
+      "rates": {
+        "global": 0.0018013968130296126
+      },
+      "update_seconds": 310.2627123822458,
+      "training_peak_allocated_bytes": 18772219904,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6650334000587463,
+      "seconds": 351.48919056588784
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.23226049542427063,
+      "rates": {
+        "global": 0.0018013968130296126
+      },
+      "update_seconds": 1824.6062996448018,
+      "training_peak_allocated_bytes": 18785763840,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7545939683914185,
+      "seconds": 1898.8884351216257
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5933545827865601,
+      "rates": {
+        "global": 0.0018013968130296126
+      },
+      "update_seconds": 310.2627123822458,
+      "training_peak_allocated_bytes": 18772219904,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6650334000587463,
+      "seconds": 351.48919056588784
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.23226049542427063,
+      "rates": {
+        "global": 0.0018013968130296126
+      },
+      "update_seconds": 1824.6062996448018,
+      "training_peak_allocated_bytes": 18785763840,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7545939683914185,
+      "seconds": 1898.8884351216257
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/replication-beta75-endpoint",
+      "lr": 0.0018013968130296126,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 10,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 15360,
+      "position_sha256": "c6b117b09168f28fab1e123fc9620998ba7bac932170680aba59c840df872ca3"
+    }
+  },
+  "math/fixed-0.0005": {
+    "path": "fine-discovery/math/fixed-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 52,
+      "train_loss": 0.6626733541488647,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 874.9086217661388,
+      "training_peak_allocated_bytes": 19514641408,
+      "training_peak_reserved_bytes": 20562575360,
+      "validation_loss": 0.8711576461791992,
+      "seconds": 1214.8644933123142
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.348356157541275,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 2009.774352400098,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 0.9158811569213867,
+      "seconds": 2566.2440686370246
+    },
+    "best_through_120_at_10": {
+      "step": 40,
+      "train_loss": 0.7082632780075073,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 675.9943915600888,
+      "training_peak_allocated_bytes": 19676770304,
+      "training_peak_reserved_bytes": 20562575360,
+      "validation_loss": 0.8764212727546692,
+      "seconds": 966.086878112983
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.09103696048259735,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 4178.113198542967,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.0694338083267212,
+      "seconds": 5148.439392988104
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "math/fixed-0.001": {
+    "path": "fine-discovery/math/fixed-0.001",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 30,
+      "train_loss": 0.7773951888084412,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 512.155380455777,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9006896018981934,
+      "seconds": 710.1582689699717
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.32687801122665405,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 2047.9520445321687,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 0.9679107666015625,
+      "seconds": 2535.8371663289145
+    },
+    "best_through_120_at_10": {
+      "step": 30,
+      "train_loss": 0.7773951888084412,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 512.155380455777,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9006896018981934,
+      "seconds": 710.1582689699717
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.10572025179862976,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 4229.383435303811,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.0916855335235596,
+      "seconds": 5135.704227875918
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.001",
+      "lr": 0.001,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "math/fixed-0.00125": {
+    "path": "fine-discovery/math/fixed-0.00125",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00125,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 30,
+      "train_loss": 0.7818291187286377,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 511.314698479604,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9174410104751587,
+      "seconds": 682.8262014398351
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.3390781283378601,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 2015.5733604691923,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 0.988815188407898,
+      "seconds": 2480.25086592976
+    },
+    "best_through_120_at_10": {
+      "step": 30,
+      "train_loss": 0.7818291187286377,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 511.314698479604,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9174410104751587,
+      "seconds": 682.8262014398351
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.11514897644519806,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 4187.80475181574,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.1150195598602295,
+      "seconds": 5076.619664170779
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.00125",
+      "lr": 0.00125,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "math/fixed-0.0015": {
+    "path": "fine-discovery/math/fixed-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 22,
+      "train_loss": 0.8020684123039246,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 378.0099249663763,
+      "training_peak_allocated_bytes": 19657162752,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9303528666496277,
+      "seconds": 543.8579173102044
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.3548237085342407,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 2022.6830384684727,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 1.0053348541259766,
+      "seconds": 2506.000896500889
+    },
+    "best_through_120_at_10": {
+      "step": 30,
+      "train_loss": 0.7880795001983643,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 512.2935847230256,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9317500591278076,
+      "seconds": 704.2489087842405
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.13005873560905457,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 4208.009848886635,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.1297510862350464,
+      "seconds": 5112.447574310005
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "math/fixed-0.00175": {
+    "path": "fine-discovery/math/fixed-0.00175",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00175,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 12,
+      "train_loss": 0.9221509695053101,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 212.08951650187373,
+      "training_peak_allocated_bytes": 19489419264,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9402430057525635,
+      "seconds": 305.6920826341957
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.36625999212265015,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 2046.743757600896,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 1.0242812633514404,
+      "seconds": 2489.133030917961
+    },
+    "best_through_120_at_10": {
+      "step": 10,
+      "train_loss": 0.8397238850593567,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 176.46798055199906,
+      "training_peak_allocated_bytes": 19604834304,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9464656114578247,
+      "seconds": 257.36957998899743
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.13764822483062744,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 4214.016096949577,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.1460115909576416,
+      "seconds": 5075.823751658201
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.00175",
+      "lr": 0.00175,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "mmlu/fixed-0.0005": {
+    "path": "fine-discovery/mmlu/fixed-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 84,
+      "train_loss": 0.3994128704071045,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 1516.8358722496778,
+      "training_peak_allocated_bytes": 18529134592,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6055533289909363,
+      "seconds": 1886.9137522047386
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.32967182993888855,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 2159.0495168841444,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6540904641151428,
+      "seconds": 2585.4373954650946
+    },
+    "best_through_120_at_10": {
+      "step": 80,
+      "train_loss": 0.35595986247062683,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 1444.3770652757958,
+      "training_peak_allocated_bytes": 18477163520,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6121251583099365,
+      "seconds": 1796.1655541569926
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.2936822175979614,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 4469.140484912321,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6744257211685181,
+      "seconds": 5098.620906495955
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "mmlu/fixed-0.001": {
+    "path": "fine-discovery/mmlu/fixed-0.001",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 34,
+      "train_loss": 0.5453386306762695,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 613.2092552715912,
+      "training_peak_allocated_bytes": 18493663744,
+      "training_peak_reserved_bytes": 20434649088,
+      "validation_loss": 0.6521022319793701,
+      "seconds": 867.67345416639
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.42898640036582947,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 2155.470059219282,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6919146776199341,
+      "seconds": 2545.7871116590686
+    },
+    "best_through_120_at_10": {
+      "step": 50,
+      "train_loss": 0.48426342010498047,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 901.9411538378336,
+      "training_peak_allocated_bytes": 18512886272,
+      "training_peak_reserved_bytes": 20436746240,
+      "validation_loss": 0.6636234521865845,
+      "seconds": 1181.7211389942095
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.3689676523208618,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 4488.913257149048,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7229088544845581,
+      "seconds": 5084.535025458317
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.001",
+      "lr": 0.001,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "mmlu/fixed-0.00125": {
+    "path": "fine-discovery/mmlu/fixed-0.00125",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00125,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 84,
+      "train_loss": 0.5744457840919495,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 1517.2687266105786,
+      "training_peak_allocated_bytes": 18529134592,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6581091284751892,
+      "seconds": 1929.9088405128568
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.49400997161865234,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 2156.055608702358,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6994467973709106,
+      "seconds": 2624.5512725580484
+    },
+    "best_through_120_at_10": {
+      "step": 80,
+      "train_loss": 0.4889095425605774,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 1445.4807075201534,
+      "training_peak_allocated_bytes": 18477163520,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6673229932785034,
+      "seconds": 1846.1570256631821
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.4291108548641205,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 4471.522208770271,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7573181390762329,
+      "seconds": 5141.513210759964
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00125",
+      "lr": 0.00125,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "mmlu/fixed-0.0015": {
+    "path": "fine-discovery/mmlu/fixed-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 28,
+      "train_loss": 0.5863841772079468,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 504.1321668229066,
+      "training_peak_allocated_bytes": 18496030208,
+      "training_peak_reserved_bytes": 20434649088,
+      "validation_loss": 0.676851212978363,
+      "seconds": 658.3270030342974
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.523556113243103,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 2155.8152440628037,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7222497463226318,
+      "seconds": 2454.4081869348884
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5978904962539673,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 359.2132126572542,
+      "training_peak_allocated_bytes": 18530862080,
+      "training_peak_reserved_bytes": 20413677568,
+      "validation_loss": 0.6896839141845703,
+      "seconds": 494.8688248982653
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.47719478607177734,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 4482.691656218842,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.744573175907135,
+      "seconds": 4985.589319134131
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "mmlu/fixed-0.00175": {
+    "path": "fine-discovery/mmlu/fixed-0.00175",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00175,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 10,
+      "train_loss": 0.6576318144798279,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 180.0462249829434,
+      "training_peak_allocated_bytes": 18520527872,
+      "training_peak_reserved_bytes": 20392706048,
+      "validation_loss": 0.6589717268943787,
+      "seconds": 305.232472745236
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.518524706363678,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 2137.3590422212146,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7063779830932617,
+      "seconds": 2434.638854456134
+    },
+    "best_through_120_at_10": {
+      "step": 10,
+      "train_loss": 0.6576318144798279,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 180.0462249829434,
+      "training_peak_allocated_bytes": 18520527872,
+      "training_peak_reserved_bytes": 20392706048,
+      "validation_loss": 0.6589717268943787,
+      "seconds": 305.232472745236
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.5588598847389221,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 4458.480418161489,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7356460094451904,
+      "seconds": 4959.767955712974
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00175",
+      "lr": 0.00175,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "race/fixed-0.0005": {
+    "path": "fine-discovery/race/fixed-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 184,
+      "train_loss": 0.29943764209747314,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 3352.788906604983,
+      "training_peak_allocated_bytes": 18506799104,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.3465345501899719,
+      "seconds": 4154.185118942987
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.3752000331878662,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 2193.970407147892,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.38625046610832214,
+      "seconds": 2781.902579820715
+    },
+    "best_through_120_at_10": {
+      "step": 90,
+      "train_loss": 0.402498334646225,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 1648.8068790356629,
+      "training_peak_allocated_bytes": 18502464000,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.3676369786262512,
+      "seconds": 2149.58447182877
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.331241250038147,
+      "rates": {
+        "global": 0.0005
+      },
+      "update_seconds": 4545.7369517460465,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.3541043996810913,
+      "seconds": 5538.410950850695
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  },
+  "race/fixed-0.001": {
+    "path": "fine-discovery/race/fixed-0.001",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 160,
+      "train_loss": 0.41288596391677856,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 2939.2718844264746,
+      "training_peak_allocated_bytes": 18517284864,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.44646918773651123,
+      "seconds": 3658.4598639807664
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.45692986249923706,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 2219.1538132908754,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.4836937487125397,
+      "seconds": 2810.598452372011
+    },
+    "best_through_120_at_10": {
+      "step": 100,
+      "train_loss": 0.5188612937927246,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 1856.6241466337815,
+      "training_peak_allocated_bytes": 18511055872,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.4551905691623688,
+      "seconds": 2384.4502521390095
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.39647990465164185,
+      "rates": {
+        "global": 0.001
+      },
+      "update_seconds": 4560.290184993297,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.45184558629989624,
+      "seconds": 5540.167381078936
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.001",
+      "lr": 0.001,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  },
+  "race/fixed-0.00125": {
+    "path": "fine-discovery/race/fixed-0.00125",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00125,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 64,
+      "train_loss": 0.5251569747924805,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 1182.7717424854636,
+      "training_peak_allocated_bytes": 18510404608,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.46589964628219604,
+      "seconds": 1655.3794113402255
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.49087029695510864,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 2209.306283753831,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5137587785720825,
+      "seconds": 2846.0190937709995
+    },
+    "best_through_120_at_10": {
+      "step": 70,
+      "train_loss": 0.41578859090805054,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 1294.0253883218393,
+      "training_peak_allocated_bytes": 18517886464,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.4669870138168335,
+      "seconds": 1784.2262967112474
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.44141510128974915,
+      "rates": {
+        "global": 0.00125
+      },
+      "update_seconds": 4582.895531385206,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.49547088146209717,
+      "seconds": 5600.360207496211
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.00125",
+      "lr": 0.00125,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  },
+  "race/fixed-0.0015": {
+    "path": "fine-discovery/race/fixed-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 54,
+      "train_loss": 0.5421068668365479,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 988.2400932456367,
+      "training_peak_allocated_bytes": 18526832128,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.4977854788303375,
+      "seconds": 1472.6470717359334
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.5341569185256958,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 2188.9355571344495,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5724668502807617,
+      "seconds": 2865.2715845117345
+    },
+    "best_through_120_at_10": {
+      "step": 50,
+      "train_loss": 0.563193142414093,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 914.9135457086377,
+      "training_peak_allocated_bytes": 18497894400,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5224632620811462,
+      "seconds": 1376.9208606807515
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.49741053581237793,
+      "rates": {
+        "global": 0.0015
+      },
+      "update_seconds": 4536.858079560101,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.545586347579956,
+      "seconds": 5590.8182103559375
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  },
+  "race/fixed-0.00175": {
+    "path": "fine-discovery/race/fixed-0.00175",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00175,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 54,
+      "train_loss": 0.5962223410606384,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 993.6467674910091,
+      "training_peak_allocated_bytes": 18526832128,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5128622055053711,
+      "seconds": 1536.564642882906
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.5704420804977417,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 2195.598176029045,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5652079582214355,
+      "seconds": 2931.1584054860286
+    },
+    "best_through_120_at_10": {
+      "step": 60,
+      "train_loss": 0.5697469115257263,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 1104.5251033334062,
+      "training_peak_allocated_bytes": 18508856832,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5212376117706299,
+      "seconds": 1664.9715124852955
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.528901219367981,
+      "rates": {
+        "global": 0.00175
+      },
+      "update_seconds": 4547.220046960283,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.5693495273590088,
+      "seconds": 5661.2182813542895
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.00175",
+      "lr": 0.00175,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  },
+  "gsm8k/winning-beta-endpoint": {
+    "path": "fine-discovery/gsm8k/winning-beta-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0019247994,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 16,
+      "train_loss": 0.5891611576080322,
+      "rates": {
+        "global": 0.0019247994
+      },
+      "update_seconds": 248.030588675756,
+      "training_peak_allocated_bytes": 18714566144,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6695472002029419,
+      "seconds": 336.7400895766914
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.24379369616508484,
+      "rates": {
+        "global": 0.0019247994
+      },
+      "update_seconds": 1828.6990216337144,
+      "training_peak_allocated_bytes": 18785763840,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7628704309463501,
+      "seconds": 2088.819215708878
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5957845449447632,
+      "rates": {
+        "global": 0.0019247994
+      },
+      "update_seconds": 309.3826140249148,
+      "training_peak_allocated_bytes": 18772219904,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6696599721908569,
+      "seconds": 404.6482621957548
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.12071703374385834,
+      "rates": {
+        "global": 0.0019247994
+      },
+      "update_seconds": 3778.688866342418,
+      "training_peak_allocated_bytes": 18769432064,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.8859641551971436,
+      "seconds": 4252.467694716994
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/winning-beta-endpoint",
+      "lr": 0.0019247994,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "3b3a4c2cf31737813ce4886dfd57482b3f896a4bf4f11b88e38f9be3bdb4ea7d"
+    }
+  },
+  "math/winning-beta-endpoint": {
+    "path": "fine-discovery/math/winning-beta-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0013076838,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 251,
+      "train": 7120
+    },
+    "split_sha256": "e1af7174d00ea182681ce4b66c1704a9cd700c105359cf7f916ecdfec2064584",
+    "best": {
+      "step": 30,
+      "train_loss": 0.783428966999054,
+      "rates": {
+        "global": 0.0013076838
+      },
+      "update_seconds": 510.58504611765966,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9201960563659668,
+      "seconds": 672.4765612171032
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.3423498570919037,
+      "rates": {
+        "global": 0.0013076838
+      },
+      "update_seconds": 2019.6005939240567,
+      "training_peak_allocated_bytes": 19676780544,
+      "training_peak_reserved_bytes": 20583546880,
+      "validation_loss": 0.9934262037277222,
+      "seconds": 2471.632794911042
+    },
+    "best_through_120_at_10": {
+      "step": 30,
+      "train_loss": 0.783428966999054,
+      "rates": {
+        "global": 0.0013076838
+      },
+      "update_seconds": 510.58504611765966,
+      "training_peak_allocated_bytes": 19491006976,
+      "training_peak_reserved_bytes": 20394803200,
+      "validation_loss": 0.9201960563659668,
+      "seconds": 672.4765612171032
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.126908540725708,
+      "rates": {
+        "global": 0.0013076838
+      },
+      "update_seconds": 4217.414979659952,
+      "training_peak_allocated_bytes": 19660742656,
+      "training_peak_reserved_bytes": 20604518400,
+      "validation_loss": 1.1188992261886597,
+      "seconds": 5088.052802918013
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/winning-beta-endpoint",
+      "lr": 0.0013076838,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "math",
+      "prompt_format": "auto",
+      "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "c784130e809a534df224e6c683b5e7ed3b4d89b203c3c96af13d0a4a0b5638b2"
+    }
+  },
+  "mmlu/winning-beta-endpoint": {
+    "path": "fine-discovery/mmlu/winning-beta-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0012554792,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 112,
+      "train_loss": 0.5038233995437622,
+      "rates": {
+        "global": 0.0012554792
+      },
+      "update_seconds": 1985.4372063069604,
+      "training_peak_allocated_bytes": 18476362752,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6791785955429077,
+      "seconds": 2281.643143864814
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.44399499893188477,
+      "rates": {
+        "global": 0.0012554792
+      },
+      "update_seconds": 2127.5742182102986,
+      "training_peak_allocated_bytes": 18492916224,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.6936983466148376,
+      "seconds": 2436.2042722362094
+    },
+    "best_through_120_at_10": {
+      "step": 60,
+      "train_loss": 0.521149218082428,
+      "rates": {
+        "global": 0.0012554792
+      },
+      "update_seconds": 1066.880161555484,
+      "training_peak_allocated_bytes": 18486369792,
+      "training_peak_reserved_bytes": 20436746240,
+      "validation_loss": 0.682266116142273,
+      "seconds": 1276.4666137928143
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.43439236283302307,
+      "rates": {
+        "global": 0.0012554792
+      },
+      "update_seconds": 4416.344938455615,
+      "training_peak_allocated_bytes": 18498087424,
+      "training_peak_reserved_bytes": 20457717760,
+      "validation_loss": 0.7455049753189087,
+      "seconds": 4926.6311175790615
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/winning-beta-endpoint",
+      "lr": 0.0012554792,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "mmlu",
+      "prompt_format": "auto",
+      "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "977f237286e7812a691605dd7e7205de3280cfd9ed59f54a0d55048a53e0bcd6"
+    }
+  },
+  "race/winning-beta-endpoint": {
+    "path": "fine-discovery/race/winning-beta-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001110254,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 87698,
+      "validation": 256
+    },
+    "split_sha256": "5cd15426d04007a6fa75440d669ba430362ed86047f74902a41f9ee2076aaa47",
+    "best": {
+      "step": 194,
+      "train_loss": 0.3817802667617798,
+      "rates": {
+        "global": 0.001110254
+      },
+      "update_seconds": 3522.6908856313676,
+      "training_peak_allocated_bytes": 18527924736,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.4535444378852844,
+      "seconds": 4269.981436423026
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.5094483494758606,
+      "rates": {
+        "global": 0.001110254
+      },
+      "update_seconds": 2185.271294782404,
+      "training_peak_allocated_bytes": 18485403648,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.49506619572639465,
+      "seconds": 2695.857829391025
+    },
+    "best_through_120_at_10": {
+      "step": 70,
+      "train_loss": 0.4248337149620056,
+      "rates": {
+        "global": 0.001110254
+      },
+      "update_seconds": 1279.2224001535214,
+      "training_peak_allocated_bytes": 18517886464,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.46131911873817444,
+      "seconds": 1644.1528505901806
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.4043908715248108,
+      "rates": {
+        "global": 0.001110254
+      },
+      "update_seconds": 4526.686258903239,
+      "training_peak_allocated_bytes": 18507406848,
+      "training_peak_reserved_bytes": 20455620608,
+      "validation_loss": 0.46288391947746277,
+      "seconds": 5436.066679168958
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/winning-beta-endpoint",
+      "lr": 0.001110254,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 250,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 0,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "race",
+      "prompt_format": "auto",
+      "dataset_revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 1,
+      "draws": 32000,
+      "position_sha256": "82b67d05496fcf978b4aea7bdf9ee4f1272af6760b8534a6f6b511c0db08c631"
+    }
+  }
+}

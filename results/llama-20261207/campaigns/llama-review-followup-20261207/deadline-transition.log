@@ -1,0 +1,3 @@
+Scheduler paused; draining existing workers without interrupting training
+All current workers finished; original scheduler exited
+Priority scheduler running; all original experiments retained

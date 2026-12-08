@@ -1,0 +1,20 @@
+{
+  "math": {
+    "fixed_source": "fine-discovery/math/fixed-0.0005",
+    "fixed_lr": 0.0005,
+    "beta": 0.95,
+    "adaptive_source": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/beta/beta-0.95"
+  },
+  "mmlu": {
+    "fixed_source": "fine-discovery/mmlu/fixed-0.0005",
+    "fixed_lr": 0.0005,
+    "beta": 0.75,
+    "adaptive_source": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/mmlu/beta/beta-0.75"
+  },
+  "race": {
+    "fixed_source": "fine-discovery/race/fixed-0.0005",
+    "fixed_lr": 0.0005,
+    "beta": 0.95,
+    "adaptive_source": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/race/beta/beta-0.95"
+  }
+}

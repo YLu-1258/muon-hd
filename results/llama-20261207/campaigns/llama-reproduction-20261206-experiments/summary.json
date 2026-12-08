@@ -1,0 +1,185 @@
+{
+  "stages": {
+    "pilot24": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 144.4584238640964
+    },
+    "short40": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 240.65059639327228
+    },
+    "paired20": {
+      "state": "complete",
+      "attempt": 2,
+      "elapsed_seconds": 177.7216341770254
+    },
+    "sampled256": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 296.8046155520715
+    },
+    "aime1024": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 151.6348954611458
+    },
+    "diagnostics": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 11.287052929401398
+    },
+    "mnist": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 226.99785419227555
+    },
+    "paper120-grid": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 3867.0021889349446
+    },
+    "paper120-beta": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 3788.8981625339948
+    },
+    "full250": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 64821.2184494026
+    }
+  },
+  "training_runs": 132,
+  "aggregate_recorded_update_seconds": 402791.2705500359,
+  "costs_by_phase": {
+    "mnist": {
+      "trials": 6,
+      "updates": 281400,
+      "recorded_update_seconds": 0,
+      "aggregate_run_seconds": 1233.704037381336
+    },
+    "full250/math/grid": {
+      "trials": 15,
+      "updates": 3750,
+      "recorded_update_seconds": 64114.04228124535,
+      "aggregate_run_seconds": 98362.03484371444
+    },
+    "full250/math/control": {
+      "trials": 1,
+      "updates": 250,
+      "recorded_update_seconds": 4148.192124038935,
+      "aggregate_run_seconds": 5014.380520734005
+    },
+    "full250/math/beta": {
+      "trials": 5,
+      "updates": 1250,
+      "recorded_update_seconds": 20961.09350067284,
+      "aggregate_run_seconds": 25734.826984717045
+    },
+    "full250/gsm8k/control": {
+      "trials": 2,
+      "updates": 500,
+      "recorded_update_seconds": 7474.580435574986,
+      "aggregate_run_seconds": 8474.242492167745
+    },
+    "full250/gsm8k/grid": {
+      "trials": 15,
+      "updates": 3750,
+      "recorded_update_seconds": 58108.90897014737,
+      "aggregate_run_seconds": 76806.24432632094
+    },
+    "full250/gsm8k/beta": {
+      "trials": 5,
+      "updates": 1250,
+      "recorded_update_seconds": 18934.091282669455,
+      "aggregate_run_seconds": 21904.58997680433
+    },
+    "full250/race/control": {
+      "trials": 1,
+      "updates": 250,
+      "recorded_update_seconds": 4533.856753100175,
+      "aggregate_run_seconds": 5455.303275111131
+    },
+    "full250/race/beta": {
+      "trials": 5,
+      "updates": 1250,
+      "recorded_update_seconds": 22783.626070032828,
+      "aggregate_run_seconds": 27953.386577906553
+    },
+    "full250/race/grid": {
+      "trials": 15,
+      "updates": 3750,
+      "recorded_update_seconds": 68162.45734809805,
+      "aggregate_run_seconds": 81414.57710571168
+    },
+    "full250/mmlu/control": {
+      "trials": 1,
+      "updates": 250,
+      "recorded_update_seconds": 4416.95696268091,
+      "aggregate_run_seconds": 4920.75236423919
+    },
+    "full250/mmlu/grid": {
+      "trials": 15,
+      "updates": 3750,
+      "recorded_update_seconds": 67639.52448826609,
+      "aggregate_run_seconds": 77818.27174746338
+    },
+    "full250/mmlu/beta": {
+      "trials": 5,
+      "updates": 1250,
+      "recorded_update_seconds": 22417.82341923099,
+      "aggregate_run_seconds": 25481.72672023019
+    },
+    "paired20/mmlu/grid": {
+      "trials": 2,
+      "updates": 40,
+      "recorded_update_seconds": 75.08707384904847,
+      "aggregate_run_seconds": 199.19986587110907
+    },
+    "paired20/race/grid": {
+      "trials": 2,
+      "updates": 40,
+      "recorded_update_seconds": 75.97337321192026,
+      "aggregate_run_seconds": 192.53739989781752
+    },
+    "paired20/math/grid": {
+      "trials": 2,
+      "updates": 40,
+      "recorded_update_seconds": 75.94443697901443,
+      "aggregate_run_seconds": 168.58188554318622
+    },
+    "paper120/gsm8k/grid": {
+      "trials": 15,
+      "updates": 1800,
+      "recorded_update_seconds": 27281.673499004915,
+      "aggregate_run_seconds": 29136.78189459443
+    },
+    "paper120/gsm8k/control": {
+      "trials": 1,
+      "updates": 120,
+      "recorded_update_seconds": 1795.6871031327173,
+      "aggregate_run_seconds": 1858.0353559632786
+    },
+    "paper120/gsm8k/beta": {
+      "trials": 5,
+      "updates": 600,
+      "recorded_update_seconds": 9003.47670279909,
+      "aggregate_run_seconds": 9360.893320792355
+    },
+    "pilot24/gsm8k/grid": {
+      "trials": 7,
+      "updates": 168,
+      "recorded_update_seconds": 296.1365611697547,
+      "aggregate_run_seconds": 711.6196176921949
+    },
+    "short40/gsm8k/grid": {
+      "trials": 7,
+      "updates": 280,
+      "recorded_update_seconds": 492.1381641314365,
+      "aggregate_run_seconds": 1304.2157412124798
+    }
+  },
+  "note": "Update time excludes validation and checkpoint writes; MNIST has no update timer."
+}

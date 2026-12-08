@@ -1,0 +1,30 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": null,
+  "batch_size": 16,
+  "prompt_format": "plain",
+  "max_new_tokens": 512,
+  "checkpoint": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+  "best_checkpoint": {
+    "step": 62,
+    "validation_loss": 0.6046496629714966
+  },
+  "tasks": {
+    "gsm8k": {
+      "correct": 284,
+      "total": 1319,
+      "available": 1319,
+      "parsed": 1307,
+      "accuracy": 0.21531463229719486,
+      "seconds": 337.31471784226596,
+      "dataset": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "split": "test",
+      "flexible_correct": 284,
+      "flexible_accuracy": 0.21531463229719486
+    }
+  }
+}

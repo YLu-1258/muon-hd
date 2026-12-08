@@ -111,7 +111,9 @@ def reference_jobs(root, lr, suite):
             "split_seed", "val_size", "max_length", "model", "model_revision",
             "dataset_revision", "device", "granularity")
     optional = {"task": "gsm8k", "prompt_format": "auto", "train_size": None,
-                "no_gradient_checkpointing": False, "save_best": False, "checkpoint_dtype": "float32"}
+                "no_gradient_checkpointing": False, "save_best": False, "checkpoint_dtype": "float32",
+                "validation_microbatch": None}
+    optional.update(schedule="constant", end_factor=0.0, warmup_steps=0)
     settings = []
     for (name, path), (mode, beta) in zip(references.items(), (("fixed", 0), ("multiplicative", .02))):
         config = json.loads((path / "config.json").read_text())

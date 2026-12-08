@@ -1,0 +1,39 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": null,
+  "batch_size": 4,
+  "prompt_format": "auto",
+  "max_new_tokens": 1024,
+  "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/beta/beta-0.95",
+  "best_checkpoint": {
+    "step": 12,
+    "validation_loss": 0.9436963796615601
+  },
+  "tasks": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 141.8085078280419,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.0,
+      "seconds": 139.72211191663519,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  }
+}

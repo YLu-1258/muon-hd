@@ -1,0 +1,57 @@
+{
+  "stages": {
+    "pilot24": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 144.4584238640964
+    },
+    "short40": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 240.65059639327228
+    },
+    "paired20": {
+      "state": "complete",
+      "attempt": 2,
+      "elapsed_seconds": 177.7216341770254
+    },
+    "sampled256": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 296.8046155520715
+    },
+    "aime1024": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 151.6348954611458
+    },
+    "diagnostics": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 11.287052929401398
+    },
+    "mnist": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 226.99785419227555
+    },
+    "paper120-grid": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 3867.0021889349446
+    },
+    "paper120-beta": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 3788.8981625339948
+    },
+    "full250": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 64821.2184494026
+    }
+  },
+  "state": "complete",
+  "pid": 4009703,
+  "updated_utc": "2026-12-07T06:30:27Z"
+}

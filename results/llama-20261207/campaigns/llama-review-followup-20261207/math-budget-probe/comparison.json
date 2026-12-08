@@ -1,0 +1,26 @@
+{
+  "results": {
+    "base": {
+      "total": 256,
+      "correct_512": 8,
+      "correct_1024": 10,
+      "gained": 4,
+      "lost": 2
+    },
+    "fixed": {
+      "total": 256,
+      "correct_512": 11,
+      "correct_1024": 12,
+      "gained": 2,
+      "lost": 1
+    },
+    "hd": {
+      "total": 256,
+      "correct_512": 8,
+      "correct_1024": 10,
+      "gained": 6,
+      "lost": 4
+    }
+  },
+  "note": "Same old selected checkpoints and same 256 questions. Diagnostic generation-budget comparison; not a full-test score."
+}

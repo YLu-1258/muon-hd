@@ -1,0 +1,23 @@
+{
+  "gsm8k-seed-1-fixed": "core120/seed-1/fixed-0.00025",
+  "gsm8k-seed-1-adaptive": "core120/seed-1/mult-0.1",
+  "gsm8k-seed-1-additive": "core120/seed-1/add-1e-06",
+  "gsm8k-seed-1-schedule": "core120/seed-1/linear-0.001",
+  "gsm8k-seed-1-beta75": "core120/seed-1/mult-0.75",
+  "gsm8k-seed-1-matched-endpoint": "core-endpoints/seed-1/from-mult-0.75",
+  "gsm8k-seed-1-fixed-literal": "core120/seed-1/fixed-0.00186",
+  "gsm8k-seed-2-fixed": "core120/seed-2/fixed-0.00025",
+  "gsm8k-seed-2-adaptive": "core120/seed-2/mult-0.02",
+  "gsm8k-seed-2-additive": "core120/seed-2/add-1e-06",
+  "gsm8k-seed-2-schedule": "core120/seed-2/linear-0.001",
+  "gsm8k-seed-2-beta75": "core120/seed-2/mult-0.75",
+  "gsm8k-seed-2-matched-endpoint": "core-endpoints/seed-2/from-mult-0.75",
+  "gsm8k-seed-2-fixed-literal": "core120/seed-2/fixed-0.00186",
+  "gsm8k-seed-3-fixed": "core120/seed-3/fixed-0.0005",
+  "gsm8k-seed-3-adaptive": "core120/seed-3/mult-0.75",
+  "gsm8k-seed-3-additive": "core120/seed-3/add-1e-06",
+  "gsm8k-seed-3-schedule": "core120/seed-3/linear-0.001",
+  "gsm8k-seed-3-beta75": "core120/seed-3/mult-0.75",
+  "gsm8k-seed-3-matched-endpoint": "core-endpoints/seed-3/from-mult-0.75",
+  "gsm8k-seed-3-fixed-literal": "core120/seed-3/fixed-0.00186"
+}

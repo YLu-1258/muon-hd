@@ -68,7 +68,7 @@ def grade(task, completion, gold):
 
 @torch.inference_mode()
 def predict(model, tokenizer, task, examples, device, max_new_tokens, prompt_format="auto"):
-    if prompt_format == "plain":
+    if prompt_format == "plain" or not tokenizer.chat_template:
         prompts = [data.plain_prompt(question) for question, _ in examples]
         batch = tokenizer(prompts, add_special_tokens=False, padding=True, return_tensors="pt").to(device)
     else:
@@ -123,10 +123,7 @@ def run(args):
         with (args.output / f"{task}.jsonl").open("w") as output:
             for start_index in range(0, len(indices), args.batch_size):
                 batch = indices[start_index:start_index + args.batch_size]
-                if args.prompt_format == "plain":
-                    examples = [(rows[i]["question"], rows[i]["answer"]) for i in batch]
-                else:
-                    examples = [data.prompt_and_answer(task, rows[i]) for i in batch]
+                examples = [data.example_text(tokenizer, task, rows[i], args.prompt_format) for i in batch]
                 completions = predict(model, tokenizer, task, examples, args.device, args.max_new_tokens,
                                       args.prompt_format)
                 for i, (_, gold), completion in zip(batch, examples, completions, strict=True):
@@ -138,6 +135,8 @@ def run(args):
                         row["flexible_correct"] = gsm8k_flexible_correct(completion, gold)
                         flexible_correct += row["flexible_correct"]
                     output.write(json.dumps(row) + "\n")
+                output.flush()
+                print(f"{task}: {min(start_index + len(batch), len(indices))}/{len(indices)} scored", flush=True)
         manifest["tasks"][task] = dict(correct=correct, total=len(indices), available=len(rows), parsed=parsed,
                                        accuracy=correct / len(indices), seconds=time.monotonic() - start,
                                        dataset=data.DATASETS[task], revision=data.REVISIONS[task], split=split)
@@ -169,8 +168,6 @@ def main():
         parser.error("Batch size, token limit and example limit must be positive")
     if len(set(args.tasks)) != len(args.tasks):
         parser.error("Tasks must be distinct")
-    if args.prompt_format == "plain" and args.tasks != ["gsm8k"]:
-        parser.error("The plain paper prompt is only supported for GSM8K")
     run(args)
 
 

@@ -1,0 +1,79 @@
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'algebra' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:00 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'counting_and_probability' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/counting_and_probability/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:01 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'geometry' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/geometry/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:03 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'intermediate_algebra' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/intermediate_algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:04 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'number_theory' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/number_theory/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:05 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'prealgebra' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/prealgebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:07 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'precalculus' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/EleutherAI___hendrycks_math/precalculus/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Sun Dec  6 09:53:08 2026).
+math: 4/256 scored
+math: 8/256 scored
+math: 12/256 scored
+math: 16/256 scored
+math: 20/256 scored
+math: 24/256 scored
+math: 28/256 scored
+math: 32/256 scored
+math: 36/256 scored
+math: 40/256 scored
+math: 44/256 scored
+math: 48/256 scored
+math: 52/256 scored
+math: 56/256 scored
+math: 60/256 scored
+math: 64/256 scored
+math: 68/256 scored
+math: 72/256 scored
+math: 76/256 scored
+math: 80/256 scored
+math: 84/256 scored
+math: 88/256 scored
+math: 92/256 scored
+math: 96/256 scored
+math: 100/256 scored
+math: 104/256 scored
+math: 108/256 scored
+math: 112/256 scored
+math: 116/256 scored
+math: 120/256 scored
+math: 124/256 scored
+math: 128/256 scored
+math: 132/256 scored
+math: 136/256 scored
+math: 140/256 scored
+math: 144/256 scored
+math: 148/256 scored
+math: 152/256 scored
+math: 156/256 scored
+math: 160/256 scored
+math: 164/256 scored
+math: 168/256 scored
+math: 172/256 scored
+math: 176/256 scored
+math: 180/256 scored
+math: 184/256 scored
+math: 188/256 scored
+math: 192/256 scored
+math: 196/256 scored
+math: 200/256 scored
+math: 204/256 scored
+math: 208/256 scored
+math: 212/256 scored
+math: 216/256 scored
+math: 220/256 scored
+math: 224/256 scored
+math: 228/256 scored
+math: 232/256 scored
+math: 236/256 scored
+math: 240/256 scored
+math: 244/256 scored
+math: 248/256 scored
+math: 252/256 scored
+math: 256/256 scored
+math: 9/256 (parsed 245/256)

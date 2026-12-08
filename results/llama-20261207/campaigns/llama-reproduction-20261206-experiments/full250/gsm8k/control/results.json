@@ -1,0 +1,108 @@
+{
+  "paper-control": {
+    "path": "gsm8k/control/paper-control",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.00186,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 24,
+      "train_loss": 0.566402792930603,
+      "rates": {
+        "global": 0.00186
+      },
+      "update_seconds": 366.6758541078307,
+      "validation_loss": 0.6646544933319092,
+      "seconds": 493.86223418079317
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.23830628395080566,
+      "rates": {
+        "global": 0.00186
+      },
+      "update_seconds": 1796.7761264983565,
+      "validation_loss": 0.7571804523468018,
+      "seconds": 2080.9551350506954
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5942867994308472,
+      "rates": {
+        "global": 0.00186
+      },
+      "update_seconds": 307.2358234631829,
+      "validation_loss": 0.6663526296615601,
+      "seconds": 421.7585287326947
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.11178331822156906,
+      "rates": {
+        "global": 0.00186
+      },
+      "update_seconds": 3726.0084962644614,
+      "validation_loss": 0.8667333126068115,
+      "seconds": 4222.775551245082
+    }
+  },
+  "learned-endpoint": {
+    "path": "gsm8k/control/learned-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001686209,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 26,
+      "train_loss": 0.5240002870559692,
+      "rates": {
+        "global": 0.001686209
+      },
+      "update_seconds": 396.50779496878386,
+      "validation_loss": 0.658039391040802,
+      "seconds": 530.1372534777038
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.22674354910850525,
+      "rates": {
+        "global": 0.001686209
+      },
+      "update_seconds": 1805.88960884884,
+      "validation_loss": 0.7489931583404541,
+      "seconds": 2094.5078391828574
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.5918331146240234,
+      "rates": {
+        "global": 0.001686209
+      },
+      "update_seconds": 305.91235483810306,
+      "validation_loss": 0.6604944467544556,
+      "seconds": 417.8253453937359
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.11175572872161865,
+      "rates": {
+        "global": 0.001686209
+      },
+      "update_seconds": 3748.5719393105246,
+      "validation_loss": 0.8567390441894531,
+      "seconds": 4251.466940922663
+    }
+  }
+}

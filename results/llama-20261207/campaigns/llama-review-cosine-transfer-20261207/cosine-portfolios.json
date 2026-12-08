@@ -1,0 +1,23 @@
+{
+  "1": {
+    "cosine-0.0005": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+    "cosine-0.001": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/cosine-0.001",
+    "cosine-0.0015": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
+    "cosine-0.001791": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
+    "cosine-0.002": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/cosine-0.002"
+  },
+  "2": {
+    "cosine-0.0005": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+    "cosine-0.001": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/cosine-0.001",
+    "cosine-0.0015": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
+    "cosine-0.001791": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
+    "cosine-0.002": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/cosine-0.002"
+  },
+  "3": {
+    "cosine-0.0005": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+    "cosine-0.001": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/cosine-0.001",
+    "cosine-0.0015": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
+    "cosine-0.001791": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
+    "cosine-0.002": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/cosine-0.002"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "comparisons": {
+    "base": {
+      "calculator_markup": 0,
+      "gained": 0,
+      "lost": 0
+    },
+    "fixed": {
+      "calculator_markup": 249,
+      "gained": 30,
+      "lost": 1
+    },
+    "hd": {
+      "calculator_markup": 252,
+      "gained": 18,
+      "lost": 1
+    }
+  },
+  "training_draws": 320,
+  "distinct_training_rows": 293
+}

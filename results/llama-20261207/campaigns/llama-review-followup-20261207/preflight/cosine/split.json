@@ -1,0 +1,36 @@
+{
+  "indices": {
+    "validation": [
+      1458,
+      3620,
+      6312,
+      4833
+    ],
+    "train": [
+      5032,
+      1914,
+      1258,
+      5173,
+      3457,
+      3341,
+      1740,
+      1770,
+      6698,
+      4207,
+      7373,
+      5862,
+      3248,
+      5189,
+      4307,
+      4225
+    ]
+  },
+  "source_splits": {
+    "train": "train",
+    "validation": "train"
+  },
+  "dropped_no_response": {
+    "validation": 0,
+    "train": 0
+  }
+}

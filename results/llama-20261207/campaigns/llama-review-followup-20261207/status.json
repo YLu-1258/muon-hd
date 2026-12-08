@@ -1,0 +1,52 @@
+{
+  "stages": {
+    "core120": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 8715.509795885067
+    },
+    "core-endpoints": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 2113.4339750041254
+    },
+    "priority-evaluation": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 1263.3367209001444
+    },
+    "cosine-extension": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 5246.08094769204
+    },
+    "overhead": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 1263.9114960520528
+    },
+    "math-budget-probe": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 1112.735093953088
+    },
+    "fine-discovery": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 12330.752085758839
+    },
+    "cross250": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 16025.189418394119
+    },
+    "cross-endpoints": {
+      "state": "running",
+      "attempt": 1
+    }
+  },
+  "state": "running",
+  "pid": 4047365,
+  "updated_utc": "2026-12-08T00:56:30Z",
+  "error": ""
+}

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/smahapatra/muon-hd/experiments/llama/train.py", line 189, in <module>
+    main()
+  File "/home/smahapatra/muon-hd/experiments/llama/train.py", line 181, in main
+    train(a, log)
+  File "/home/smahapatra/muon-hd/experiments/llama/train.py", line 120, in train
+    train_loss = loss_pass(model, data.sample(rows["train"], a.batch_size, generator), a, pad, True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/smahapatra/muon-hd/experiments/llama/train.py", line 66, in loss_pass
+    batch_loss = supervised_loss(model, **batch) if selective else model(**batch).loss
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/smahapatra/muon-hd/experiments/llama/train.py", line 51, in supervised_loss
+    return cross_entropy(logits.float(), targets[supervised])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/smahapatra/muon-hd/.venv/lib/python3.11/site-packages/torch/nn/functional.py", line 3494, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 296.00 MiB. GPU 0 has a total capacity of 23.55 GiB of which 104.19 MiB is free. Process 3722023 has 1.78 GiB memory in use. Including non-PyTorch memory, this process has 21.61 GiB memory in use. Of the allocated memory 21.26 GiB is allocated by PyTorch, and 93.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,90 @@
+{
+  "fixed-0.0003": {
+    "path": "race/grid/fixed-0.0003",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0003,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 1022,
+      "validation": 48
+    },
+    "split_sha256": "0e9ab6bd393ae57e8b8233b61a0ee3040dbb9dd495e315e98174b1aefca5e6ee",
+    "best": {
+      "step": 10,
+      "train_loss": 0.5965974926948547,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 19.02457591239363,
+      "validation_loss": 0.7134106755256653,
+      "seconds": 74.29209045181051
+    },
+    "step120": null,
+    "best_through_120_at_10": {
+      "step": 10,
+      "train_loss": 0.5965974926948547,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 19.02457591239363,
+      "validation_loss": 0.7134106755256653,
+      "seconds": 74.29209045181051
+    },
+    "last": {
+      "step": 20,
+      "train_loss": 0.6735703349113464,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 38.3150789369829,
+      "validation_loss": 0.7385114431381226,
+      "seconds": 96.2856864137575
+    }
+  },
+  "multiplicative-0.0003": {
+    "path": "race/grid/multiplicative-0.0003",
+    "mode": "multiplicative",
+    "beta": 0.5,
+    "initial_lr": 0.0003,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 1022,
+      "validation": 48
+    },
+    "split_sha256": "0e9ab6bd393ae57e8b8233b61a0ee3040dbb9dd495e315e98174b1aefca5e6ee",
+    "best": {
+      "step": 15,
+      "train_loss": 0.5425213575363159,
+      "rates": {
+        "global": 0.0003673037194517933
+      },
+      "update_seconds": 28.228748773690313,
+      "validation_loss": 0.7187134623527527,
+      "seconds": 85.60474251024425
+    },
+    "step120": null,
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.722075343132019,
+      "rates": {
+        "global": 0.00036735969696466663
+      },
+      "update_seconds": 37.65829427493736,
+      "validation_loss": 0.7371726036071777,
+      "seconds": 96.25171348406002
+    },
+    "last": {
+      "step": 20,
+      "train_loss": 0.722075343132019,
+      "rates": {
+        "global": 0.00036735969696466663
+      },
+      "update_seconds": 37.65829427493736,
+      "validation_loss": 0.7371726036071777,
+      "seconds": 96.25171348406002
+    }
+  }
+}

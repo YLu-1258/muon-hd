@@ -1,0 +1,90 @@
+{
+  "fixed-0.0003": {
+    "path": "math/grid/fixed-0.0003",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0003,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 48,
+      "train": 1005
+    },
+    "split_sha256": "f729ff987cad4a98982a54717185229f223f1907fee29a3a80c48d85e7ac7b22",
+    "best": {
+      "step": 15,
+      "train_loss": 1.0580236911773682,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 28.614501113072038,
+      "validation_loss": 0.9567254781723022,
+      "seconds": 90.83969236211851
+    },
+    "step120": null,
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.8290868997573853,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 38.03310515685007,
+      "validation_loss": 0.9586079120635986,
+      "seconds": 101.55773496208712
+    },
+    "last": {
+      "step": 20,
+      "train_loss": 0.8290868997573853,
+      "rates": {
+        "global": 0.0003
+      },
+      "update_seconds": 38.03310515685007,
+      "validation_loss": 0.9586079120635986,
+      "seconds": 101.55773496208712
+    }
+  },
+  "multiplicative-0.0003": {
+    "path": "math/grid/multiplicative-0.0003",
+    "mode": "multiplicative",
+    "beta": 0.5,
+    "initial_lr": 0.0003,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 48,
+      "train": 1005
+    },
+    "split_sha256": "f729ff987cad4a98982a54717185229f223f1907fee29a3a80c48d85e7ac7b22",
+    "best": {
+      "step": 15,
+      "train_loss": 1.0558193922042847,
+      "rates": {
+        "global": 0.0003188763864841813
+      },
+      "update_seconds": 28.407759911380708,
+      "validation_loss": 0.9588403105735779,
+      "seconds": 56.41098254593089
+    },
+    "step120": null,
+    "best_through_120_at_10": {
+      "step": 10,
+      "train_loss": 0.9553259611129761,
+      "rates": {
+        "global": 0.0003153402579953828
+      },
+      "update_seconds": 18.7732271743007,
+      "validation_loss": 0.9606298804283142,
+      "seconds": 40.042490770109
+    },
+    "last": {
+      "step": 20,
+      "train_loss": 0.8300942182540894,
+      "rates": {
+        "global": 0.00031898609179927266
+      },
+      "update_seconds": 37.91133182216436,
+      "validation_loss": 0.961495041847229,
+      "seconds": 67.0241505810991
+    }
+  }
+}

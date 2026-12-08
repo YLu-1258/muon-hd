@@ -1,0 +1,55 @@
+{
+  "learned-endpoint": {
+    "path": "mmlu/control/learned-endpoint",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0014970677,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "train": 99669,
+      "validation": 256
+    },
+    "split_sha256": "2c62186de34963729b66ea78a5135c14d6919981e28e8af02dd85c321635ac4b",
+    "best": {
+      "step": 116,
+      "train_loss": 0.5946359634399414,
+      "rates": {
+        "global": 0.0014970677
+      },
+      "update_seconds": 2060.9608554388396,
+      "validation_loss": 0.6756823062896729,
+      "seconds": 2355.8721293071285
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.5264840722084045,
+      "rates": {
+        "global": 0.0014970677
+      },
+      "update_seconds": 2131.5692636640742,
+      "validation_loss": 0.7105024456977844,
+      "seconds": 2432.7268162411638
+    },
+    "best_through_120_at_10": {
+      "step": 50,
+      "train_loss": 0.5850712060928345,
+      "rates": {
+        "global": 0.0014970677
+      },
+      "update_seconds": 887.4048702502623,
+      "validation_loss": 0.694640040397644,
+      "seconds": 1073.35519402707
+    },
+    "last": {
+      "step": 250,
+      "train_loss": 0.45435798168182373,
+      "rates": {
+        "global": 0.0014970677
+      },
+      "update_seconds": 4416.95696268091,
+      "validation_loss": 0.7401963472366333,
+      "seconds": 4920.75236423919
+    }
+  }
+}

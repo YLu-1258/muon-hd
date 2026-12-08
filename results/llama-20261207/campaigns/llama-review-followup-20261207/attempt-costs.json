@@ -1,0 +1,5 @@
+{
+  "attempts": [],
+  "recorded_update_seconds": 0,
+  "note": "Recorded partial-update time is a lower bound on failed-attempt compute."
+}

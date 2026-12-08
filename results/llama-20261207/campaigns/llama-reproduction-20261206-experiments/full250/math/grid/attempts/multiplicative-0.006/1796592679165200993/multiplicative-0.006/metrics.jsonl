@@ -1,0 +1,2 @@
+{"step": 0, "validation_loss": 1.0786261558532715, "rates": {"global": 0.006}, "seconds": 17.00126222986728}
+{"step": 1, "train_loss": 1.0858969688415527, "rates": {"global": 0.006}, "update_seconds": 18.164634528104216, "seconds": 35.1665545841679}

@@ -1,0 +1,133 @@
+{
+  "suite": "llama",
+  "jobs": {
+    "fixed-0.002": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.002"
+    ],
+    "additive-0.002": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.002"
+    ],
+    "multiplicative-0.002": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.002"
+    ],
+    "fixed-0.006": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.006"
+    ],
+    "additive-0.006": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.006"
+    ],
+    "multiplicative-0.006": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.006"
+    ],
+    "fixed-0.02": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.02"
+    ],
+    "additive-0.02": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.02"
+    ],
+    "multiplicative-0.02": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.02"
+    ],
+    "fixed-0.06": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.06"
+    ],
+    "additive-0.06": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.06"
+    ],
+    "multiplicative-0.06": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.06"
+    ],
+    "fixed-0.2": [
+      "--mode",
+      "fixed",
+      "--lr",
+      "0.2"
+    ],
+    "additive-0.2": [
+      "--mode",
+      "additive",
+      "--lr",
+      "0.2"
+    ],
+    "multiplicative-0.2": [
+      "--mode",
+      "multiplicative",
+      "--lr",
+      "0.2"
+    ]
+  },
+  "extra": [
+    "--model",
+    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "--model-revision",
+    "local",
+    "--task",
+    "gsm8k",
+    "--dataset-revision",
+    "740312add88f781978c0658806c59bc2815b9866",
+    "--steps",
+    "250",
+    "--eval-every",
+    "2",
+    "--microbatch",
+    "1",
+    "--batch-size",
+    "128",
+    "--val-size",
+    "256",
+    "--max-length",
+    "1024",
+    "--seed",
+    "0",
+    "--split-seed",
+    "42",
+    "--aux-lr",
+    "2e-5",
+    "--granularity",
+    "global",
+    "--prompt-format",
+    "plain",
+    "--save-best",
+    "--checkpoint-dtype",
+    "bfloat16",
+    "--validation-microbatch",
+    "4"
+  ],
+  "references": {}
+}

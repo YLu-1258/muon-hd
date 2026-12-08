@@ -1,0 +1,13 @@
+Using the latest cached version of the dataset since opencompass/AIME2025 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'AIME2025-I' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/opencompass___aime2025/AIME2025-I/0.0.0/a6ad95f611d72cf628a80b58bd0432ef6638f958 (last modified on Sun Dec  6 09:53:24 2026).
+Using the latest cached version of the dataset since opencompass/AIME2025 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'AIME2025-II' at /home/smahapatra/muon-hd/.cache/huggingface/datasets/opencompass___aime2025/AIME2025-II/0.0.0/a6ad95f611d72cf628a80b58bd0432ef6638f958 (last modified on Sun Dec  6 09:53:25 2026).
+aime25: 4/30 scored
+aime25: 8/30 scored
+aime25: 12/30 scored
+aime25: 16/30 scored
+aime25: 20/30 scored
+aime25: 24/30 scored
+aime25: 28/30 scored
+aime25: 30/30 scored
+aime25: 0/30 (parsed 0/30)

@@ -1,0 +1,25 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": 256,
+  "batch_size": 4,
+  "prompt_format": "auto",
+  "max_new_tokens": 256,
+  "checkpoint": null,
+  "best_checkpoint": null,
+  "tasks": {
+    "math": {
+      "correct": 9,
+      "total": 256,
+      "available": 5000,
+      "parsed": 245,
+      "accuracy": 0.03515625,
+      "seconds": 287.31836839579046,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  }
+}

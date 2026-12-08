@@ -1,0 +1,36 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": null,
+  "batch_size": 4,
+  "prompt_format": "auto",
+  "max_new_tokens": 1024,
+  "checkpoint": null,
+  "best_checkpoint": null,
+  "tasks": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 1,
+      "accuracy": 0.0,
+      "seconds": 138.25670959381387,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 0,
+      "accuracy": 0.0,
+      "seconds": 140.70927363773808,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  }
+}

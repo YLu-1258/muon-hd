@@ -1,0 +1,53 @@
+{
+  "1": {
+    "beta75": {
+      "path": "core-endpoints/seed-1/from-mult-0.75",
+      "source": "core120/seed-1/mult-0.75",
+      "rate": 0.0017519892
+    },
+    "best_dev": {
+      "path": "core-endpoints/seed-1/from-mult-0.1",
+      "source": "core120/seed-1/mult-0.1",
+      "rate": 0.0019595661
+    },
+    "best_final": {
+      "path": "core-endpoints/seed-1/from-mult-0.75",
+      "source": "core120/seed-1/mult-0.75",
+      "rate": 0.0017519892
+    }
+  },
+  "2": {
+    "beta75": {
+      "path": "core-endpoints/seed-2/from-mult-0.75",
+      "source": "core120/seed-2/mult-0.75",
+      "rate": 0.0017824907
+    },
+    "best_dev": {
+      "path": "core-endpoints/seed-2/from-mult-0.02",
+      "source": "core120/seed-2/mult-0.02",
+      "rate": 0.0019925876
+    },
+    "best_final": {
+      "path": "core-endpoints/seed-2/from-mult-0.95",
+      "source": "core120/seed-2/mult-0.95",
+      "rate": 0.0017395588
+    }
+  },
+  "3": {
+    "beta75": {
+      "path": "core-endpoints/seed-3/from-mult-0.75",
+      "source": "core120/seed-3/mult-0.75",
+      "rate": 0.0017696104
+    },
+    "best_dev": {
+      "path": "core-endpoints/seed-3/from-mult-0.75",
+      "source": "core120/seed-3/mult-0.75",
+      "rate": 0.0017696104
+    },
+    "best_final": {
+      "path": "core-endpoints/seed-3/from-mult-0.95",
+      "source": "core120/seed-3/mult-0.95",
+      "rate": 0.0017253098
+    }
+  }
+}

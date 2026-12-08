@@ -1,0 +1,32 @@
+{
+  "as_of_utc": "2026-12-06T21:32:53Z",
+  "full250_grid_status": {
+    "complete": 53,
+    "running": 7
+  },
+  "short40_five_percent": {
+    "fixed_grid": {
+      "updates": 125,
+      "run_seconds": 669.6584733291529,
+      "update_seconds": 220.76701541198418
+    },
+    "adaptive_two_start_portfolio": {
+      "updates": 40,
+      "run_seconds": 211.71995881805196,
+      "update_seconds": 70.6988390381448
+    },
+    "matched_start": {
+      "fixed-0.0003": {
+        "updates": 25,
+        "run_seconds": 155.79242025874555,
+        "update_seconds": 43.45074335671961
+      },
+      "multiplicative-0.0003": {
+        "updates": 20,
+        "run_seconds": 118.89872903097421,
+        "update_seconds": 35.44546266971156
+      }
+    }
+  },
+  "interpretation": "Conditional cost-to-target result. Pilot/start-selection and beta-tuning costs are not included in these short40 portfolio figures. At 1% tolerance neither adaptive trial reached the target. Full250 beta anchors are selected using the fixed grid, so this design alone does not demonstrate eliminating the fixed-grid search."
+}

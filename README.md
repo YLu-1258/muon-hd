@@ -1,5 +1,16 @@
 # Muon hypergradient experiments
 
+## December 2026 Llama results
+
+The expanded Llama 3.2 1B study covers GSM8K, MATH, MMLU, RACE, and AIME evaluation, with three-seed reviewer follow-ups, tuned fixed rates, additive/multiplicative adaptation, schedule controls, and a learned-cosine-peak experiment.
+
+- [Results index and completion status](results/llama-20261207/README.md)
+- [Latest results and charts](results/llama-20261207/MONDAY_RESULTS.md) / [PDF](results/llama-20261207/MONDAY_RESULTS.pdf)
+- [Original completed campaign](results/llama-20261207/EXPERIMENT_SUMMARY.md) / [PDF](results/llama-20261207/EXPERIMENT_SUMMARY.pdf)
+- [Declared follow-up plan and deadline amendment](REVIEWER_FOLLOWUP_PLAN.md)
+
+The committed evidence includes per-run metrics/configs, predictions, summaries, logs, figures, source snapshots and environment records. Model weights and checkpoints are excluded. Some endpoint controls and cross-task test evaluations are still in progress at this snapshot; see the results index before interpreting completion. The sections below describe the original protocols; the declared follow-up plan documents the expanded protocols and scheduled baselines.
+
 The MNIST suite is in `experiments/mnist/`. The three GSM8K experiments share the training loop in `experiments/llama/`. Both suites log their settings and metrics, and the launcher queues one job on each listed GPU.
 
 | Experiment | Model and task | Comparison |

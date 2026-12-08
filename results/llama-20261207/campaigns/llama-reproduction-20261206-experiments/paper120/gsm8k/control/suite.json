@@ -1,0 +1,49 @@
+{
+  "suite": "llama",
+  "jobs": {
+    "paper-control": [
+      "--mode",
+      "fixed",
+      "--lr",
+      ".00186"
+    ]
+  },
+  "extra": [
+    "--model",
+    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "--model-revision",
+    "local",
+    "--task",
+    "gsm8k",
+    "--dataset-revision",
+    "740312add88f781978c0658806c59bc2815b9866",
+    "--steps",
+    "120",
+    "--eval-every",
+    "10",
+    "--microbatch",
+    "1",
+    "--batch-size",
+    "128",
+    "--val-size",
+    "256",
+    "--max-length",
+    "1024",
+    "--seed",
+    "0",
+    "--split-seed",
+    "42",
+    "--aux-lr",
+    "2e-5",
+    "--granularity",
+    "global",
+    "--prompt-format",
+    "plain",
+    "--save-best",
+    "--checkpoint-dtype",
+    "bfloat16",
+    "--validation-microbatch",
+    "4"
+  ],
+  "references": {}
+}

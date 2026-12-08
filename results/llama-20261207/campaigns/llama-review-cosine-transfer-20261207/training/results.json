@@ -1,0 +1,1892 @@
+{
+  "seed-1/cosine-0.0005": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 58,
+      "train_loss": 0.4624747633934021,
+      "rates": {
+        "global": 0.0002664879851086738
+      },
+      "update_seconds": 899.2462195111439,
+      "training_peak_allocated_bytes": 18805061120,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6065355539321899,
+      "seconds": 1304.368079970125
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.28602126240730286,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1839.1350757349283,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.620959997177124,
+      "seconds": 2346.200318137184
+    },
+    "best_through_120_at_10": {
+      "step": 60,
+      "train_loss": 0.3710286617279053,
+      "rates": {
+        "global": 0.00025329989645268977
+      },
+      "update_seconds": 929.8899550861679,
+      "training_peak_allocated_bytes": 18722052096,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6067302823066711,
+      "seconds": 1338.281732973177
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.28602126240730286,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1839.1350757349283,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.620959997177124,
+      "seconds": 2346.200318137184
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-1/cosine-0.0015": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 96,
+      "train_loss": 0.20688311755657196,
+      "rates": {
+        "global": 0.00014557332528792385
+      },
+      "update_seconds": 1501.4796940507367,
+      "training_peak_allocated_bytes": 18773914112,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6420153975486755,
+      "seconds": 1941.430364030879
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.21991245448589325,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1863.8926267423667,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6448941826820374,
+      "seconds": 2343.401939219795
+    },
+    "best_through_120_at_10": {
+      "step": 100,
+      "train_loss": 0.20561431348323822,
+      "rates": {
+        "global": 0.00010213722528418772
+      },
+      "update_seconds": 1562.2987130451947,
+      "training_peak_allocated_bytes": 18759185920,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6434223651885986,
+      "seconds": 2008.8339369557798
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.21991245448589325,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1863.8926267423667,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6448941826820374,
+      "seconds": 2343.401939219795
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-1/cosine-0.001791": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001791,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 98,
+      "train_loss": 0.25813132524490356,
+      "rates": {
+        "global": 0.0001468398736668134
+      },
+      "update_seconds": 1491.1414696085267,
+      "training_peak_allocated_bytes": 18731378176,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6505467295646667,
+      "seconds": 1913.0250990572385
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.22157573699951172,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1819.6956744100899,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6540019512176514,
+      "seconds": 2277.46724797599
+    },
+    "best_through_120_at_10": {
+      "step": 100,
+      "train_loss": 0.20250245928764343,
+      "rates": {
+        "global": 0.00012195184698932015
+      },
+      "update_seconds": 1521.4855441418476,
+      "training_peak_allocated_bytes": 18759185920,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6515758037567139,
+      "seconds": 1946.616026893258
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.22157573699951172,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1819.6956744100899,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6540019512176514,
+      "seconds": 2277.46724797599
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
+      "lr": 0.001791,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-1/learn20-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0019971751750187854,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 98,
+      "train_loss": 0.2601928114891052,
+      "rates": {
+        "global": 0.0001637436908934977
+      },
+      "update_seconds": 1492.6370004466735,
+      "training_peak_allocated_bytes": 18731378176,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6588461399078369,
+      "seconds": 1859.3215104318224
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.22551313042640686,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1822.8875322048552,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6628633737564087,
+      "seconds": 2225.7611238649115
+    },
+    "best_through_120_at_10": {
+      "step": 100,
+      "train_loss": 0.2107897698879242,
+      "rates": {
+        "global": 0.0001359906205219205
+      },
+      "update_seconds": 1522.8590306770056,
+      "training_peak_allocated_bytes": 18759185920,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.659593939781189,
+      "seconds": 1892.835603627842
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.22551313042640686,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1822.8875322048552,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6628633737564087,
+      "seconds": 2225.7611238649115
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+      "lr": 0.0019971751750187854,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-1/learn20-constant": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0019971751750187854,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 14,
+      "train_loss": 0.5894159078598022,
+      "rates": {
+        "global": 0.0019971751750187854
+      },
+      "update_seconds": 218.7838537916541,
+      "training_peak_allocated_bytes": 18782936576,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6717349290847778,
+      "seconds": 424.59848194010556
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.2562561631202698,
+      "rates": {
+        "global": 0.0019971751750187854
+      },
+      "update_seconds": 1847.5942947408184,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7448424696922302,
+      "seconds": 2229.0930587598123
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.536599338054657,
+      "rates": {
+        "global": 0.0019971751750187854
+      },
+      "update_seconds": 313.4132812949829,
+      "training_peak_allocated_bytes": 18777734656,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6762415170669556,
+      "seconds": 530.3335664030164
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.2562561631202698,
+      "rates": {
+        "global": 0.0019971751750187854
+      },
+      "update_seconds": 1847.5942947408184,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7448424696922302,
+      "seconds": 2229.0930587598123
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+      "lr": 0.0019971751750187854,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-1/learn120-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001751989244839322,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 98,
+      "train_loss": 0.25750887393951416,
+      "rates": {
+        "global": 0.00014364147368945945
+      },
+      "update_seconds": 1503.797827126924,
+      "training_peak_allocated_bytes": 18731378176,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6488713026046753,
+      "seconds": 1938.9526121327654
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.22072727978229523,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1833.5130594312213,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6518003940582275,
+      "seconds": 2305.0398025619797
+    },
+    "best_through_120_at_10": {
+      "step": 100,
+      "train_loss": 0.20443972945213318,
+      "rates": {
+        "global": 0.00011929554679708518
+      },
+      "update_seconds": 1534.3813178720884,
+      "training_peak_allocated_bytes": 18759185920,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.649483323097229,
+      "seconds": 1972.8319849339314
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.22072727978229523,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1833.5130594312213,
+      "training_peak_allocated_bytes": 18840043008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6518003940582275,
+      "seconds": 2305.0398025619797
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+      "lr": 0.001751989244839322,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 1,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 2,
+      "draws": 15360,
+      "position_sha256": "d07cbd9204858ec742204d55a95372aadc8040f1d7a0672918b0fd2882e7f310"
+    }
+  },
+  "seed-2/cosine-0.0005": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 62,
+      "train_loss": 0.3834947347640991,
+      "rates": {
+        "global": 0.0002401026103934327
+      },
+      "update_seconds": 993.4327693847008,
+      "training_peak_allocated_bytes": 18772218368,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6137908101081848,
+      "seconds": 1422.02624268597
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.30339115858078003,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1873.712655438576,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6251126527786255,
+      "seconds": 2398.24828326609
+    },
+    "best_through_120_at_10": {
+      "step": 50,
+      "train_loss": 0.4327772855758667,
+      "rates": {
+        "global": 0.0003184157475180208
+      },
+      "update_seconds": 809.7164235077798,
+      "training_peak_allocated_bytes": 18696613888,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6142224073410034,
+      "seconds": 1212.6742384680547
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.30339115858078003,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1873.712655438576,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6251126527786255,
+      "seconds": 2398.24828326609
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-2/cosine-0.0015": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 90,
+      "train_loss": 0.2728811502456665,
+      "rates": {
+        "global": 0.00022318160957430111
+      },
+      "update_seconds": 1377.9504295592196,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6391596794128418,
+      "seconds": 1813.0498818801716
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.2209603637456894,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1829.3702681008726,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6475023031234741,
+      "seconds": 2313.878314158879
+    },
+    "best_through_120_at_10": {
+      "step": 90,
+      "train_loss": 0.2728811502456665,
+      "rates": {
+        "global": 0.00022318160957430111
+      },
+      "update_seconds": 1377.9504295592196,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6391596794128418,
+      "seconds": 1813.0498818801716
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.2209603637456894,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1829.3702681008726,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6475023031234741,
+      "seconds": 2313.878314158879
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-2/cosine-0.001791": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001791,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 92,
+      "train_loss": 0.32103851437568665,
+      "rates": {
+        "global": 0.0002337175146288999
+      },
+      "update_seconds": 1408.6564653734677,
+      "training_peak_allocated_bytes": 18725561856,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6501082181930542,
+      "seconds": 1824.2704170900397
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.2158402055501938,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1828.9175180811435,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6564298272132874,
+      "seconds": 2290.935071822256
+    },
+    "best_through_120_at_10": {
+      "step": 90,
+      "train_loss": 0.2745458781719208,
+      "rates": {
+        "global": 0.0002664788418317155
+      },
+      "update_seconds": 1378.170415080618,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6501795053482056,
+      "seconds": 1784.8423343868926
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.2158402055501938,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1828.9175180811435,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6564298272132874,
+      "seconds": 2290.935071822256
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
+      "lr": 0.001791,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-2/learn20-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001990643612312845,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 90,
+      "train_loss": 0.2763081192970276,
+      "rates": {
+        "global": 0.0002961833636565212
+      },
+      "update_seconds": 1375.1026493655518,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6617919206619263,
+      "seconds": 1786.1645349240862
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.21394065022468567,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1824.4563073357567,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6653681397438049,
+      "seconds": 2284.5113818952814
+    },
+    "best_through_120_at_10": {
+      "step": 90,
+      "train_loss": 0.2763081192970276,
+      "rates": {
+        "global": 0.0002961833636565212
+      },
+      "update_seconds": 1375.1026493655518,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6617919206619263,
+      "seconds": 1786.1645349240862
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.21394065022468567,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1824.4563073357567,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6653681397438049,
+      "seconds": 2284.5113818952814
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+      "lr": 0.001990643612312845,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-2/learn20-constant": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001990643612312845,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 18,
+      "train_loss": 0.5484672784805298,
+      "rates": {
+        "global": 0.001990643612312845
+      },
+      "update_seconds": 279.5293902247213,
+      "training_peak_allocated_bytes": 18830721024,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6753873825073242,
+      "seconds": 408.47249395027757
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.24656826257705688,
+      "rates": {
+        "global": 0.001990643612312845
+      },
+      "update_seconds": 1826.403542589862,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7556185722351074,
+      "seconds": 2123.617579734884
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.579236626625061,
+      "rates": {
+        "global": 0.001990643612312845
+      },
+      "update_seconds": 310.84542769240215,
+      "training_peak_allocated_bytes": 18735406080,
+      "training_peak_reserved_bytes": 20122173440,
+      "validation_loss": 0.6761949062347412,
+      "seconds": 443.16349533526227
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.24656826257705688,
+      "rates": {
+        "global": 0.001990643612312845
+      },
+      "update_seconds": 1826.403542589862,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7556185722351074,
+      "seconds": 2123.617579734884
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+      "lr": 0.001990643612312845,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-2/learn120-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0017824907356128494,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 92,
+      "train_loss": 0.32183900475502014,
+      "rates": {
+        "global": 0.0002326070935658708
+      },
+      "update_seconds": 1406.0492879236117,
+      "training_peak_allocated_bytes": 18725561856,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6492938995361328,
+      "seconds": 1733.8858763542958
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.21717248857021332,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1836.207602784969,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6561096906661987,
+      "seconds": 2210.048264437355
+    },
+    "best_through_120_at_10": {
+      "step": 90,
+      "train_loss": 0.2760646343231201,
+      "rates": {
+        "global": 0.0002652127676169038
+      },
+      "update_seconds": 1373.5537140383385,
+      "training_peak_allocated_bytes": 18738538496,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6493333578109741,
+      "seconds": 1692.0370678403415
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.21717248857021332,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1836.207602784969,
+      "training_peak_allocated_bytes": 18808884224,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6561096906661987,
+      "seconds": 2210.048264437355
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+      "lr": 0.0017824907356128494,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 2,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 3,
+      "draws": 15360,
+      "position_sha256": "367b75e88f4a8ad5a45bcd4155f8e3d92fa909788d1b97293928219a944ca85b"
+    }
+  },
+  "seed-3/cosine-0.0005": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0005,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 62,
+      "train_loss": 0.4136354625225067,
+      "rates": {
+        "global": 0.0002401026103934327
+      },
+      "update_seconds": 944.8443651157431,
+      "training_peak_allocated_bytes": 18775746048,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6046496629714966,
+      "seconds": 1271.5879304320551
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.33251431584358215,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1810.9549982664175,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6154915690422058,
+      "seconds": 2232.316970576998
+    },
+    "best_through_120_at_10": {
+      "step": 60,
+      "train_loss": 0.463387668132782,
+      "rates": {
+        "global": 0.00025329989645268977
+      },
+      "update_seconds": 914.7918577375822,
+      "training_peak_allocated_bytes": 18821577728,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.604840874671936,
+      "seconds": 1232.6781472670846
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.33251431584358215,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1810.9549982664175,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6154915690422058,
+      "seconds": 2232.316970576998
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+      "lr": 0.0005,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  },
+  "seed-3/cosine-0.0015": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0015,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 118,
+      "train_loss": 0.273892879486084,
+      "rates": {
+        "global": 1.0451922588497753e-06
+      },
+      "update_seconds": 1811.9268214153126,
+      "training_peak_allocated_bytes": 18840047616,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6330800652503967,
+      "seconds": 2181.904582664836
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.2738479971885681,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1842.1817931625992,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.633124828338623,
+      "seconds": 2215.4148365086876
+    },
+    "best_through_120_at_10": {
+      "step": 120,
+      "train_loss": 0.2738479971885681,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1842.1817931625992,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.633124828338623,
+      "seconds": 2215.4148365086876
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.2738479971885681,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1842.1817931625992,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.633124828338623,
+      "seconds": 2215.4148365086876
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
+      "lr": 0.0015,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  },
+  "seed-3/cosine-0.001791": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001791,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 116,
+      "train_loss": 0.26724642515182495,
+      "rates": {
+        "global": 4.988359941150739e-06
+      },
+      "update_seconds": 1826.1569420429878,
+      "training_peak_allocated_bytes": 18759150592,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6431913375854492,
+      "seconds": 2198.3277060450055
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.27345481514930725,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1885.6673987386748,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6432820558547974,
+      "seconds": 2264.4306590110064
+    },
+    "best_through_120_at_10": {
+      "step": 120,
+      "train_loss": 0.27345481514930725,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1885.6673987386748,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6432820558547974,
+      "seconds": 2264.4306590110064
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.27345481514930725,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1885.6673987386748,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6432820558547974,
+      "seconds": 2264.4306590110064
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
+      "lr": 0.001791,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  },
+  "seed-3/learn20-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0019811671018424497,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 120,
+      "train_loss": 0.27166837453842163,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1821.4216223745607,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6509477496147156,
+      "seconds": 2198.9485524659976
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.27166837453842163,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1821.4216223745607,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6509477496147156,
+      "seconds": 2198.9485524659976
+    },
+    "best_through_120_at_10": {
+      "step": 120,
+      "train_loss": 0.27166837453842163,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1821.4216223745607,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6509477496147156,
+      "seconds": 2198.9485524659976
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.27166837453842163,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1821.4216223745607,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6509477496147156,
+      "seconds": 2198.9485524659976
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+      "lr": 0.0019811671018424497,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  },
+  "seed-3/learn20-constant": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.0019811671018424497,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 20,
+      "train_loss": 0.6096342206001282,
+      "rates": {
+        "global": 0.0019811671018424497
+      },
+      "update_seconds": 312.71074098628014,
+      "training_peak_allocated_bytes": 18870073856,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6698037385940552,
+      "seconds": 445.3590617608279
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.25968483090400696,
+      "rates": {
+        "global": 0.0019811671018424497
+      },
+      "update_seconds": 1821.436852965504,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7497588396072388,
+      "seconds": 2118.5511716790497
+    },
+    "best_through_120_at_10": {
+      "step": 20,
+      "train_loss": 0.6096342206001282,
+      "rates": {
+        "global": 0.0019811671018424497
+      },
+      "update_seconds": 312.71074098628014,
+      "training_peak_allocated_bytes": 18870073856,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6698037385940552,
+      "seconds": 445.3590617608279
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.25968483090400696,
+      "rates": {
+        "global": 0.0019811671018424497
+      },
+      "update_seconds": 1821.436852965504,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.7497588396072388,
+      "seconds": 2118.5511716790497
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+      "lr": 0.0019811671018424497,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "constant",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  },
+  "seed-3/learn120-cosine": {
+    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+    "mode": "fixed",
+    "beta": 0,
+    "initial_lr": 0.001769610435237549,
+    "state": "complete",
+    "error": null,
+    "split_rows": {
+      "validation": 256,
+      "train": 7217
+    },
+    "split_sha256": "5e73a19ad11d461d22baff4a845f132d1f3b4cb2232111800a8fa623e68e8077",
+    "best": {
+      "step": 114,
+      "train_loss": 0.23262447118759155,
+      "rates": {
+        "global": 1.1076887867715525e-05
+      },
+      "update_seconds": 1726.661993003916,
+      "training_peak_allocated_bytes": 18675208192,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6435311436653137,
+      "seconds": 2081.0555811659433
+    },
+    "step120": {
+      "step": 120,
+      "train_loss": 0.2723148465156555,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1817.3024431811646,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6438973546028137,
+      "seconds": 2181.654948645737
+    },
+    "best_through_120_at_10": {
+      "step": 120,
+      "train_loss": 0.2723148465156555,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1817.3024431811646,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6438973546028137,
+      "seconds": 2181.654948645737
+    },
+    "last": {
+      "step": 120,
+      "train_loss": 0.2723148465156555,
+      "rates": {
+        "global": 0.0
+      },
+      "update_seconds": 1817.3024431811646,
+      "training_peak_allocated_bytes": 18782891008,
+      "training_peak_reserved_bytes": 20143144960,
+      "validation_loss": 0.6438973546028137,
+      "seconds": 2181.654948645737
+    },
+    "config": {
+      "mode": "fixed",
+      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+      "lr": 0.001769610435237549,
+      "beta": 0,
+      "granularity": "global",
+      "steps": 120,
+      "eval_every": 2,
+      "batch_size": 128,
+      "microbatch": 1,
+      "validation_microbatch": 4,
+      "schedule": "cosine",
+      "end_factor": 0.0,
+      "warmup_steps": 0,
+      "aux_lr": 2e-05,
+      "seed": 3,
+      "split_seed": 42,
+      "val_size": 256,
+      "max_length": 1024,
+      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model_revision": "local",
+      "task": "gsm8k",
+      "prompt_format": "plain",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "train_size": null,
+      "device": "cuda",
+      "save_best": true,
+      "checkpoint_dtype": "bfloat16",
+      "no_gradient_checkpointing": false,
+      "smoke": false,
+      "ns_steps": 5,
+      "muon_momentum": 0.95,
+      "weight_decay": 0,
+      "auxiliary_betas": [
+        0.9,
+        0.95
+      ],
+      "torch_version": "2.7.1+cu126"
+    },
+    "sampling": {
+      "seed": 4,
+      "draws": 15360,
+      "position_sha256": "0962d230a42bb925273e56a209507a4818eb2e54b7bbc44ce65ead74f3c705bc"
+    }
+  }
+}

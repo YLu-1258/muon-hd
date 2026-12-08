@@ -1,5 +1,10 @@
 """Task formatting and disjoint training and development splits."""
 import random
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
 
 import torch
 
@@ -65,9 +70,18 @@ def plain_prompt(question):
     return f"Question: {question}\nAnswer: "
 
 
-def encode_example(tokenizer, question, answer, max_length):
+def example_text(tokenizer, task, row, prompt_format="auto"):
+    # Preserve the archived base-Llama GSM8K prompt, including for local weights.
+    if task == "gsm8k" and (prompt_format == "plain" or not tokenizer.chat_template):
+        return row["question"], row["answer"]
+    return prompt_and_answer(task, row)
+
+
+def encode_example(tokenizer, question, answer, max_length, drop_long=False):
     prefix = tokenizer.encode(plain_prompt(question), add_special_tokens=False)
     response = tokenizer.encode(answer, add_special_tokens=False) + [tokenizer.eos_token_id]
+    if drop_long and len(prefix) + len(response) > max_length:
+        return None
     ids = (prefix + response)[:max_length]
     labels = ([-100]*len(prefix) + ids[len(prefix):])[:len(ids)]
     return dict(input_ids=ids, labels=labels)
@@ -88,6 +102,30 @@ def encode_chat(tokenizer, task, row, max_length):
 
 
 def prepare(args, tokenizer=None):
+    cache = os.environ.get("MUON_DATA_CACHE")
+    if not cache or args.smoke:
+        return _prepare(args, tokenizer)
+    settings = {key: getattr(args, key) for key in (
+        "model", "model_revision", "task", "dataset_revision", "prompt_format",
+        "train_size", "val_size", "max_length", "split_seed")}
+    settings["code"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    settings["tokenizer"] = tokenizer.init_kwargs
+    key = hashlib.sha256(json.dumps(settings, sort_keys=True, default=str).encode()).hexdigest()
+    root = Path(cache)
+    root.mkdir(parents=True, exist_ok=True)
+    path = root / f"{key}.pt"
+    with (root / f"{key}.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if path.is_file():
+            return torch.load(path, weights_only=True)
+        result = _prepare(args, tokenizer)
+        tmp = path.with_suffix(".tmp")
+        torch.save(result, tmp)
+        tmp.replace(path)
+        return result
+
+
+def _prepare(args, tokenizer=None):
     chat = not args.smoke and args.prompt_format == "auto" and bool(tokenizer.chat_template)
     if args.smoke:
         generator = torch.Generator().manual_seed(args.seed+100)
@@ -126,7 +164,8 @@ def prepare(args, tokenizer=None):
             elif args.task == "gsm8k":
                 example = encode_example(tokenizer, row["question"], row["answer"], args.max_length)
             else:
-                example = encode_example(tokenizer, *prompt_and_answer(args.task, row), args.max_length)
+                example = encode_example(tokenizer, *prompt_and_answer(args.task, row), args.max_length,
+                                         drop_long=True)
             if example and any(label != -100 for label in example["labels"][1:]):
                 kept.append(i)
                 encoded.append(example)

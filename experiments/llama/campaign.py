@@ -11,7 +11,7 @@ from pathlib import Path
 
 from experiments.llama.compare import compare
 from experiments.llama.data import REVISIONS, TRAIN_TASKS
-from experiments.llama.train import GEMMA
+from experiments.llama.train import GEMMA, LLAMA, LLAMA_REVISION
 from report import metrics, plot
 from run import MODES, RATES, Job, beta_jobs, execute_jobs, lr_jobs
 
@@ -45,7 +45,7 @@ def archive_incomplete(output, log):
 
 
 def training_args(args, task):
-    result = ["--model", args.model, "--model-revision", GEMMA[args.model], "--task", task,
+    result = ["--model", args.model, "--model-revision", args.model_revision, "--task", task,
               "--dataset-revision", REVISIONS[task], "--steps", str(args.steps),
               "--eval-every", str(args.eval_every), "--microbatch", str(args.microbatch),
               "--batch-size", "128", "--val-size", "256", "--max-length", "1024",
@@ -54,6 +54,7 @@ def training_args(args, task):
               "--save-best", "--checkpoint-dtype", "bfloat16"]
     if args.smoke:
         result.extend(["--smoke", "--device", "cpu", "--batch-size", "4"])
+    result.extend(getattr(args, "training_overrides", []))
     return result
 
 
@@ -91,7 +92,7 @@ def train_stage(args, phase, plans):
         logs = directory / "logs"
         logs.mkdir(parents=True, exist_ok=True)
         extra = training_args(args, task)
-        check_manifest(directory / "suite.json", dict(suite="gemma", jobs=jobs, extra=extra, references=references))
+        check_manifest(directory / "suite.json", dict(suite="llama" if "llama" in args.model.lower() else "gemma", jobs=jobs, extra=extra, references=references))
         for name, options in jobs.items():
             output, log = directory / name, logs / f"{name}.log"
             if trial_result(output, args) is None:
@@ -160,7 +161,7 @@ def evaluate(args, plan):
             name = f"{task}-{role}"
             output = directory / name
             command = [sys.executable, "-m", "experiments.llama.evaluate", "--tasks", *tasks,
-                       "--model", args.model, "--model-revision", GEMMA[args.model],
+                       "--model", args.model, "--model-revision", args.model_revision,
                        "--output", str(output), "--batch-size", str(args.eval_batch_size),
                        "--prompt-format", "plain" if task == "gsm8k" else "auto",
                        "--max-new-tokens", "1024" if task == "aime" else "512"]
@@ -235,7 +236,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--gpus", nargs="+", help="Allocated CUDA device indices or GPU UUIDs")
     parser.add_argument("--tasks", nargs="+", choices=TRAIN_TASKS, default=list(TRAIN_TASKS))
-    parser.add_argument("--model", choices=GEMMA, default="google/gemma-3-1b-it")
+    parser.add_argument("--model", default="google/gemma-3-1b-it")
+    parser.add_argument("--model-revision")
     parser.add_argument("--steps", type=int, default=250)
     parser.add_argument("--eval-every", type=int, default=2)
     parser.add_argument("--microbatch", type=int, default=4)
@@ -243,6 +245,10 @@ def main():
     parser.add_argument("--resume", action="store_true", help="Keep complete jobs and retry incomplete jobs")
     parser.add_argument("--smoke", action="store_true", help="Run a synthetic CPU smoke test only")
     args = parser.parse_args()
+    if Path(args.model).is_dir():
+        args.model = str(Path(args.model).resolve())
+    if args.model_revision is None:
+        args.model_revision = LLAMA_REVISION if args.model == LLAMA else GEMMA.get(args.model, "main")
     if min(args.steps, args.eval_every, args.microbatch, args.eval_batch_size) < 1:
         parser.error("Steps, evaluation interval, and batch sizes must be positive")
     if len(set(args.tasks)) != len(args.tasks):

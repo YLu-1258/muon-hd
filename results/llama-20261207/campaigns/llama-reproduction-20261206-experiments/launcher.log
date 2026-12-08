@@ -1,0 +1,254 @@
+{"stage": "pilot24", "state": "running", "attempt": 1, "utc": "2026-12-06T10:01:24Z"}
+grid: 7 training jobs queued
+gsm8k/grid/multiplicative-0.01: complete
+gsm8k/grid/fixed-0.01: complete
+gsm8k/grid/fixed-0.003: complete
+gsm8k/grid/fixed-0.03: complete
+gsm8k/grid/fixed-0.001: complete
+gsm8k/grid/multiplicative-0.001: complete
+gsm8k/grid/fixed-0.0003: complete
+{"stage": "pilot24", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:03:49Z"}
+{"stage": "short40", "state": "running", "attempt": 1, "utc": "2026-12-06T10:03:49Z"}
+grid: 7 training jobs queued
+gsm8k/grid/fixed-0.003: complete
+gsm8k/grid/fixed-0.001: complete
+gsm8k/grid/multiplicative-0.001: complete
+gsm8k/grid/multiplicative-0.0003: complete
+gsm8k/grid/fixed-0.0003: complete
+gsm8k/grid/fixed-0.0001: complete
+gsm8k/grid/fixed-3e-05: complete
+{"stage": "short40", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:07:50Z"}
+{"stage": "paired20", "state": "running", "attempt": 1, "utc": "2026-12-06T10:07:50Z"}
+grid: 6 training jobs queued
+math/grid/multiplicative-0.0003: failed
+race/grid/fixed-0.0003: complete
+race/grid/multiplicative-0.0003: complete
+mmlu/grid/multiplicative-0.0003: complete
+math/grid/fixed-0.0003: complete
+mmlu/grid/fixed-0.0003: complete
+Traceback (most recent call last):
+  File "/home/smahapatra/muon-hd/experiments/llama/reproduce.py", line 55, in stage
+    work()
+  File "/home/smahapatra/muon-hd/experiments/llama/reproduce.py", line 102, in paired
+    self.train(args,'grid',{task:(jobs,{}) for task in ('math','mmlu','race')})
+  File "/home/smahapatra/muon-hd/experiments/llama/reproduce.py", line 80, in train
+    result = c.train_stage(args, phase, plans)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/smahapatra/muon-hd/experiments/llama/campaign.py", line 116, in train_stage
+    raise RuntimeError("Incomplete training jobs. Inspect these logs and use --resume:\n" + "\n".join(incomplete))
+RuntimeError: Incomplete training jobs. Inspect these logs and use --resume:
+/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/paired20/math/grid/logs/multiplicative-0.0003.log
+{"stage": "paired20", "state": "failed", "attempt": 1, "error": "Incomplete training jobs. Inspect these logs and use --resume:\n/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/paired20/math/grid/logs/multiplicative-0.0003.log", "utc": "2026-12-06T10:09:37Z"}
+{"stage": "paired20", "state": "running", "attempt": 2, "utc": "2026-12-06T10:09:47Z"}
+grid: 1 training jobs queued
+math/grid/multiplicative-0.0003: complete
+{"stage": "paired20", "state": "complete", "attempt": 2, "utc": "2026-12-06T10:10:57Z"}
+{"stage": "sampled256", "state": "running", "attempt": 1, "utc": "2026-12-06T10:10:57Z"}
+{"job": "gsm8k-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "gsm8k", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/gsm8k-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/gsm8k-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "gsm8k-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "gsm8k", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/gsm8k-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/gsm8k-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "gsm8k-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "gsm8k", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/gsm8k-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/gsm8k-hd.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "math-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "math", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/math-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/math-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "math-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "math", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/math-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/math-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "math-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "math", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/math-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/math-hd.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "mmlu-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "mmlu", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/mmlu-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/mmlu-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "mmlu-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "mmlu", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/mmlu-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/mmlu-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "mmlu-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "mmlu", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/mmlu-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/mmlu-hd.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "race-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "race", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/race-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/race-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "race-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "race", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/race-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/race-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "race-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "race", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/race-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/race-hd.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime24-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime24-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime24-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime24-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime24-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime24-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime24-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime24-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime24-hd.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime25-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime25-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime25-base.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime25-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime25-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime25-fixed.log", "utc": "2026-12-06T10:10:57Z"}
+{"job": "aime25-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "256", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/aime25-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/sampled256/logs/aime25-hd.log", "utc": "2026-12-06T10:10:57Z"}
+mmlu-base: complete
+race-base: complete
+mmlu-fixed: complete
+mmlu-hd: complete
+race-fixed: complete
+race-hd: complete
+aime24-fixed: complete
+aime24-base: complete
+aime24-hd: complete
+aime25-base: complete
+aime25-hd: complete
+aime25-fixed: complete
+gsm8k-fixed: complete
+gsm8k-hd: complete
+math-hd: complete
+gsm8k-base: complete
+math-fixed: complete
+math-base: complete
+{"stage": "sampled256", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:15:54Z"}
+{"stage": "aime1024", "state": "running", "attempt": 1, "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime24-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime24-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime24-base.log", "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime24-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime24-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime24-fixed.log", "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime24-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime24", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime24-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime24-hd.log", "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime25-base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime25-base"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime25-base.log", "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime25-fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime25-fixed", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime25-fixed.log", "utc": "2026-12-06T10:15:54Z"}
+{"job": "aime25-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.evaluate", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--model-revision", "local", "--tasks", "aime25", "--limit", "256", "--batch-size", "4", "--max-new-tokens", "1024", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/aime25-hd", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/aime1024/logs/aime25-hd.log", "utc": "2026-12-06T10:15:54Z"}
+aime25-hd: complete
+aime25-fixed: complete
+aime24-base: complete
+aime24-hd: complete
+aime24-fixed: complete
+aime25-base: complete
+{"stage": "aime1024", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:18:26Z"}
+{"stage": "diagnostics", "state": "running", "attempt": 1, "utc": "2026-12-06T10:18:26Z"}
+{"job": "base", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.diagnose", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/teacher-forcing-base.json"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/base.log", "utc": "2026-12-06T10:18:26Z"}
+{"job": "fixed", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.diagnose", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/teacher-forcing-fixed.json", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/fixed.log", "utc": "2026-12-06T10:18:26Z"}
+{"job": "hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.llama.diagnose", "--model", "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/teacher-forcing-hd.json", "--checkpoint", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/diagnostics/hd.log", "utc": "2026-12-06T10:18:26Z"}
+base: complete
+hd: complete
+fixed: complete
+{"stage": "diagnostics", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:18:37Z"}
+{"stage": "mnist", "state": "running", "attempt": 1, "utc": "2026-12-06T10:18:37Z"}
+{"job": "adam", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adam", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adam"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adam.log", "utc": "2026-12-06T10:18:37Z"}
+{"job": "adam-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adam-hd", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adam-hd"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adam-hd.log", "utc": "2026-12-06T10:18:37Z"}
+{"job": "adam-hdm", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adam-hdm", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adam-hdm"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adam-hdm.log", "utc": "2026-12-06T10:18:37Z"}
+{"job": "adamw", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adamw", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adamw"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adamw.log", "utc": "2026-12-06T10:18:37Z"}
+{"job": "adamw-hd", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adamw-hd", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adamw-hd"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adamw-hd.log", "utc": "2026-12-06T10:18:37Z"}
+{"job": "adamw-hdm", "command": ["/home/smahapatra/muon-hd/.venv/bin/python", "-m", "experiments.mnist.train", "--method", "adamw-hdm", "--output", "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adamw-hdm"], "log": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/logs/adamw-hdm.log", "utc": "2026-12-06T10:18:37Z"}
+adamw: complete
+adamw-hd: complete
+adam-hd: complete
+adam: complete
+adam-hdm: complete
+adamw-hdm: complete
+{"stage": "mnist", "state": "complete", "attempt": 1, "utc": "2026-12-06T10:22:24Z"}
+{"stage": "paper120-grid", "state": "running", "attempt": 1, "utc": "2026-12-06T10:22:26Z"}
+grid: 15 training jobs queued
+gsm8k/grid/fixed-0.006: complete
+gsm8k/grid/multiplicative-0.006: complete
+gsm8k/grid/additive-0.006: complete
+gsm8k/grid/fixed-0.002: complete
+gsm8k/grid/multiplicative-0.002: complete
+gsm8k/grid/multiplicative-0.02: complete
+gsm8k/grid/fixed-0.02: complete
+gsm8k/grid/additive-0.02: complete
+gsm8k/grid/fixed-0.06: complete
+gsm8k/grid/additive-0.002: complete
+gsm8k/grid/additive-0.06: complete
+gsm8k/grid/fixed-0.2: complete
+gsm8k/grid/multiplicative-0.06: complete
+gsm8k/grid/additive-0.2: complete
+gsm8k/grid/multiplicative-0.2: complete
+{"stage": "paper120-grid", "state": "complete", "attempt": 1, "utc": "2026-12-06T11:26:53Z"}
+{"stage": "paper120-beta", "state": "running", "attempt": 1, "utc": "2026-12-06T11:26:54Z"}
+beta: 5 training jobs queued
+gsm8k/beta/beta-0.75: complete
+gsm8k/beta/beta-0.1: complete
+gsm8k/beta/beta-0.95: complete
+gsm8k/beta/beta-0.5: complete
+gsm8k/beta/beta-0.2: complete
+control: 1 training jobs queued
+gsm8k/control/paper-control: complete
+{"stage": "paper120-beta", "state": "complete", "attempt": 1, "utc": "2026-12-06T12:30:03Z"}
+{"stage": "full250", "state": "running", "attempt": 1, "utc": "2026-12-06T12:30:04Z"}
+grid: 60 training jobs queued
+gsm8k/grid/fixed-0.006: complete
+gsm8k/grid/multiplicative-0.002: complete
+gsm8k/grid/multiplicative-0.006: complete
+gsm8k/grid/additive-0.006: complete
+gsm8k/grid/fixed-0.002: complete
+gsm8k/grid/multiplicative-0.02: complete
+gsm8k/grid/fixed-0.02: complete
+gsm8k/grid/fixed-0.06: complete
+gsm8k/grid/additive-0.02: complete
+gsm8k/grid/additive-0.002: complete
+math/grid/additive-0.006: failed
+math/grid/multiplicative-0.006: failed
+math/grid/fixed-0.002: complete
+math/grid/multiplicative-0.002: complete
+math/grid/fixed-0.006: complete
+gsm8k/grid/multiplicative-0.06: complete
+gsm8k/grid/multiplicative-0.2: complete
+gsm8k/grid/additive-0.06: complete
+gsm8k/grid/fixed-0.2: complete
+gsm8k/grid/additive-0.2: complete
+math/grid/fixed-0.02: complete
+math/grid/additive-0.002: complete
+math/grid/additive-0.02: complete
+math/grid/multiplicative-0.02: complete
+mmlu/grid/fixed-0.002: complete
+mmlu/grid/additive-0.002: complete
+math/grid/fixed-0.06: complete
+math/grid/multiplicative-0.06: complete
+math/grid/additive-0.06: complete
+math/grid/additive-0.2: complete
+math/grid/fixed-0.2: complete
+math/grid/multiplicative-0.2: complete
+mmlu/grid/multiplicative-0.002: complete
+mmlu/grid/fixed-0.006: complete
+mmlu/grid/additive-0.006: complete
+mmlu/grid/multiplicative-0.006: complete
+mmlu/grid/fixed-0.02: complete
+mmlu/grid/additive-0.02: complete
+mmlu/grid/multiplicative-0.02: complete
+mmlu/grid/fixed-0.06: complete
+mmlu/grid/additive-0.06: complete
+mmlu/grid/multiplicative-0.06: complete
+mmlu/grid/fixed-0.2: complete
+mmlu/grid/additive-0.2: complete
+mmlu/grid/multiplicative-0.2: complete
+race/grid/fixed-0.002: complete
+race/grid/additive-0.002: complete
+race/grid/multiplicative-0.002: complete
+race/grid/additive-0.006: complete
+race/grid/fixed-0.006: complete
+race/grid/multiplicative-0.006: complete
+race/grid/fixed-0.02: complete
+race/grid/additive-0.02: complete
+race/grid/multiplicative-0.02: complete
+race/grid/fixed-0.06: complete
+race/grid/additive-0.06: complete
+race/grid/multiplicative-0.06: complete
+race/grid/fixed-0.2: complete
+race/grid/additive-0.2: complete
+race/grid/multiplicative-0.2: complete
+beta: 20 training jobs queued
+gsm8k/beta/beta-0.5: complete
+gsm8k/beta/beta-0.2: complete
+gsm8k/beta/beta-0.1: complete
+gsm8k/beta/beta-0.75: complete
+gsm8k/beta/beta-0.95: complete
+math/beta/beta-0.1: complete
+math/beta/beta-0.75: complete
+math/beta/beta-0.2: complete
+math/beta/beta-0.5: complete
+math/beta/beta-0.95: complete
+mmlu/beta/beta-0.1: complete
+mmlu/beta/beta-0.5: complete
+mmlu/beta/beta-0.2: complete
+mmlu/beta/beta-0.75: complete
+mmlu/beta/beta-0.95: complete
+race/beta/beta-0.1: complete
+race/beta/beta-0.2: complete
+race/beta/beta-0.5: complete
+race/beta/beta-0.75: complete
+race/beta/beta-0.95: complete
+control: 5 training jobs queued
+gsm8k/control/paper-control: complete
+gsm8k/control/learned-endpoint: complete
+mmlu/control/learned-endpoint: complete
+math/control/learned-endpoint: complete
+race/control/learned-endpoint: complete
+evaluation: 15 full-split jobs queued
+race-base: complete
+mmlu-base: complete
+mmlu-hd: complete
+mmlu-fixed: complete
+race-fixed: complete
+race-hd: complete
+aime-fixed: complete
+aime-base: complete
+aime-hd: complete
+gsm8k-hd: complete
+gsm8k-fixed: complete
+gsm8k-base: complete
+math-fixed: complete
+math-hd: complete
+math-base: complete
+Campaign summary: /data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/summary.json
+{"stage": "full250", "state": "complete", "attempt": 1, "utc": "2026-12-07T06:30:26Z"}

@@ -1,0 +1,461 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "checkpoint": null,
+  "sample_seed": 17,
+  "sample_rule": "first 64 of sorted 256-question evaluation sample",
+  "field_definition": "#### marker and final answer, excluding EOS",
+  "examples": [
+    {
+      "index": 10,
+      "response_tokens": 141,
+      "response_loss_sum": 197.54733276367188,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.90602684020996
+    },
+    {
+      "index": 15,
+      "response_tokens": 127,
+      "response_loss_sum": 192.54458618164062,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 19.66448211669922
+    },
+    {
+      "index": 16,
+      "response_tokens": 116,
+      "response_loss_sum": 214.4269256591797,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.219045639038086
+    },
+    {
+      "index": 19,
+      "response_tokens": 180,
+      "response_loss_sum": 246.64459228515625,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.822673797607422
+    },
+    {
+      "index": 21,
+      "response_tokens": 55,
+      "response_loss_sum": 129.6283416748047,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.789896011352539
+    },
+    {
+      "index": 24,
+      "response_tokens": 61,
+      "response_loss_sum": 108.01163482666016,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.877703666687012
+    },
+    {
+      "index": 31,
+      "response_tokens": 106,
+      "response_loss_sum": 191.69305419921875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.800406455993652
+    },
+    {
+      "index": 36,
+      "response_tokens": 123,
+      "response_loss_sum": 227.53948974609375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.28009796142578
+    },
+    {
+      "index": 39,
+      "response_tokens": 224,
+      "response_loss_sum": 237.28143310546875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.296791076660156
+    },
+    {
+      "index": 42,
+      "response_tokens": 69,
+      "response_loss_sum": 156.7397918701172,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.255485534667969
+    },
+    {
+      "index": 53,
+      "response_tokens": 93,
+      "response_loss_sum": 152.27310180664062,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.21169090270996
+    },
+    {
+      "index": 55,
+      "response_tokens": 50,
+      "response_loss_sum": 121.47297668457031,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.133392333984375
+    },
+    {
+      "index": 56,
+      "response_tokens": 55,
+      "response_loss_sum": 114.95368957519531,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 11.681493759155273
+    },
+    {
+      "index": 58,
+      "response_tokens": 133,
+      "response_loss_sum": 226.9120330810547,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.763089179992676
+    },
+    {
+      "index": 61,
+      "response_tokens": 69,
+      "response_loss_sum": 147.04190063476562,
+      "final_answer_tokens": 4,
+      "final_answer_loss_sum": 18.502782821655273
+    },
+    {
+      "index": 68,
+      "response_tokens": 89,
+      "response_loss_sum": 151.09616088867188,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.668464660644531
+    },
+    {
+      "index": 100,
+      "response_tokens": 199,
+      "response_loss_sum": 241.95281982421875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.97867202758789
+    },
+    {
+      "index": 101,
+      "response_tokens": 88,
+      "response_loss_sum": 161.1680450439453,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.041580200195312
+    },
+    {
+      "index": 102,
+      "response_tokens": 90,
+      "response_loss_sum": 167.85440063476562,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.732776641845703
+    },
+    {
+      "index": 103,
+      "response_tokens": 59,
+      "response_loss_sum": 132.91140747070312,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.571292877197266
+    },
+    {
+      "index": 105,
+      "response_tokens": 43,
+      "response_loss_sum": 101.42266845703125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.280576705932617
+    },
+    {
+      "index": 106,
+      "response_tokens": 142,
+      "response_loss_sum": 186.37051391601562,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.51296043395996
+    },
+    {
+      "index": 109,
+      "response_tokens": 128,
+      "response_loss_sum": 206.3864288330078,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.35093116760254
+    },
+    {
+      "index": 110,
+      "response_tokens": 90,
+      "response_loss_sum": 145.13897705078125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.083341598510742
+    },
+    {
+      "index": 119,
+      "response_tokens": 250,
+      "response_loss_sum": 332.35577392578125,
+      "final_answer_tokens": 4,
+      "final_answer_loss_sum": 19.420589447021484
+    },
+    {
+      "index": 122,
+      "response_tokens": 157,
+      "response_loss_sum": 203.10687255859375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.126384735107422
+    },
+    {
+      "index": 127,
+      "response_tokens": 51,
+      "response_loss_sum": 124.64617919921875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.178224563598633
+    },
+    {
+      "index": 131,
+      "response_tokens": 49,
+      "response_loss_sum": 113.18585205078125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.579084396362305
+    },
+    {
+      "index": 141,
+      "response_tokens": 65,
+      "response_loss_sum": 164.88121032714844,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.902067184448242
+    },
+    {
+      "index": 150,
+      "response_tokens": 158,
+      "response_loss_sum": 214.61444091796875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.200153350830078
+    },
+    {
+      "index": 153,
+      "response_tokens": 175,
+      "response_loss_sum": 270.24346923828125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.363719940185547
+    },
+    {
+      "index": 158,
+      "response_tokens": 84,
+      "response_loss_sum": 131.9075469970703,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.142623901367188
+    },
+    {
+      "index": 165,
+      "response_tokens": 78,
+      "response_loss_sum": 165.15704345703125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.001693725585938
+    },
+    {
+      "index": 167,
+      "response_tokens": 166,
+      "response_loss_sum": 298.9866638183594,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.00937271118164
+    },
+    {
+      "index": 170,
+      "response_tokens": 130,
+      "response_loss_sum": 183.95208740234375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.014402389526367
+    },
+    {
+      "index": 174,
+      "response_tokens": 118,
+      "response_loss_sum": 204.22665405273438,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.2821044921875
+    },
+    {
+      "index": 190,
+      "response_tokens": 46,
+      "response_loss_sum": 126.04257202148438,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.58241844177246
+    },
+    {
+      "index": 191,
+      "response_tokens": 55,
+      "response_loss_sum": 121.5214614868164,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 11.962419509887695
+    },
+    {
+      "index": 192,
+      "response_tokens": 100,
+      "response_loss_sum": 183.7098846435547,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.364459991455078
+    },
+    {
+      "index": 201,
+      "response_tokens": 110,
+      "response_loss_sum": 205.58676147460938,
+      "final_answer_tokens": 5,
+      "final_answer_loss_sum": 20.309371948242188
+    },
+    {
+      "index": 202,
+      "response_tokens": 77,
+      "response_loss_sum": 133.66769409179688,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.48771858215332
+    },
+    {
+      "index": 216,
+      "response_tokens": 121,
+      "response_loss_sum": 202.86483764648438,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.833433151245117
+    },
+    {
+      "index": 225,
+      "response_tokens": 54,
+      "response_loss_sum": 112.64309692382812,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.056554794311523
+    },
+    {
+      "index": 226,
+      "response_tokens": 159,
+      "response_loss_sum": 227.81381225585938,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.014894485473633
+    },
+    {
+      "index": 231,
+      "response_tokens": 46,
+      "response_loss_sum": 96.29835510253906,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.200035095214844
+    },
+    {
+      "index": 239,
+      "response_tokens": 119,
+      "response_loss_sum": 211.599609375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.384681701660156
+    },
+    {
+      "index": 240,
+      "response_tokens": 58,
+      "response_loss_sum": 119.42589569091797,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.010628700256348
+    },
+    {
+      "index": 251,
+      "response_tokens": 57,
+      "response_loss_sum": 130.57510375976562,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.5436372756958
+    },
+    {
+      "index": 252,
+      "response_tokens": 137,
+      "response_loss_sum": 213.97776794433594,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.2087459564209
+    },
+    {
+      "index": 255,
+      "response_tokens": 156,
+      "response_loss_sum": 259.8256530761719,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.712703704833984
+    },
+    {
+      "index": 260,
+      "response_tokens": 91,
+      "response_loss_sum": 165.19708251953125,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.180109024047852
+    },
+    {
+      "index": 262,
+      "response_tokens": 52,
+      "response_loss_sum": 125.92381286621094,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.386309623718262
+    },
+    {
+      "index": 265,
+      "response_tokens": 123,
+      "response_loss_sum": 167.40396118164062,
+      "final_answer_tokens": 4,
+      "final_answer_loss_sum": 19.474506378173828
+    },
+    {
+      "index": 280,
+      "response_tokens": 68,
+      "response_loss_sum": 105.67459106445312,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.36257266998291
+    },
+    {
+      "index": 281,
+      "response_tokens": 176,
+      "response_loss_sum": 214.6699676513672,
+      "final_answer_tokens": 4,
+      "final_answer_loss_sum": 16.798511505126953
+    },
+    {
+      "index": 283,
+      "response_tokens": 114,
+      "response_loss_sum": 191.05096435546875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 17.270578384399414
+    },
+    {
+      "index": 286,
+      "response_tokens": 93,
+      "response_loss_sum": 151.32562255859375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 16.568851470947266
+    },
+    {
+      "index": 290,
+      "response_tokens": 65,
+      "response_loss_sum": 153.65521240234375,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 18.307321548461914
+    },
+    {
+      "index": 308,
+      "response_tokens": 113,
+      "response_loss_sum": 151.9849395751953,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 14.334988594055176
+    },
+    {
+      "index": 309,
+      "response_tokens": 111,
+      "response_loss_sum": 167.95672607421875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 13.293132781982422
+    },
+    {
+      "index": 310,
+      "response_tokens": 132,
+      "response_loss_sum": 195.11477661132812,
+      "final_answer_tokens": 4,
+      "final_answer_loss_sum": 19.118772506713867
+    },
+    {
+      "index": 315,
+      "response_tokens": 177,
+      "response_loss_sum": 205.7614288330078,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.845622062683105
+    },
+    {
+      "index": 330,
+      "response_tokens": 74,
+      "response_loss_sum": 150.67498779296875,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 15.809091567993164
+    },
+    {
+      "index": 334,
+      "response_tokens": 52,
+      "response_loss_sum": 107.66207885742188,
+      "final_answer_tokens": 3,
+      "final_answer_loss_sum": 12.771525382995605
+    }
+  ],
+  "response_tokens": 6747,
+  "response_loss": 1.654940678523137,
+  "final_answer_tokens": 199,
+  "final_answer_loss": 5.185123980344839
+}
