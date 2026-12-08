@@ -112,6 +112,10 @@ def run(args):
                     prompt_format=args.prompt_format,
                     max_new_tokens=args.max_new_tokens, checkpoint=str(args.checkpoint) if best else None,
                     best_checkpoint=best, tasks={})
+    shard_count = getattr(args, "num_shards", 1)
+    shard_index = getattr(args, "shard_index", 0)
+    if shard_count > 1:
+        manifest.update(num_shards=shard_count, shard_index=shard_index)
     for task in args.tasks:
         start = time.monotonic()
         split = "train" if task == "aime24" else "test"
@@ -119,6 +123,9 @@ def run(args):
         indices = list(range(len(rows)))
         if args.limit and not task.startswith("aime") and args.limit < len(rows):
             indices = sorted(random.Random(args.seed).sample(indices, args.limit))
+        indices = indices[shard_index::shard_count]
+        if not indices:
+            raise ValueError(f"Empty evaluation shard for {task}")
         correct = parsed = flexible_correct = 0
         with (args.output / f"{task}.jsonl").open("w") as output:
             for start_index in range(0, len(indices), args.batch_size):
@@ -162,12 +169,16 @@ def main():
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--max-new-tokens", type=int, default=256)
     parser.add_argument("--device", default="cuda")
+    parser.add_argument("--num-shards", type=int, default=1)
+    parser.add_argument("--shard-index", type=int, default=0)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if min(args.batch_size, args.max_new_tokens) < 1 or (args.limit is not None and args.limit < 1):
         parser.error("Batch size, token limit and example limit must be positive")
     if len(set(args.tasks)) != len(args.tasks):
         parser.error("Tasks must be distinct")
+    if args.num_shards < 1 or not 0 <= args.shard_index < args.num_shards:
+        parser.error("Require num-shards >= 1 and 0 <= shard-index < num-shards")
     run(args)
 
 

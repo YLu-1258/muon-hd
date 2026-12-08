@@ -1,0 +1,35 @@
+{
+  "math": {
+    "correct": 80,
+    "total": 5000,
+    "accuracy": 0.016,
+    "validation_loss": 2.726539134979248,
+    "training_seed": 0,
+    "beta": 0.001,
+    "initial_lr": 0.002,
+    "training_updates": 250,
+    "checkpoint_step": 250
+  },
+  "mmlu": {
+    "correct": 3227,
+    "total": 14042,
+    "accuracy": 0.22981056829511465,
+    "validation_loss": 0.6911138296127319,
+    "training_seed": 0,
+    "beta": 0.001,
+    "initial_lr": 0.2,
+    "training_updates": 250,
+    "checkpoint_step": 112
+  },
+  "race": {
+    "correct": 1193,
+    "total": 4934,
+    "accuracy": 0.24179164977705717,
+    "validation_loss": 0.6890231370925903,
+    "training_seed": 0,
+    "beta": 0.001,
+    "initial_lr": 0.2,
+    "training_updates": 250,
+    "checkpoint_step": 32
+  }
+}

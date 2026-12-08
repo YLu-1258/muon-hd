@@ -1,0 +1,47 @@
+Generating train split:   0%|          | 0/1744 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 1744/1744 [00:00<00:00, 96851.01 examples/s]
+Generating test split:   0%|          | 0/1187 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1187/1187 [00:00<00:00, 126019.16 examples/s]
+Generating train split:   0%|          | 0/771 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 771/771 [00:00<00:00, 70634.93 examples/s]
+Generating test split:   0%|          | 0/474 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 474/474 [00:00<00:00, 57901.33 examples/s]
+Generating train split:   0%|          | 0/870 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 870/870 [00:00<00:00, 53382.94 examples/s]
+Generating test split:   0%|          | 0/479 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 479/479 [00:00<00:00, 60045.78 examples/s]
+math: 16/625 scored
+math: 32/625 scored
+math: 48/625 scored
+math: 64/625 scored
+math: 80/625 scored
+math: 96/625 scored
+math: 112/625 scored
+math: 128/625 scored
+math: 144/625 scored
+math: 160/625 scored
+math: 176/625 scored
+math: 192/625 scored
+math: 208/625 scored
+math: 224/625 scored
+math: 240/625 scored
+math: 256/625 scored
+math: 272/625 scored
+math: 288/625 scored
+math: 304/625 scored
+math: 320/625 scored
+math: 336/625 scored
+math: 352/625 scored
+math: 368/625 scored
+math: 384/625 scored
+math: 400/625 scored
+math: 416/625 scored
+math: 432/625 scored
+math: 448/625 scored
+math: 464/625 scored
+math: 480/625 scored
+math: 496/625 scored
+math: 512/625 scored
+math: 528/625 scored
+math: 544/625 scored
+math: 560/625 scored
+math: 576/625 scored
+math: 592/625 scored
+math: 608/625 scored
+math: 624/625 scored
+math: 625/625 scored
+math: 12/625 (parsed 559/625)
