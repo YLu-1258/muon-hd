@@ -1,0 +1,28 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": null,
+  "batch_size": 16,
+  "prompt_format": "auto",
+  "max_new_tokens": 512,
+  "checkpoint": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint",
+  "best_checkpoint": {
+    "step": 22,
+    "validation_loss": 0.9130381345748901
+  },
+  "tasks": {
+    "math": {
+      "correct": 209,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4900,
+      "accuracy": 0.0418,
+      "seconds": 2813.3158820429817,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  }
+}

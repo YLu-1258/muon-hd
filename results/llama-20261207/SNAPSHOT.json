@@ -1,6 +1,6 @@
 {
-  "started_utc": "2026-12-08T01:04:23.119756+00:00",
-  "finished_utc": "2026-12-08T01:04:27.606998+00:00",
+  "started_utc": "2026-12-08T05:08:52.906848+00:00",
+  "finished_utc": "2026-12-08T05:08:58.134857+00:00",
   "campaign_states": {
     "llama-reproduction-20261206-experiments": {
       "stages": {
@@ -102,13 +102,24 @@
           "elapsed_seconds": 16025.189418394119
         },
         "cross-endpoints": {
-          "state": "running",
-          "attempt": 1
+          "state": "complete",
+          "attempt": 1,
+          "elapsed_seconds": 5638.1653877268545
+        },
+        "evaluation": {
+          "state": "complete",
+          "attempt": 1,
+          "elapsed_seconds": 6196.8662915755995
+        },
+        "report": {
+          "state": "complete",
+          "attempt": 1,
+          "elapsed_seconds": 2.250895136035979
         }
       },
-      "state": "running",
+      "state": "complete",
       "pid": 4047365,
-      "updated_utc": "2026-12-08T00:56:30Z",
+      "updated_utc": "2026-12-08T04:13:51Z",
       "error": ""
     },
     "llama-review-cosine-transfer-20261207": {
@@ -136,8 +147,8 @@
       "superseded_pid": 3754085
     }
   },
-  "files": 2887,
-  "total_bytes": 214797693,
+  "files": 3075,
+  "total_bytes": 282934032,
   "note": "File-by-file snapshot while remaining runs continue. Running statuses and metric prefixes are provisional. Markdown links are made repository-relative. Incomplete JSONL trailing lines are omitted.",
   "excluded": [
     "model weights and checkpoints, including temporary checkpoints",
@@ -6082,14 +6093,14 @@
       "source_sha256": "c852e30439b4eb75966a50993f9ac2d7bb8bd61f3f1c3bb00cda3de9814a1b61"
     },
     "campaigns/llama-review-followup-20261207/PROGRESS.md": {
-      "bytes": 1542,
-      "sha256": "23d991a1fe195222b57985d315f5e71c86485be7c85db6e68f9a1ae3cf3f6185",
-      "source_sha256": "23d991a1fe195222b57985d315f5e71c86485be7c85db6e68f9a1ae3cf3f6185"
+      "bytes": 1027,
+      "sha256": "aff50c3df645e0416dc6581cd7b4bc4842da2de43c275183bfb720e5340b7793",
+      "source_sha256": "aff50c3df645e0416dc6581cd7b4bc4842da2de43c275183bfb720e5340b7793"
     },
     "campaigns/llama-review-followup-20261207/RESULTS.md": {
-      "bytes": 4984,
-      "sha256": "c62f03fdb5e0a7982687c954956573308ac1f165bdb45b6cd9a38c5e2f176b2b",
-      "source_sha256": "c62f03fdb5e0a7982687c954956573308ac1f165bdb45b6cd9a38c5e2f176b2b"
+      "bytes": 9091,
+      "sha256": "478028e0cbfc71743dfa6039dda23e881aab45eda49da766d0b65bde205e8e32",
+      "source_sha256": "478028e0cbfc71743dfa6039dda23e881aab45eda49da766d0b65bde205e8e32"
     },
     "campaigns/llama-review-followup-20261207/attempt-costs.json": {
       "bytes": 139,
@@ -6097,14 +6108,14 @@
       "source_sha256": "ff4d8e2871fa35a3eb8a8a02a63fd44910e4bd55e3a7c4430a38eab584d733fe"
     },
     "campaigns/llama-review-followup-20261207/benchmark-results.json": {
-      "bytes": 8753,
-      "sha256": "095e6c44eaa8803e1dbc82c61b9832eedb8ab783461e5885762397e78254da6e",
-      "source_sha256": "095e6c44eaa8803e1dbc82c61b9832eedb8ab783461e5885762397e78254da6e"
+      "bytes": 30800,
+      "sha256": "7e08148d05d0dab87c04be3d5825dd2cb1f27c3c145cad2b9b09b0418cfe542d",
+      "source_sha256": "7e08148d05d0dab87c04be3d5825dd2cb1f27c3c145cad2b9b09b0418cfe542d"
     },
     "campaigns/llama-review-followup-20261207/benchmark-seed-statistics.json": {
-      "bytes": 1484,
-      "sha256": "84b7973702bdca5594cf0beb0233150783ccb04641e63484d2ec2ffc6709f13e",
-      "source_sha256": "84b7973702bdca5594cf0beb0233150783ccb04641e63484d2ec2ffc6709f13e"
+      "bytes": 5032,
+      "sha256": "de3c8fed325f8e045fc69e2752b52262e6de4a0c7e1835cd5edd33b5e640a9cd",
+      "source_sha256": "de3c8fed325f8e045fc69e2752b52262e6de4a0c7e1835cd5edd33b5e640a9cd"
     },
     "campaigns/llama-review-followup-20261207/changes.patch": {
       "bytes": 21223,
@@ -9347,9 +9358,9 @@
       "source_sha256": "fa5014391e0ccc9ef4e1166a8a7035ee1eb2d9e2106eb1a9be7caad26c31a468"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-1/matched-endpoint/metrics.jsonl": {
-      "bytes": 5314,
-      "sha256": "3e34d6a2cc6baeace41f98c933f26b9e2e48dea93dba36366d59b606ab2d8a34",
-      "source_sha256": "3e34d6a2cc6baeace41f98c933f26b9e2e48dea93dba36366d59b606ab2d8a34"
+      "bytes": 65414,
+      "sha256": "735a2fd4678905be158b1913822412e2b949297a56126ee3798c53043fdb28b8",
+      "source_sha256": "735a2fd4678905be158b1913822412e2b949297a56126ee3798c53043fdb28b8"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-1/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9361,20 +9372,25 @@
       "sha256": "010292c1d7cee960253f93ef37c5a0e239ca409acdebccd9218fa04035b94926",
       "source_sha256": "010292c1d7cee960253f93ef37c5a0e239ca409acdebccd9218fa04035b94926"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-1/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "6610a5d11f3c2a285bf5a63866a14ecf06951fd3ace15a358bf3064f6099960f",
+      "source_sha256": "6610a5d11f3c2a285bf5a63866a14ecf06951fd3ace15a358bf3064f6099960f"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-1/matched-endpoint/split.json": {
       "bytes": 87561,
       "sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2",
       "source_sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-1/matched-endpoint/status.json": {
-      "bytes": 327,
-      "sha256": "52ab6ff96ad7e00c60a7dd56ede2528f85c3fcfcde41baae093b035b6d2412d8",
-      "source_sha256": "52ab6ff96ad7e00c60a7dd56ede2528f85c3fcfcde41baae093b035b6d2412d8"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/best.json": {
       "bytes": 57,
-      "sha256": "181f7fa65a4da3c0344bc3e1495edf596c6477ff49471bdbbde85fa3313aa6ff",
-      "source_sha256": "181f7fa65a4da3c0344bc3e1495edf596c6477ff49471bdbbde85fa3313aa6ff"
+      "sha256": "1eaa39eef44cda978fa65b4df393cb02889f07e86f09e9c6bc2e980ee1fa1c2f",
+      "source_sha256": "1eaa39eef44cda978fa65b4df393cb02889f07e86f09e9c6bc2e980ee1fa1c2f"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9382,9 +9398,9 @@
       "source_sha256": "086ccb2081679337731ff42e539cc10ce5d32b7ef135b64b3d235f8783664bae"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/metrics.jsonl": {
-      "bytes": 5027,
-      "sha256": "aec0e67b876e5e8cc485b0f8834a0777c12e1caf0f6f712080f567b62c4a2107",
-      "source_sha256": "aec0e67b876e5e8cc485b0f8834a0777c12e1caf0f6f712080f567b62c4a2107"
+      "bytes": 65402,
+      "sha256": "11934599ffe13d818619aef2485a31fa2d727d0d13b29d4f75519020ebc732f6",
+      "source_sha256": "11934599ffe13d818619aef2485a31fa2d727d0d13b29d4f75519020ebc732f6"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9396,20 +9412,25 @@
       "sha256": "772aea5e794ccb26b3f57c1c75558a5a5677ed0ef6f27d51dfc8def38de1b6ec",
       "source_sha256": "772aea5e794ccb26b3f57c1c75558a5a5677ed0ef6f27d51dfc8def38de1b6ec"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "1278a5039cb7d62084ad865b71417f820d177aa197ccf571a5c085aac767d105",
+      "source_sha256": "1278a5039cb7d62084ad865b71417f820d177aa197ccf571a5c085aac767d105"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/split.json": {
       "bytes": 87561,
       "sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2",
       "source_sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-2/matched-endpoint/status.json": {
-      "bytes": 285,
-      "sha256": "391d7942e2e2117dcf7b5364ce00196828fcd3d54ca0b707c1914a30be82dfb4",
-      "source_sha256": "391d7942e2e2117dcf7b5364ce00196828fcd3d54ca0b707c1914a30be82dfb4"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/best.json": {
       "bytes": 57,
-      "sha256": "a7fe203c8795a1c9fe0e0caea2a59ac6959e68000045e2ba10b21ab0ffffaa95",
-      "source_sha256": "a7fe203c8795a1c9fe0e0caea2a59ac6959e68000045e2ba10b21ab0ffffaa95"
+      "sha256": "571dc377138448c85c82e7a0a895cd2d28303031f7f1c759ec44b9c33548504c",
+      "source_sha256": "571dc377138448c85c82e7a0a895cd2d28303031f7f1c759ec44b9c33548504c"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9417,9 +9438,9 @@
       "source_sha256": "20e7dcf7c083b9967e6317e5b74d5675d2f0b55d94e49f746894ab7afc43289b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/metrics.jsonl": {
-      "bytes": 5034,
-      "sha256": "c3555624101b0163b9aa3c265096e877d367dd6a2b5ae42518c2b7859ff8dbf3",
-      "source_sha256": "c3555624101b0163b9aa3c265096e877d367dd6a2b5ae42518c2b7859ff8dbf3"
+      "bytes": 65416,
+      "sha256": "e4d98ff560a44af92fedb44f281c5c0c4e4e3274e7ec89f71d1ef65dde8895d1",
+      "source_sha256": "e4d98ff560a44af92fedb44f281c5c0c4e4e3274e7ec89f71d1ef65dde8895d1"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9431,15 +9452,20 @@
       "sha256": "82a010fa4c86aa28a94a0bd1d73abf89ac7bc8fd712227082a21f69502cc068d",
       "source_sha256": "82a010fa4c86aa28a94a0bd1d73abf89ac7bc8fd712227082a21f69502cc068d"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "ef490b7dbf7cda86e9fdf770231244fc82b7a9a00abe05027b7731f08145e7e3",
+      "source_sha256": "ef490b7dbf7cda86e9fdf770231244fc82b7a9a00abe05027b7731f08145e7e3"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/split.json": {
       "bytes": 87561,
       "sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2",
       "source_sha256": "a01d9456b2be8d060a769067ada594dac67d61cf9e896105e43fb2810301aab2"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/math/seed-3/matched-endpoint/status.json": {
-      "bytes": 287,
-      "sha256": "a9cb021d30526b8c96273db413f86f4b19da797ce32cdcae3dee95e1e8b2c483",
-      "source_sha256": "a9cb021d30526b8c96273db413f86f4b19da797ce32cdcae3dee95e1e8b2c483"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/best.json": {
       "bytes": 57,
@@ -9452,9 +9478,9 @@
       "source_sha256": "d6f1d02648588eb241c29e5e327ee95bf6c9f813a201b03c2b5dc74c49e435db"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/metrics.jsonl": {
-      "bytes": 2945,
-      "sha256": "99c3fff154607bdd01a855871ab1bde66ed8988de318a7d8ba70e48a5128ca04",
-      "source_sha256": "99c3fff154607bdd01a855871ab1bde66ed8988de318a7d8ba70e48a5128ca04"
+      "bytes": 65340,
+      "sha256": "12b5e89c227f73e9f9c94ffd4734d227349395ca7d9c3b919465491bfba626d5",
+      "source_sha256": "12b5e89c227f73e9f9c94ffd4734d227349395ca7d9c3b919465491bfba626d5"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9466,20 +9492,25 @@
       "sha256": "f13023c16022305688a4f06e843e0004d5c90673b640749d33e7d077f90ea69c",
       "source_sha256": "f13023c16022305688a4f06e843e0004d5c90673b640749d33e7d077f90ea69c"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "f128e417e8f6b6f47d12b18ca1e673945219d12934ce68750560745249620ba7",
+      "source_sha256": "f128e417e8f6b6f47d12b18ca1e673945219d12934ce68750560745249620ba7"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/split.json": {
       "bytes": 1287723,
       "sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17",
       "source_sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-1/matched-endpoint/status.json": {
-      "bytes": 287,
-      "sha256": "5fb5b91bbe5aee07ec7532b7529ab9c841c7eaadfcdaa5d6729b0a62fe3267e9",
-      "source_sha256": "5fb5b91bbe5aee07ec7532b7529ab9c841c7eaadfcdaa5d6729b0a62fe3267e9"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/best.json": {
       "bytes": 57,
-      "sha256": "565ff6a55236f0582dc76663a8b4ca255bbfd7e9d3e330ea7547adcee8f2d84a",
-      "source_sha256": "565ff6a55236f0582dc76663a8b4ca255bbfd7e9d3e330ea7547adcee8f2d84a"
+      "sha256": "a51e7f2ed61c34a5f5603e72cad6e258493f517ef329e9a14fb372150f899367",
+      "source_sha256": "a51e7f2ed61c34a5f5603e72cad6e258493f517ef329e9a14fb372150f899367"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9487,9 +9518,9 @@
       "source_sha256": "25845719ef5fc41e83a5d81d64e1d80cf624b28ac932bf0f234b4d92d7d2a834"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/metrics.jsonl": {
-      "bytes": 5026,
-      "sha256": "36db9a4c35ededf648a3e2bc94455d7d8c74357aada54a81bca1ed0024e4e78c",
-      "source_sha256": "36db9a4c35ededf648a3e2bc94455d7d8c74357aada54a81bca1ed0024e4e78c"
+      "bytes": 65345,
+      "sha256": "b5f1402aac73eb591ccd182f861e52ba677eb6618cf3c285a14810ab674606f0",
+      "source_sha256": "b5f1402aac73eb591ccd182f861e52ba677eb6618cf3c285a14810ab674606f0"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9501,20 +9532,25 @@
       "sha256": "7588c5ece2ea9062d27ac9bcb6c1b94d79eb457a2c62b42a2385fed5eba77862",
       "source_sha256": "7588c5ece2ea9062d27ac9bcb6c1b94d79eb457a2c62b42a2385fed5eba77862"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "b020082baecbd3f59f51b0ab65d2cb5e64928784da9fd8a261a098798bef06dc",
+      "source_sha256": "b020082baecbd3f59f51b0ab65d2cb5e64928784da9fd8a261a098798bef06dc"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/split.json": {
       "bytes": 1287723,
       "sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17",
       "source_sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-2/matched-endpoint/status.json": {
-      "bytes": 285,
-      "sha256": "d3fd9429319059e210098d90d6cc2b149b2acecf9c581689c0bdd7d727c53eae",
-      "source_sha256": "d3fd9429319059e210098d90d6cc2b149b2acecf9c581689c0bdd7d727c53eae"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/best.json": {
       "bytes": 57,
-      "sha256": "e8d2092bf87526308e4ae5d997ff730f77bfa548299bf18dd4007177ba0e9f95",
-      "source_sha256": "e8d2092bf87526308e4ae5d997ff730f77bfa548299bf18dd4007177ba0e9f95"
+      "sha256": "7ca8cab0ccdf8588bed5312c72d8e220907e8083a006eb8b66327cc4bfd0b554",
+      "source_sha256": "7ca8cab0ccdf8588bed5312c72d8e220907e8083a006eb8b66327cc4bfd0b554"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9522,9 +9558,9 @@
       "source_sha256": "945028da356ec381960b8b46c7afdf676c9d2522cdc34a889257d33522d454e0"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/metrics.jsonl": {
-      "bytes": 3992,
-      "sha256": "2c4c7cfec010de20ff40f09b97146bcb8d0f026035006f2b7cfaee52c24d12a1",
-      "source_sha256": "2c4c7cfec010de20ff40f09b97146bcb8d0f026035006f2b7cfaee52c24d12a1"
+      "bytes": 65339,
+      "sha256": "16d3d2a352e0defda82294263006be52c9cb36c454b13927a31ef23c889412c5",
+      "source_sha256": "16d3d2a352e0defda82294263006be52c9cb36c454b13927a31ef23c889412c5"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9536,15 +9572,20 @@
       "sha256": "b836ea1ebc7d54573808369aadbb133382856219f10b82372b7b2832a01a3d52",
       "source_sha256": "b836ea1ebc7d54573808369aadbb133382856219f10b82372b7b2832a01a3d52"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "53e397a756ff1398c568d8a0cf884a7ab8c857db358abdc559c5c461b01df36c",
+      "source_sha256": "53e397a756ff1398c568d8a0cf884a7ab8c857db358abdc559c5c461b01df36c"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/split.json": {
       "bytes": 1287723,
       "sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17",
       "source_sha256": "e5145198cb43492c8f63c24a152e9b26830882ddf33e80b0adcbf437f5e80e17"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/mmlu/seed-3/matched-endpoint/status.json": {
-      "bytes": 285,
-      "sha256": "15bec037ff06f2c100e9156a73563b1d3e014e6b2793145ae860dc88b07bd24e",
-      "source_sha256": "15bec037ff06f2c100e9156a73563b1d3e014e6b2793145ae860dc88b07bd24e"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/plan.json": {
       "bytes": 12649,
@@ -9552,9 +9593,9 @@
       "source_sha256": "ce3e4fdde9fd9e7f21c20a2d767564cb53a492e829d5c52f999da203135a5d9f"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/best.json": {
-      "bytes": 57,
-      "sha256": "8e202cd6f98473fc29363f6a8dee50ef26d7554a620eb471ac3c539d64cbb834",
-      "source_sha256": "8e202cd6f98473fc29363f6a8dee50ef26d7554a620eb471ac3c539d64cbb834"
+      "bytes": 58,
+      "sha256": "d7a3e1e42b8c30517f7e1ad167cdfe2e4599ac7431faa4e4905c51992455347a",
+      "source_sha256": "d7a3e1e42b8c30517f7e1ad167cdfe2e4599ac7431faa4e4905c51992455347a"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9562,9 +9603,9 @@
       "source_sha256": "e852ee129e914869a599f5510bbdd1391f447c1301ac9aeb299ceecafc99df14"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/metrics.jsonl": {
-      "bytes": 4272,
-      "sha256": "f8e29ba413b086b1b6a5e8e9bb4b159887144d9d33db522187aa2598d2db6290",
-      "source_sha256": "f8e29ba413b086b1b6a5e8e9bb4b159887144d9d33db522187aa2598d2db6290"
+      "bytes": 65446,
+      "sha256": "0e8dc12bc24a1c9334f55ea84070a1896389ad828b332fae5da9aa5bde5bd114",
+      "source_sha256": "0e8dc12bc24a1c9334f55ea84070a1896389ad828b332fae5da9aa5bde5bd114"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9576,20 +9617,25 @@
       "sha256": "94a2c2722cde6ef526eaafe53559e2b4a35f20ff2bb64c66e5c2f965e0e8b44d",
       "source_sha256": "94a2c2722cde6ef526eaafe53559e2b4a35f20ff2bb64c66e5c2f965e0e8b44d"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "da68bb4112c53907abae456ebc1de2a779b42a304fabf0aeb04da67e94542d78",
+      "source_sha256": "da68bb4112c53907abae456ebc1de2a779b42a304fabf0aeb04da67e94542d78"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/split.json": {
       "bytes": 1132228,
       "sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac",
       "source_sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-1/matched-endpoint/status.json": {
-      "bytes": 328,
-      "sha256": "10d2df6550027aa684bbe1bc5451ae7ecf202cb136cf2b2891ab97eb86cd41d8",
-      "source_sha256": "10d2df6550027aa684bbe1bc5451ae7ecf202cb136cf2b2891ab97eb86cd41d8"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/best.json": {
       "bytes": 57,
-      "sha256": "2a63781b051bdc1aa15c8487a10161423c62e28e35814a3220e19d254c19730e",
-      "source_sha256": "2a63781b051bdc1aa15c8487a10161423c62e28e35814a3220e19d254c19730e"
+      "sha256": "df7b290734376f1e9ede624110db319840643d03ee619fc3bf2f63dad4fed09f",
+      "source_sha256": "df7b290734376f1e9ede624110db319840643d03ee619fc3bf2f63dad4fed09f"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9597,9 +9643,9 @@
       "source_sha256": "ac04d47f9013c456ff837f07b306f0cb4612d8cfe12060815d38e4586bd21451"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/metrics.jsonl": {
-      "bytes": 3474,
-      "sha256": "39235ff9c2d6f65f480924010ec1128e10791f56520aa9c357339b5ba5053784",
-      "source_sha256": "39235ff9c2d6f65f480924010ec1128e10791f56520aa9c357339b5ba5053784"
+      "bytes": 65408,
+      "sha256": "12345d6e9ec040a6c033baf92a0a8754312e300cf85e415acb7d25cbec2c0c30",
+      "source_sha256": "12345d6e9ec040a6c033baf92a0a8754312e300cf85e415acb7d25cbec2c0c30"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9611,20 +9657,25 @@
       "sha256": "caabe51c7b3cd260b3b354a82c136a8e2a800a23556ca4fc4056f1157ff1d13a",
       "source_sha256": "caabe51c7b3cd260b3b354a82c136a8e2a800a23556ca4fc4056f1157ff1d13a"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "183ca1a5e89bffdc1f78ddae7d4ead24d91ad3d186cf3b064cbc132da3396fc9",
+      "source_sha256": "183ca1a5e89bffdc1f78ddae7d4ead24d91ad3d186cf3b064cbc132da3396fc9"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/split.json": {
       "bytes": 1132228,
       "sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac",
       "source_sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-2/matched-endpoint/status.json": {
-      "bytes": 287,
-      "sha256": "ed9b9a0728edcf1bc1f746b7dd1459e4c4aeb0be59b4b55386c63a5f4e2cb357",
-      "source_sha256": "ed9b9a0728edcf1bc1f746b7dd1459e4c4aeb0be59b4b55386c63a5f4e2cb357"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/best.json": {
-      "bytes": 57,
-      "sha256": "bade53cc315be4aed73f8983d7d37950a630446ba86f0820481eb3c175d8b519",
-      "source_sha256": "bade53cc315be4aed73f8983d7d37950a630446ba86f0820481eb3c175d8b519"
+      "bytes": 58,
+      "sha256": "4e049db3e2f0270cb685c94e0cbb14de8ba170ee6e5e5234e78906acf8502e30",
+      "source_sha256": "4e049db3e2f0270cb685c94e0cbb14de8ba170ee6e5e5234e78906acf8502e30"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/config.json": {
       "bytes": 981,
@@ -9632,9 +9683,9 @@
       "source_sha256": "274df0a75799a67f86b8cdf9662e897369b546ed079f1b2147ca7c8eb49d4fd7"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/metrics.jsonl": {
-      "bytes": 2949,
-      "sha256": "05e680ad3451f72312e9b6690d2bcc9434db418737023be476a6f3c81743be8d",
-      "source_sha256": "05e680ad3451f72312e9b6690d2bcc9434db418737023be476a6f3c81743be8d"
+      "bytes": 65426,
+      "sha256": "16d95456938812eb3968c1c3bed4453fea949ee3c1e5850172ee57d1a2f4e64b",
+      "source_sha256": "16d95456938812eb3968c1c3bed4453fea949ee3c1e5850172ee57d1a2f4e64b"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/model.json": {
       "bytes": 5067,
@@ -9646,15 +9697,25 @@
       "sha256": "17880622c791c64a9ee8bbdea7210b43d323026146bf034d53fcfe98ce5b2ab6",
       "source_sha256": "17880622c791c64a9ee8bbdea7210b43d323026146bf034d53fcfe98ce5b2ab6"
     },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/sampling.json": {
+      "bytes": 122,
+      "sha256": "ac2374d02f169a884cfc2f19d5f303cccb51c165c007ba53b05cab8da69cd118",
+      "source_sha256": "ac2374d02f169a884cfc2f19d5f303cccb51c165c007ba53b05cab8da69cd118"
+    },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/split.json": {
       "bytes": 1132228,
       "sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac",
       "source_sha256": "2658f9f87764bac5e6352145b18ffb0e6783d79ea146e978d15cf1fed47b25ac"
     },
     "campaigns/llama-review-followup-20261207/cross-endpoints/race/seed-3/matched-endpoint/status.json": {
-      "bytes": 287,
-      "sha256": "0dee9fe1f34d64065084c2892b01adbe4d50a27ae0501231bc796fdd3f5fd973",
-      "source_sha256": "0dee9fe1f34d64065084c2892b01adbe4d50a27ae0501231bc796fdd3f5fd973"
+      "bytes": 25,
+      "sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b",
+      "source_sha256": "eaa7c704f662f109da0eaee611f279444cc8377159702041b24a4c977a6c887b"
+    },
+    "campaigns/llama-review-followup-20261207/cross-endpoints/results.json": {
+      "bytes": 28395,
+      "sha256": "29fe5459a309381f756cc9d2d4ac27c68a02e197b1777a6d65c756e7c1f6c9b2",
+      "source_sha256": "29fe5459a309381f756cc9d2d4ac27c68a02e197b1777a6d65c756e7c1f6c9b2"
     },
     "campaigns/llama-review-followup-20261207/cross-selection.json": {
       "bytes": 720,
@@ -10887,9 +10948,9 @@
       "source_sha256": "432c8626d8311d8f8096a400d208fdce8847ac3f9b99a35ce01946f54905cb23"
     },
     "campaigns/llama-review-followup-20261207/deadline-launcher.log": {
-      "bytes": 159395,
-      "sha256": "a1bca338a9d6e0b335a484c23d710ac8a49dd9c4a73c43ab802253ff88c0fe10",
-      "source_sha256": "a1bca338a9d6e0b335a484c23d710ac8a49dd9c4a73c43ab802253ff88c0fe10"
+      "bytes": 199457,
+      "sha256": "5f3771a40fd8f1af2df8e15974495ce4fe0948b3d333b76f5d919824a725c5de",
+      "source_sha256": "5f3771a40fd8f1af2df8e15974495ce4fe0948b3d333b76f5d919824a725c5de"
     },
     "campaigns/llama-review-followup-20261207/deadline-monitor.log": {
       "bytes": 0,
@@ -10925,6 +10986,186 @@
       "bytes": 1385,
       "sha256": "87d3db7fc1887878f6ecd05e38e280473d2e3f380706d6bc120b60e26ab50a9b",
       "source_sha256": "87d3db7fc1887878f6ecd05e38e280473d2e3f380706d6bc120b60e26ab50a9b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-cosine-0.002/aime24.jsonl": {
+      "bytes": 53400,
+      "sha256": "063c87558cff58d2c924206b70bf05e919537a8ffe58a048d7e3c12f654507e6",
+      "source_sha256": "063c87558cff58d2c924206b70bf05e919537a8ffe58a048d7e3c12f654507e6"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-cosine-0.002/aime25.jsonl": {
+      "bytes": 46787,
+      "sha256": "a83353b086ffe1e0af15e14948b46c2e201072fea334ea49c23520c9346305b0",
+      "source_sha256": "a83353b086ffe1e0af15e14948b46c2e201072fea334ea49c23520c9346305b0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-cosine-0.002/summary.json": {
+      "bytes": 1055,
+      "sha256": "118950a696d66ae509becec1b8ad7fd5c4b3244fc7616348485dfc2e00a6bb2b",
+      "source_sha256": "118950a696d66ae509becec1b8ad7fd5c4b3244fc7616348485dfc2e00a6bb2b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-fixed-selected/aime24.jsonl": {
+      "bytes": 49439,
+      "sha256": "a5f45a7d098e3c1b9bf247db72fb6267ec6ea665c0b7ce78819033ff974be011",
+      "source_sha256": "a5f45a7d098e3c1b9bf247db72fb6267ec6ea665c0b7ce78819033ff974be011"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-fixed-selected/aime25.jsonl": {
+      "bytes": 53299,
+      "sha256": "ed31165f5c593fae969ab8f0bd43d3d8dc503c6852efdd4c3a0c02a1eb83337d",
+      "source_sha256": "ed31165f5c593fae969ab8f0bd43d3d8dc503c6852efdd4c3a0c02a1eb83337d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-fixed-selected/summary.json": {
+      "bytes": 1060,
+      "sha256": "1f0a3104e033d9db4bbf9bf7377a1fd6076a081921929ac539f5ba2e818816ca",
+      "source_sha256": "1f0a3104e033d9db4bbf9bf7377a1fd6076a081921929ac539f5ba2e818816ca"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-hd-selected/aime24.jsonl": {
+      "bytes": 55479,
+      "sha256": "ef5ba6c3266be283368d34a6d87d9e02f1bff1863b215c7599d8f20cb878aa30",
+      "source_sha256": "ef5ba6c3266be283368d34a6d87d9e02f1bff1863b215c7599d8f20cb878aa30"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-hd-selected/aime25.jsonl": {
+      "bytes": 45653,
+      "sha256": "d4519deef2490de76f55c04c6a713b60356ca8b87b5492301ee05346746b8c99",
+      "source_sha256": "d4519deef2490de76f55c04c6a713b60356ca8b87b5492301ee05346746b8c99"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-hd-selected/summary.json": {
+      "bytes": 1055,
+      "sha256": "3789d6b7abe746756b0bd4598285d0641c8928368383c0f7700049f86f6536c4",
+      "source_sha256": "3789d6b7abe746756b0bd4598285d0641c8928368383c0f7700049f86f6536c4"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-matched-endpoint/aime24.jsonl": {
+      "bytes": 52262,
+      "sha256": "99889a8ea6797c94b22f4df702739edf3bf90b9b2a1866dae11347cfcab4ec91",
+      "source_sha256": "99889a8ea6797c94b22f4df702739edf3bf90b9b2a1866dae11347cfcab4ec91"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-matched-endpoint/aime25.jsonl": {
+      "bytes": 61297,
+      "sha256": "3b80b1006f4093897cdf7b5c6478c28c6bebc018ccc3fa5c35250cc9d4ae9407",
+      "source_sha256": "3b80b1006f4093897cdf7b5c6478c28c6bebc018ccc3fa5c35250cc9d4ae9407"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-1-matched-endpoint/summary.json": {
+      "bytes": 1066,
+      "sha256": "4abbf2b92d498aef42435c819b499791e7955b3983b532c7ab88a7ef9e3dbcc0",
+      "source_sha256": "4abbf2b92d498aef42435c819b499791e7955b3983b532c7ab88a7ef9e3dbcc0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-cosine-0.002/aime24.jsonl": {
+      "bytes": 57279,
+      "sha256": "310ca78cd4eed62bbcb369ee4796ee645b97e702e3d163ffa2768a9f669fcabc",
+      "source_sha256": "310ca78cd4eed62bbcb369ee4796ee645b97e702e3d163ffa2768a9f669fcabc"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-cosine-0.002/aime25.jsonl": {
+      "bytes": 66379,
+      "sha256": "d3513a8c997524bfa741a38870df3059c8d56a2e22a3dec0c763a54920dc825e",
+      "source_sha256": "d3513a8c997524bfa741a38870df3059c8d56a2e22a3dec0c763a54920dc825e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-cosine-0.002/summary.json": {
+      "bytes": 1055,
+      "sha256": "bd58ef2bfc621b09bbc6d04400d3169272f8e263a36692af7c451530e1302269",
+      "source_sha256": "bd58ef2bfc621b09bbc6d04400d3169272f8e263a36692af7c451530e1302269"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-fixed-selected/aime24.jsonl": {
+      "bytes": 43468,
+      "sha256": "9c13d2e86f555fa28d002c6be5a48b34beed7a698b02c7a46cb5327bea00b367",
+      "source_sha256": "9c13d2e86f555fa28d002c6be5a48b34beed7a698b02c7a46cb5327bea00b367"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-fixed-selected/aime25.jsonl": {
+      "bytes": 53553,
+      "sha256": "23018af942616c1572c31fae2920e2dd5fe306ea064afd3ecf72ebe2d70ff65e",
+      "source_sha256": "23018af942616c1572c31fae2920e2dd5fe306ea064afd3ecf72ebe2d70ff65e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-fixed-selected/summary.json": {
+      "bytes": 1059,
+      "sha256": "cde1588e81b9add2861a0bc12c94e1c8ef827924d3a36ad4b11ae484d6be0b62",
+      "source_sha256": "cde1588e81b9add2861a0bc12c94e1c8ef827924d3a36ad4b11ae484d6be0b62"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-hd-selected/aime24.jsonl": {
+      "bytes": 71025,
+      "sha256": "53c6efe9146e9805cd0a298c0c8f9985b109e5ca2ff11740fa527001f5922bc0",
+      "source_sha256": "53c6efe9146e9805cd0a298c0c8f9985b109e5ca2ff11740fa527001f5922bc0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-hd-selected/aime25.jsonl": {
+      "bytes": 61357,
+      "sha256": "1f460bf764938cf51b3d9cead8602edc1248d93e546364057b626f6c6536f515",
+      "source_sha256": "1f460bf764938cf51b3d9cead8602edc1248d93e546364057b626f6c6536f515"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-hd-selected/summary.json": {
+      "bytes": 1054,
+      "sha256": "5bd315085fc81dc014835f972ac828c725a9c552132a27c4e5b3a054eeac3519",
+      "source_sha256": "5bd315085fc81dc014835f972ac828c725a9c552132a27c4e5b3a054eeac3519"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-matched-endpoint/aime24.jsonl": {
+      "bytes": 55815,
+      "sha256": "07e12b7bb0d40881e8f211865f8f53f96ccb566a477df87521938f7a0df70fab",
+      "source_sha256": "07e12b7bb0d40881e8f211865f8f53f96ccb566a477df87521938f7a0df70fab"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-matched-endpoint/aime25.jsonl": {
+      "bytes": 55757,
+      "sha256": "64a58726c6d9e7c9990485383cb97a7f9b53da31f2c913a1cfc5a68a1ef49daa",
+      "source_sha256": "64a58726c6d9e7c9990485383cb97a7f9b53da31f2c913a1cfc5a68a1ef49daa"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-2-matched-endpoint/summary.json": {
+      "bytes": 1067,
+      "sha256": "ad7e84ebed7b0685336fb4398b615905e80a674512fc9414232f5937e27a52f7",
+      "source_sha256": "ad7e84ebed7b0685336fb4398b615905e80a674512fc9414232f5937e27a52f7"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-cosine-0.002/aime24.jsonl": {
+      "bytes": 70207,
+      "sha256": "790cb324a0bfb82454125f057d60a50d6fb57eebd35e3d8aabc9acccb260166a",
+      "source_sha256": "790cb324a0bfb82454125f057d60a50d6fb57eebd35e3d8aabc9acccb260166a"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-cosine-0.002/aime25.jsonl": {
+      "bytes": 68361,
+      "sha256": "692e40cf1a350a4ba9874a3bdba2bf39f31ca834c1f93b8759afddf7c68ea53a",
+      "source_sha256": "692e40cf1a350a4ba9874a3bdba2bf39f31ca834c1f93b8759afddf7c68ea53a"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-cosine-0.002/summary.json": {
+      "bytes": 1054,
+      "sha256": "c399dc84a4d9c10774f33f6f9197740bb6dbdf2b59766fc35355f6509ec26482",
+      "source_sha256": "c399dc84a4d9c10774f33f6f9197740bb6dbdf2b59766fc35355f6509ec26482"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-fixed-selected/aime24.jsonl": {
+      "bytes": 54994,
+      "sha256": "4f5547ac744540aaa9b77188b85b4a093cecd3798d74056178d5b018b5ee1792",
+      "source_sha256": "4f5547ac744540aaa9b77188b85b4a093cecd3798d74056178d5b018b5ee1792"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-fixed-selected/aime25.jsonl": {
+      "bytes": 61913,
+      "sha256": "d4b8a70d459a5da151bbe666b00e621cf37ab9bd5bcc9b9c6a928db2429de9ff",
+      "source_sha256": "d4b8a70d459a5da151bbe666b00e621cf37ab9bd5bcc9b9c6a928db2429de9ff"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-fixed-selected/summary.json": {
+      "bytes": 1073,
+      "sha256": "319fc6b13b227ede3ca93ba77c2d0bd205942d72e8340d7e189a763f807f064d",
+      "source_sha256": "319fc6b13b227ede3ca93ba77c2d0bd205942d72e8340d7e189a763f807f064d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-hd-selected/aime24.jsonl": {
+      "bytes": 64175,
+      "sha256": "1cfb2a15d4ef780e6eaf8fa3acc5f5264d2d8d78858203a1b17a43ba1ad668d0",
+      "source_sha256": "1cfb2a15d4ef780e6eaf8fa3acc5f5264d2d8d78858203a1b17a43ba1ad668d0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-hd-selected/aime25.jsonl": {
+      "bytes": 57920,
+      "sha256": "a62654b7c43149421ee6dc1b8fec54fd7f8b7cff80f9bdfd587a999d19a74826",
+      "source_sha256": "a62654b7c43149421ee6dc1b8fec54fd7f8b7cff80f9bdfd587a999d19a74826"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-hd-selected/summary.json": {
+      "bytes": 1055,
+      "sha256": "47afcade7de832442be1c65bf40ce77ef5c49e11d5067b25635c990702c7c20e",
+      "source_sha256": "47afcade7de832442be1c65bf40ce77ef5c49e11d5067b25635c990702c7c20e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-matched-endpoint/aime24.jsonl": {
+      "bytes": 62069,
+      "sha256": "84fcfc0726f63664034f37c0fab290d470939ceb99cc0dc19045b79235e9f403",
+      "source_sha256": "84fcfc0726f63664034f37c0fab290d470939ceb99cc0dc19045b79235e9f403"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-matched-endpoint/aime25.jsonl": {
+      "bytes": 60495,
+      "sha256": "c2053658d4e37254f04f380822cb0f3b957c722833efb486afb3b394829cd771",
+      "source_sha256": "c2053658d4e37254f04f380822cb0f3b957c722833efb486afb3b394829cd771"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/aime-seed-3-matched-endpoint/summary.json": {
+      "bytes": 1083,
+      "sha256": "f3a0bdc7b67b22cd30a75f4629176751b42dc4840f9350444120124bf7bf496f",
+      "source_sha256": "f3a0bdc7b67b22cd30a75f4629176751b42dc4840f9350444120124bf7bf496f"
     },
     "campaigns/llama-review-followup-20261207/evaluation/gsm8k-seed-1-adaptive/gsm8k.jsonl": {
       "bytes": 594992,
@@ -11136,6 +11377,126 @@
       "sha256": "5010bbc1c4160bec0999c0ed74578879bca89ac9c76c70f3de459d921032d520",
       "source_sha256": "5010bbc1c4160bec0999c0ed74578879bca89ac9c76c70f3de459d921032d520"
     },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-replication-beta75-endpoint/gsm8k.jsonl": {
+      "bytes": 538719,
+      "sha256": "cfa20d6a40c1d0b44bf734c7acb565659fb25e9eb89360beaa14aa8f09b84821",
+      "source_sha256": "cfa20d6a40c1d0b44bf734c7acb565659fb25e9eb89360beaa14aa8f09b84821"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-replication-beta75-endpoint/summary.json": {
+      "bytes": 873,
+      "sha256": "7be5f673e5f0d8a6341228b183bbee712bc114d9be9dceaba14b38597eec5b4f",
+      "source_sha256": "7be5f673e5f0d8a6341228b183bbee712bc114d9be9dceaba14b38597eec5b4f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-reviewer-literal/gsm8k.jsonl": {
+      "bytes": 535050,
+      "sha256": "51e653e5d831ac3ce264fce5f78dad2a8827759748c7bab89748641d37acd1f0",
+      "source_sha256": "51e653e5d831ac3ce264fce5f78dad2a8827759748c7bab89748641d37acd1f0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-reviewer-literal/summary.json": {
+      "bytes": 862,
+      "sha256": "0a8d7e958546d18b413f954bc6c70823570d018c1afd71fe6a693d485eb10c3e",
+      "source_sha256": "0a8d7e958546d18b413f954bc6c70823570d018c1afd71fe6a693d485eb10c3e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-winning-beta-endpoint/gsm8k.jsonl": {
+      "bytes": 687073,
+      "sha256": "5261bf7496c785c799709f6fa75904fc71a7240891df5b385666e7eedb91ec4e",
+      "source_sha256": "5261bf7496c785c799709f6fa75904fc71a7240891df5b385666e7eedb91ec4e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-gsm8k-winning-beta-endpoint/summary.json": {
+      "bytes": 867,
+      "sha256": "b8c739bf8335e32861f13760608e86a195c98bb8b42fcc217746739aad3521f0",
+      "source_sha256": "b8c739bf8335e32861f13760608e86a195c98bb8b42fcc217746739aad3521f0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-math-winning-beta-endpoint/math.jsonl": {
+      "bytes": 3243304,
+      "sha256": "af8652197f0d54943947a9d78fec771de210ee85f2d03f0d1cc1851a5e27b9f1",
+      "source_sha256": "af8652197f0d54943947a9d78fec771de210ee85f2d03f0d1cc1851a5e27b9f1"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-math-winning-beta-endpoint/summary.json": {
+      "bytes": 785,
+      "sha256": "f9a4040f2a2e9e50d1e1caaf898bbab5fed1c6c723b66383e35979e06f0a780d",
+      "source_sha256": "f9a4040f2a2e9e50d1e1caaf898bbab5fed1c6c723b66383e35979e06f0a780d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-mmlu-winning-beta-endpoint/mmlu.jsonl": {
+      "bytes": 966749,
+      "sha256": "720532001c67d7529ab51fa616645a8b12c1199566744fa8c7bf0af0024bda44",
+      "source_sha256": "720532001c67d7529ab51fa616645a8b12c1199566744fa8c7bf0af0024bda44"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-mmlu-winning-beta-endpoint/summary.json": {
+      "bytes": 787,
+      "sha256": "8a3b87e85f65f883a9100d8f96759a7dfa409a15db3e8e002b0a4b9d8daadb54",
+      "source_sha256": "8a3b87e85f65f883a9100d8f96759a7dfa409a15db3e8e002b0a4b9d8daadb54"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-race-winning-beta-endpoint/race.jsonl": {
+      "bytes": 336329,
+      "sha256": "db06903d9afc40952e223b05d0a68facaed6883d2e0e72876999fccbb0841ed0",
+      "source_sha256": "db06903d9afc40952e223b05d0a68facaed6883d2e0e72876999fccbb0841ed0"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/historical-race-winning-beta-endpoint/summary.json": {
+      "bytes": 784,
+      "sha256": "c11743b39f11cba83b3e77299d407b36b0fbd2fc6d1eeb7b48857b57a0906346",
+      "source_sha256": "c11743b39f11cba83b3e77299d407b36b0fbd2fc6d1eeb7b48857b57a0906346"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-1-cosine-0.002.log": {
+      "bytes": 1292,
+      "sha256": "370d912bddf4ee5a80d1fac93c013f0a8ef3033cdebf470946c4423ac2620edb",
+      "source_sha256": "370d912bddf4ee5a80d1fac93c013f0a8ef3033cdebf470946c4423ac2620edb"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-1-fixed-selected.log": {
+      "bytes": 1294,
+      "sha256": "152b21e8a4c48210075f885042136716de472ae202474bb322ec1bcf3006a32b",
+      "source_sha256": "152b21e8a4c48210075f885042136716de472ae202474bb322ec1bcf3006a32b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-1-hd-selected.log": {
+      "bytes": 1292,
+      "sha256": "3d48ac6e79975e486f14a912c09433c52bd4b2fcfbf570e2cf0249739676836e",
+      "source_sha256": "3d48ac6e79975e486f14a912c09433c52bd4b2fcfbf570e2cf0249739676836e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-1-matched-endpoint.log": {
+      "bytes": 1292,
+      "sha256": "eae51f2a5af71e48b53f17d97069095f07bf546f4e82856f22e3007ad70b8fc5",
+      "source_sha256": "eae51f2a5af71e48b53f17d97069095f07bf546f4e82856f22e3007ad70b8fc5"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-2-cosine-0.002.log": {
+      "bytes": 1292,
+      "sha256": "59e9c01b54237707ec3104b5049fa86807a50ee2e0cd6084983694054de389f8",
+      "source_sha256": "59e9c01b54237707ec3104b5049fa86807a50ee2e0cd6084983694054de389f8"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-2-fixed-selected.log": {
+      "bytes": 1293,
+      "sha256": "1ee95f2b15088986c31d9a07e206945050c6f3db27f32589a215050faafe434d",
+      "source_sha256": "1ee95f2b15088986c31d9a07e206945050c6f3db27f32589a215050faafe434d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-2-hd-selected.log": {
+      "bytes": 1292,
+      "sha256": "61fadb73fd013ea7d752ff5109424a57ab7670a9ba2b14881f9b4afbd1a32422",
+      "source_sha256": "61fadb73fd013ea7d752ff5109424a57ab7670a9ba2b14881f9b4afbd1a32422"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-2-matched-endpoint.log": {
+      "bytes": 1293,
+      "sha256": "3a07a532ce96d5830a1e7954466b523ceed93a4cc8e8ddd7beb99a756726a147",
+      "source_sha256": "3a07a532ce96d5830a1e7954466b523ceed93a4cc8e8ddd7beb99a756726a147"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-3-cosine-0.002.log": {
+      "bytes": 1292,
+      "sha256": "838d2295bff5aaf0ab9797101b62638faed1832dfe474a374a937e2ace0298fc",
+      "source_sha256": "838d2295bff5aaf0ab9797101b62638faed1832dfe474a374a937e2ace0298fc"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-3-fixed-selected.log": {
+      "bytes": 1293,
+      "sha256": "40dcf68660c7d3a80e995f649863e45d99cbacc95b4a7e7f08f0d8e74d867572",
+      "source_sha256": "40dcf68660c7d3a80e995f649863e45d99cbacc95b4a7e7f08f0d8e74d867572"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-3-hd-selected.log": {
+      "bytes": 1292,
+      "sha256": "e1b8603cde1643791efade67c336dcd9535db81cda87db459403fa6d8ba7fc6b",
+      "source_sha256": "e1b8603cde1643791efade67c336dcd9535db81cda87db459403fa6d8ba7fc6b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/aime-seed-3-matched-endpoint.log": {
+      "bytes": 1292,
+      "sha256": "afa31eb060b9bcb3c622f54fb404a9eb804b36efc98aaf9b29dcb2a614f74fba",
+      "source_sha256": "afa31eb060b9bcb3c622f54fb404a9eb804b36efc98aaf9b29dcb2a614f74fba"
+    },
     "campaigns/llama-review-followup-20261207/evaluation/logs/gsm8k-seed-1-adaptive.log": {
       "bytes": 2315,
       "sha256": "2e1eb2ecb611ed3211a258a0077c781ba82de5bdff2a743a11c6ee0df8cd050c",
@@ -11241,6 +11602,461 @@
       "sha256": "713788a1aa0eeac48286f0cfc711793119050b5c085f3afe8827aefc2a6c66ed",
       "source_sha256": "713788a1aa0eeac48286f0cfc711793119050b5c085f3afe8827aefc2a6c66ed"
     },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-gsm8k-replication-beta75-endpoint.log": {
+      "bytes": 2315,
+      "sha256": "84f7abff3690ccf25a2bc0849af05ac2cbdb9caa9aac8c74514753b397912304",
+      "source_sha256": "84f7abff3690ccf25a2bc0849af05ac2cbdb9caa9aac8c74514753b397912304"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-gsm8k-reviewer-literal.log": {
+      "bytes": 2315,
+      "sha256": "0f35d9e41ac4320b70e75d8d690287ae299ad37f4a6e918503ef8af70f969e71",
+      "source_sha256": "0f35d9e41ac4320b70e75d8d690287ae299ad37f4a6e918503ef8af70f969e71"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-gsm8k-winning-beta-endpoint.log": {
+      "bytes": 2315,
+      "sha256": "343011255b79007f23754bf0e59e45ec94ecbb7f3aad879c4f2379109f2ebc52",
+      "source_sha256": "343011255b79007f23754bf0e59e45ec94ecbb7f3aad879c4f2379109f2ebc52"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-math-winning-beta-endpoint.log": {
+      "bytes": 9995,
+      "sha256": "b7271a89e0073d82f82a69b1bec04a99b9c244ba197da2e5468322eb7b0b41fe",
+      "source_sha256": "b7271a89e0073d82f82a69b1bec04a99b9c244ba197da2e5468322eb7b0b41fe"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-mmlu-winning-beta-endpoint.log": {
+      "bytes": 21644,
+      "sha256": "84a21d5b11e52250c22ec1d59f68be4a3e4be23e6a7ac5ddb424411ec049ed5b",
+      "source_sha256": "84a21d5b11e52250c22ec1d59f68be4a3e4be23e6a7ac5ddb424411ec049ed5b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/historical-race-winning-beta-endpoint.log": {
+      "bytes": 7424,
+      "sha256": "af471bd5d408d9954afeff76deb27e0d77c0157da0af0b34dbfb7f5071ad532e",
+      "source_sha256": "af471bd5d408d9954afeff76deb27e0d77c0157da0af0b34dbfb7f5071ad532e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-1-cosine-0.002.log": {
+      "bytes": 9995,
+      "sha256": "8b89419223a7280242818582cd6599608d854d6a2818d8e6e230e739afe9f951",
+      "source_sha256": "8b89419223a7280242818582cd6599608d854d6a2818d8e6e230e739afe9f951"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-1-fixed-selected.log": {
+      "bytes": 9969,
+      "sha256": "abc25dd278c53648256977a58492276bc669f4baaf92e866c8d0d94182bb9626",
+      "source_sha256": "abc25dd278c53648256977a58492276bc669f4baaf92e866c8d0d94182bb9626"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-1-hd-selected.log": {
+      "bytes": 9969,
+      "sha256": "2be227fa1ab04afd141b1797fea3d3baa2d201826470141ee562a52a75efed37",
+      "source_sha256": "2be227fa1ab04afd141b1797fea3d3baa2d201826470141ee562a52a75efed37"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-1-matched-endpoint.log": {
+      "bytes": 9969,
+      "sha256": "b495008b275cfa7779ef77da3193f36793dfe0f82a888b11fd6bea7691541d4e",
+      "source_sha256": "b495008b275cfa7779ef77da3193f36793dfe0f82a888b11fd6bea7691541d4e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-2-cosine-0.002.log": {
+      "bytes": 9969,
+      "sha256": "6e7d5c5af77c5ba6738e775649eb54a837fd0965861325756070baab85fac87b",
+      "source_sha256": "6e7d5c5af77c5ba6738e775649eb54a837fd0965861325756070baab85fac87b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-2-fixed-selected.log": {
+      "bytes": 9969,
+      "sha256": "4a55616625d14e25949cdedbe49af2e6ad3f4d199892e9166328f292481a019f",
+      "source_sha256": "4a55616625d14e25949cdedbe49af2e6ad3f4d199892e9166328f292481a019f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-2-hd-selected.log": {
+      "bytes": 9969,
+      "sha256": "5f1a12fdb90bf38025c3224cfcaec0551d6d10cd085d423b1ac5aa83b5c2ca16",
+      "source_sha256": "5f1a12fdb90bf38025c3224cfcaec0551d6d10cd085d423b1ac5aa83b5c2ca16"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-2-matched-endpoint.log": {
+      "bytes": 9969,
+      "sha256": "0f32192103fd85bcdbfa3f63cc154c5d4e360ea47341f5eb42fbfda7c4b6786d",
+      "source_sha256": "0f32192103fd85bcdbfa3f63cc154c5d4e360ea47341f5eb42fbfda7c4b6786d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-3-cosine-0.002.log": {
+      "bytes": 9969,
+      "sha256": "074c2a2abee10a01bd55d2ef9e553968f9c012b93a03f183a4cc07d52fd6a069",
+      "source_sha256": "074c2a2abee10a01bd55d2ef9e553968f9c012b93a03f183a4cc07d52fd6a069"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-3-fixed-selected.log": {
+      "bytes": 9969,
+      "sha256": "37cff7577a74d61242c1d046e24c852146c07b7435ef4faf96a3cda787cdf1b1",
+      "source_sha256": "37cff7577a74d61242c1d046e24c852146c07b7435ef4faf96a3cda787cdf1b1"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-3-hd-selected.log": {
+      "bytes": 9969,
+      "sha256": "fb9229fe8a9de85e6e33c5e5f1923741caffdda1240a9ad43f0f650508c692fd",
+      "source_sha256": "fb9229fe8a9de85e6e33c5e5f1923741caffdda1240a9ad43f0f650508c692fd"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/math-seed-3-matched-endpoint.log": {
+      "bytes": 9969,
+      "sha256": "1d7d43df47b76043e907f49fd4e1fb4b99e28c421c026820e24ffd74f260c71b",
+      "source_sha256": "1d7d43df47b76043e907f49fd4e1fb4b99e28c421c026820e24ffd74f260c71b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-1-cosine-0.002.log": {
+      "bytes": 21644,
+      "sha256": "e74181fe52cdecedcb15ef1b0b4de0b89f5bf9ce21451e8048057f61d66f9cff",
+      "source_sha256": "e74181fe52cdecedcb15ef1b0b4de0b89f5bf9ce21451e8048057f61d66f9cff"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-1-fixed-selected.log": {
+      "bytes": 21644,
+      "sha256": "255a3215607163ae1b462073e3ae52b72bc6e8440e53e08c30cbb2440b3b0515",
+      "source_sha256": "255a3215607163ae1b462073e3ae52b72bc6e8440e53e08c30cbb2440b3b0515"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-1-hd-selected.log": {
+      "bytes": 21644,
+      "sha256": "c8b96177768d6c94e330d5e9acb91a272b7554f7c8073f3f3b5b9aa401df65f9",
+      "source_sha256": "c8b96177768d6c94e330d5e9acb91a272b7554f7c8073f3f3b5b9aa401df65f9"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-1-matched-endpoint.log": {
+      "bytes": 21644,
+      "sha256": "e37db00928d4011cc18f5407cfd9e4026e1c6ffe27aadf829995ddd06d281285",
+      "source_sha256": "e37db00928d4011cc18f5407cfd9e4026e1c6ffe27aadf829995ddd06d281285"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-2-cosine-0.002.log": {
+      "bytes": 21644,
+      "sha256": "402fdc9f52562d5cca33633051bc111e689a4d40d3e403cfa33d03a99e148e36",
+      "source_sha256": "402fdc9f52562d5cca33633051bc111e689a4d40d3e403cfa33d03a99e148e36"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-2-fixed-selected.log": {
+      "bytes": 21644,
+      "sha256": "d78ec0a969374e67db91a44ec83768f645bae1c48119d3e3214ff6f4fa142ccc",
+      "source_sha256": "d78ec0a969374e67db91a44ec83768f645bae1c48119d3e3214ff6f4fa142ccc"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-2-hd-selected.log": {
+      "bytes": 21644,
+      "sha256": "a5cf4e87baebc1d9a95bc24c9aefe278899a255e925ce8b41cc2b56279b888b6",
+      "source_sha256": "a5cf4e87baebc1d9a95bc24c9aefe278899a255e925ce8b41cc2b56279b888b6"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-2-matched-endpoint.log": {
+      "bytes": 21644,
+      "sha256": "7d1009795405ffb654c2c5783cbd84fbf8406ed1d34e12652983a0ea554f68ec",
+      "source_sha256": "7d1009795405ffb654c2c5783cbd84fbf8406ed1d34e12652983a0ea554f68ec"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-3-cosine-0.002.log": {
+      "bytes": 21644,
+      "sha256": "0a50ec58c35d80d13a3e4017d91f3dad65f2263b2c6b5cc491d3ac703dd627d1",
+      "source_sha256": "0a50ec58c35d80d13a3e4017d91f3dad65f2263b2c6b5cc491d3ac703dd627d1"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-3-fixed-selected.log": {
+      "bytes": 21644,
+      "sha256": "fc613d0ad8e29c311f71235cd99dbd69bed3bb0d1ae15680610aacd46991a114",
+      "source_sha256": "fc613d0ad8e29c311f71235cd99dbd69bed3bb0d1ae15680610aacd46991a114"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-3-hd-selected.log": {
+      "bytes": 21644,
+      "sha256": "014d410200ca743d000ade5de838f63cfae6b5b2f0ec241548fbb0d01d042e47",
+      "source_sha256": "014d410200ca743d000ade5de838f63cfae6b5b2f0ec241548fbb0d01d042e47"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/mmlu-seed-3-matched-endpoint.log": {
+      "bytes": 21644,
+      "sha256": "919931d1a2afb7e74087298e6100f6d88bdda444b2403ce7868a4d8a2295c06a",
+      "source_sha256": "919931d1a2afb7e74087298e6100f6d88bdda444b2403ce7868a4d8a2295c06a"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-1-cosine-0.002.log": {
+      "bytes": 7424,
+      "sha256": "2fbb4ad570d59f41e05a39972775bd1c72f81e24a8fac64054c9e2da2a7858c5",
+      "source_sha256": "2fbb4ad570d59f41e05a39972775bd1c72f81e24a8fac64054c9e2da2a7858c5"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-1-fixed-selected.log": {
+      "bytes": 7424,
+      "sha256": "95d8986e1d665f8a3093517974e5ffc48fb943e416e9a5dfc70f22d4e2628434",
+      "source_sha256": "95d8986e1d665f8a3093517974e5ffc48fb943e416e9a5dfc70f22d4e2628434"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-1-hd-selected.log": {
+      "bytes": 7424,
+      "sha256": "e9ff5c3afb7eb80dba0f607a6b192bd37f77ae668925b9884bc73ccb87b367fb",
+      "source_sha256": "e9ff5c3afb7eb80dba0f607a6b192bd37f77ae668925b9884bc73ccb87b367fb"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-1-matched-endpoint.log": {
+      "bytes": 7424,
+      "sha256": "88bf2f39cf3a1376fa01eecd49006fa115b232bc336bf0aa09e0196037e9860f",
+      "source_sha256": "88bf2f39cf3a1376fa01eecd49006fa115b232bc336bf0aa09e0196037e9860f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-2-cosine-0.002.log": {
+      "bytes": 7424,
+      "sha256": "966f2d7ac0798219a5a8cdcbf8c2847dc016c603d3b8a6da2cfde943c4479868",
+      "source_sha256": "966f2d7ac0798219a5a8cdcbf8c2847dc016c603d3b8a6da2cfde943c4479868"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-2-fixed-selected.log": {
+      "bytes": 7424,
+      "sha256": "82f9ea592a943ecb2fd1298f41a87229b476a871be77f4464efd0f840181e42e",
+      "source_sha256": "82f9ea592a943ecb2fd1298f41a87229b476a871be77f4464efd0f840181e42e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-2-hd-selected.log": {
+      "bytes": 7424,
+      "sha256": "42206a2070a885feb91e877d03db838f31806e4128b694685283f82bae242e30",
+      "source_sha256": "42206a2070a885feb91e877d03db838f31806e4128b694685283f82bae242e30"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-2-matched-endpoint.log": {
+      "bytes": 7424,
+      "sha256": "9e509c8bca1270fd3a0248a33e8ad125f6c086585304a92801f719d3d466f381",
+      "source_sha256": "9e509c8bca1270fd3a0248a33e8ad125f6c086585304a92801f719d3d466f381"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-3-cosine-0.002.log": {
+      "bytes": 7424,
+      "sha256": "bf50c3751203fbcfec2d748f2d0d98a5310313d67aeb1a1f97c314eff08dae3c",
+      "source_sha256": "bf50c3751203fbcfec2d748f2d0d98a5310313d67aeb1a1f97c314eff08dae3c"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-3-fixed-selected.log": {
+      "bytes": 7424,
+      "sha256": "787805d948f9aaa9d37abcc89ca6980845ac55e888915795f836a3a2258f9734",
+      "source_sha256": "787805d948f9aaa9d37abcc89ca6980845ac55e888915795f836a3a2258f9734"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-3-hd-selected.log": {
+      "bytes": 7424,
+      "sha256": "449e8afe6e4891cab7e248b7f1cf729f8c31af78a8f471cd527802110bf48431",
+      "source_sha256": "449e8afe6e4891cab7e248b7f1cf729f8c31af78a8f471cd527802110bf48431"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/logs/race-seed-3-matched-endpoint.log": {
+      "bytes": 7424,
+      "sha256": "fbd25a76ef05e36b851dbb6a02a42948e86148499997db19a314ffdf2d178255",
+      "source_sha256": "fbd25a76ef05e36b851dbb6a02a42948e86148499997db19a314ffdf2d178255"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-cosine-0.002/math.jsonl": {
+      "bytes": 3574095,
+      "sha256": "9fa3c148345f84aac679bcba5b6c8af1f6335782e68bb88a84d4c8ec8bc79120",
+      "source_sha256": "9fa3c148345f84aac679bcba5b6c8af1f6335782e68bb88a84d4c8ec8bc79120"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-cosine-0.002/summary.json": {
+      "bytes": 776,
+      "sha256": "512da1c7f5b217c7cb78fe2ada6fd43811873c81f8a3a5204dfd280ca8c07dcd",
+      "source_sha256": "512da1c7f5b217c7cb78fe2ada6fd43811873c81f8a3a5204dfd280ca8c07dcd"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-fixed-selected/math.jsonl": {
+      "bytes": 2990003,
+      "sha256": "65513b59ed6621d0ba80d673e48f31d3204a3cc031a44d3cc9474bf5c8a8d84b",
+      "source_sha256": "65513b59ed6621d0ba80d673e48f31d3204a3cc031a44d3cc9474bf5c8a8d84b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-fixed-selected/summary.json": {
+      "bytes": 779,
+      "sha256": "0b107c4b8901a5d7d40455128847b7f19e5411ca26564e65f6d1c6f82431bc76",
+      "source_sha256": "0b107c4b8901a5d7d40455128847b7f19e5411ca26564e65f6d1c6f82431bc76"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-hd-selected/math.jsonl": {
+      "bytes": 3368527,
+      "sha256": "9155a60a8e2bbdcbef58890922cd087e5b622b030ef649e3b1c6a3d9ffe618b2",
+      "source_sha256": "9155a60a8e2bbdcbef58890922cd087e5b622b030ef649e3b1c6a3d9ffe618b2"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-hd-selected/summary.json": {
+      "bytes": 775,
+      "sha256": "fe302c6f612709dbdd94b7742e0819e4a16dc4cb5ab80f1101aa17ad03ea40ff",
+      "source_sha256": "fe302c6f612709dbdd94b7742e0819e4a16dc4cb5ab80f1101aa17ad03ea40ff"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-matched-endpoint/math.jsonl": {
+      "bytes": 4044404,
+      "sha256": "9febe322cd28d27597766f2aa6abf20ab5490601d3a5e4c8caade9aa721218de",
+      "source_sha256": "9febe322cd28d27597766f2aa6abf20ab5490601d3a5e4c8caade9aa721218de"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-1-matched-endpoint/summary.json": {
+      "bytes": 788,
+      "sha256": "555670fa776fb0796535a891120c30318c1b1e48c02bf1e430d3a5be44f4fbe9",
+      "source_sha256": "555670fa776fb0796535a891120c30318c1b1e48c02bf1e430d3a5be44f4fbe9"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-cosine-0.002/math.jsonl": {
+      "bytes": 3635507,
+      "sha256": "d857dfa82fde09868f77386d51bda073cf3403f03b84697c7529ea6467ca7ecf",
+      "source_sha256": "d857dfa82fde09868f77386d51bda073cf3403f03b84697c7529ea6467ca7ecf"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-cosine-0.002/summary.json": {
+      "bytes": 778,
+      "sha256": "82b7dd3c62ffd096d27390fcfb6549c7146a5cb1fbe4ae0a26e33071cca2bbdf",
+      "source_sha256": "82b7dd3c62ffd096d27390fcfb6549c7146a5cb1fbe4ae0a26e33071cca2bbdf"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-fixed-selected/math.jsonl": {
+      "bytes": 3027494,
+      "sha256": "ea976911310f1e1ba375d15efdf94ff9d449d9695ef519c27d67f96bb88afc68",
+      "source_sha256": "ea976911310f1e1ba375d15efdf94ff9d449d9695ef519c27d67f96bb88afc68"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-fixed-selected/summary.json": {
+      "bytes": 780,
+      "sha256": "49066a3032f612add161e691f7947e99d4dc9a68ae28704e440b71fb1c3e9e7e",
+      "source_sha256": "49066a3032f612add161e691f7947e99d4dc9a68ae28704e440b71fb1c3e9e7e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-hd-selected/math.jsonl": {
+      "bytes": 3917889,
+      "sha256": "4c748998dc1ac2e1bcc42a06ea796ea5cfce3210761dadb05facc0fff80c1633",
+      "source_sha256": "4c748998dc1ac2e1bcc42a06ea796ea5cfce3210761dadb05facc0fff80c1633"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-hd-selected/summary.json": {
+      "bytes": 776,
+      "sha256": "c814c51c93846f5d3bf56c721a4a50d8fc90be76ead88cbedfde2d0c07f9f4b4",
+      "source_sha256": "c814c51c93846f5d3bf56c721a4a50d8fc90be76ead88cbedfde2d0c07f9f4b4"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-matched-endpoint/math.jsonl": {
+      "bytes": 3446312,
+      "sha256": "694be19ceeb7228efd677ccb2dadf729456b60b2f7c1e548a7dcf7f5eaef61ee",
+      "source_sha256": "694be19ceeb7228efd677ccb2dadf729456b60b2f7c1e548a7dcf7f5eaef61ee"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-2-matched-endpoint/summary.json": {
+      "bytes": 789,
+      "sha256": "83e3b9c0b61d9060b98203326ef041897eaa11c6eee689ee8aa8478cfe5d928e",
+      "source_sha256": "83e3b9c0b61d9060b98203326ef041897eaa11c6eee689ee8aa8478cfe5d928e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-cosine-0.002/math.jsonl": {
+      "bytes": 3809093,
+      "sha256": "4420718e7aec6fd011d7dcf04695dde6ef1d0879b7d60dd96ef14f85131be287",
+      "source_sha256": "4420718e7aec6fd011d7dcf04695dde6ef1d0879b7d60dd96ef14f85131be287"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-cosine-0.002/summary.json": {
+      "bytes": 777,
+      "sha256": "07232cf636c7ca418a9ffbdf2abe73abf3729df5f9c42676f4cf17bcf5bb53fb",
+      "source_sha256": "07232cf636c7ca418a9ffbdf2abe73abf3729df5f9c42676f4cf17bcf5bb53fb"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-fixed-selected/math.jsonl": {
+      "bytes": 3092398,
+      "sha256": "3cd9c72cd630d2e3777f232d5ece5b46848dc13466b8e9f2b6d5a37170a457ad",
+      "source_sha256": "3cd9c72cd630d2e3777f232d5ece5b46848dc13466b8e9f2b6d5a37170a457ad"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-fixed-selected/summary.json": {
+      "bytes": 779,
+      "sha256": "ef6cc8353762a7595cd5dfd289987a99937052ff354824f59d1b5de41040bd2f",
+      "source_sha256": "ef6cc8353762a7595cd5dfd289987a99937052ff354824f59d1b5de41040bd2f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-hd-selected/math.jsonl": {
+      "bytes": 3695835,
+      "sha256": "b011082d646c2bf4d14ee5f1d8061633bf9e9617d9a41e36b75340463d741955",
+      "source_sha256": "b011082d646c2bf4d14ee5f1d8061633bf9e9617d9a41e36b75340463d741955"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-hd-selected/summary.json": {
+      "bytes": 777,
+      "sha256": "4fffb9477c985033191a2adf3b5a538a1813c9555c3f7f8abb2933657d348adf",
+      "source_sha256": "4fffb9477c985033191a2adf3b5a538a1813c9555c3f7f8abb2933657d348adf"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-matched-endpoint/math.jsonl": {
+      "bytes": 3578470,
+      "sha256": "22cf990793573488ab816fe93106467cb6920b176b27a1e754b873e6ddd549f1",
+      "source_sha256": "22cf990793573488ab816fe93106467cb6920b176b27a1e754b873e6ddd549f1"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/math-seed-3-matched-endpoint/summary.json": {
+      "bytes": 789,
+      "sha256": "1f96e42ece4a918fc0f31fa53472ff5f5366382a4cf965ab45f9c976c6c91b04",
+      "source_sha256": "1f96e42ece4a918fc0f31fa53472ff5f5366382a4cf965ab45f9c976c6c91b04"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-cosine-0.002/mmlu.jsonl": {
+      "bytes": 967611,
+      "sha256": "d2adc346c0182ad4f925f76267e95de908c88710ff4204805c73959eedc6b371",
+      "source_sha256": "d2adc346c0182ad4f925f76267e95de908c88710ff4204805c73959eedc6b371"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-cosine-0.002/summary.json": {
+      "bytes": 778,
+      "sha256": "f9263fa500cd38f4e76ca16a3ebd03ffcfeea61be7e64848fc87f00ea09e6d44",
+      "source_sha256": "f9263fa500cd38f4e76ca16a3ebd03ffcfeea61be7e64848fc87f00ea09e6d44"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-fixed-selected/mmlu.jsonl": {
+      "bytes": 965872,
+      "sha256": "55e354a74c4add6d0bb99eba806c92147d4922ff8d8d2b0edf7090c392c05c8d",
+      "source_sha256": "55e354a74c4add6d0bb99eba806c92147d4922ff8d8d2b0edf7090c392c05c8d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-fixed-selected/summary.json": {
+      "bytes": 779,
+      "sha256": "4d73dddc3a40908056a9247ec83783d70c6c15ad97e43b4d893ff9c694881d81",
+      "source_sha256": "4d73dddc3a40908056a9247ec83783d70c6c15ad97e43b4d893ff9c694881d81"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-hd-selected/mmlu.jsonl": {
+      "bytes": 967490,
+      "sha256": "9e3801e053c696d44bbb4ada58e3eb76e4868700a793c07eb0ee1b0308b5e43e",
+      "source_sha256": "9e3801e053c696d44bbb4ada58e3eb76e4868700a793c07eb0ee1b0308b5e43e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-hd-selected/summary.json": {
+      "bytes": 775,
+      "sha256": "91eccffb5c3483cca8de433c5106f381ab9988fd3c3536c4ae511d7688ffe492",
+      "source_sha256": "91eccffb5c3483cca8de433c5106f381ab9988fd3c3536c4ae511d7688ffe492"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-matched-endpoint/mmlu.jsonl": {
+      "bytes": 966423,
+      "sha256": "86dc7c073a95aa842f76b40012d3a479c1eab2c9d7883e6fe4d388c3476044bf",
+      "source_sha256": "86dc7c073a95aa842f76b40012d3a479c1eab2c9d7883e6fe4d388c3476044bf"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-1-matched-endpoint/summary.json": {
+      "bytes": 790,
+      "sha256": "184980fe31ade79d5ea845189535be578ed485d55f7f5c75ad2494d56dcb17b4",
+      "source_sha256": "184980fe31ade79d5ea845189535be578ed485d55f7f5c75ad2494d56dcb17b4"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-cosine-0.002/mmlu.jsonl": {
+      "bytes": 967268,
+      "sha256": "d5f49de8a177327ad9e80ebd70b1c3b4b680d5176b7f7a15df2b114b99ebc14d",
+      "source_sha256": "d5f49de8a177327ad9e80ebd70b1c3b4b680d5176b7f7a15df2b114b99ebc14d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-cosine-0.002/summary.json": {
+      "bytes": 778,
+      "sha256": "3a1c5afa1c9bb495d3b2ae7cab91cfa7e48f08c0be43321c4dda21dc18b64780",
+      "source_sha256": "3a1c5afa1c9bb495d3b2ae7cab91cfa7e48f08c0be43321c4dda21dc18b64780"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-fixed-selected/mmlu.jsonl": {
+      "bytes": 966012,
+      "sha256": "8ed9643575a9ee3bed446d42606c1dd920014147f72269793f92cea338f45e53",
+      "source_sha256": "8ed9643575a9ee3bed446d42606c1dd920014147f72269793f92cea338f45e53"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-fixed-selected/summary.json": {
+      "bytes": 780,
+      "sha256": "51ce438c11d118453cd795ef02c0a39f3edfa68e2da7a6b9a09d9fe68e3ef700",
+      "source_sha256": "51ce438c11d118453cd795ef02c0a39f3edfa68e2da7a6b9a09d9fe68e3ef700"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-hd-selected/mmlu.jsonl": {
+      "bytes": 967211,
+      "sha256": "0e863d49f0b91af0e307af80bb33c473c588cdae943f5da0b5f468ae32f4fadc",
+      "source_sha256": "0e863d49f0b91af0e307af80bb33c473c588cdae943f5da0b5f468ae32f4fadc"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-hd-selected/summary.json": {
+      "bytes": 777,
+      "sha256": "aba6214b0e4e9cacdef9878988985183ab4c2629d324c74259d603836d217a06",
+      "source_sha256": "aba6214b0e4e9cacdef9878988985183ab4c2629d324c74259d603836d217a06"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-matched-endpoint/mmlu.jsonl": {
+      "bytes": 966767,
+      "sha256": "c18b2fc138dd5d0c62bac0334862fc36828bea38141b34b35a1a9cd204bc364d",
+      "source_sha256": "c18b2fc138dd5d0c62bac0334862fc36828bea38141b34b35a1a9cd204bc364d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-2-matched-endpoint/summary.json": {
+      "bytes": 789,
+      "sha256": "8d81ccb71464acf09e7876a8893ce753d28441990fdf0a9d1a4eb37fb19df5ad",
+      "source_sha256": "8d81ccb71464acf09e7876a8893ce753d28441990fdf0a9d1a4eb37fb19df5ad"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-cosine-0.002/mmlu.jsonl": {
+      "bytes": 968079,
+      "sha256": "4f30d2c72b01d4ea1d4864cc3f906c9f58554b193c268ade47be24eac08399c7",
+      "source_sha256": "4f30d2c72b01d4ea1d4864cc3f906c9f58554b193c268ade47be24eac08399c7"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-cosine-0.002/summary.json": {
+      "bytes": 777,
+      "sha256": "388dbe4605bdecb4b233e2bb2682b71456661927ec928bd9e6fbf11f4c9334b2",
+      "source_sha256": "388dbe4605bdecb4b233e2bb2682b71456661927ec928bd9e6fbf11f4c9334b2"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-fixed-selected/mmlu.jsonl": {
+      "bytes": 965933,
+      "sha256": "ee2f417a946102a3ac9df5b41cfa38bdf81731db4087bd8021cf4dd071b3a587",
+      "source_sha256": "ee2f417a946102a3ac9df5b41cfa38bdf81731db4087bd8021cf4dd071b3a587"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-fixed-selected/summary.json": {
+      "bytes": 781,
+      "sha256": "800d009ab1f7e91ca8735d1b28fbd6a7f5bab11a02c80f7f7009314a2587e0ff",
+      "source_sha256": "800d009ab1f7e91ca8735d1b28fbd6a7f5bab11a02c80f7f7009314a2587e0ff"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-hd-selected/mmlu.jsonl": {
+      "bytes": 967997,
+      "sha256": "52dbe986e2a789dd1d847e824bef1162408dff2f4ab90e75ba3e0f3f48f9e9ee",
+      "source_sha256": "52dbe986e2a789dd1d847e824bef1162408dff2f4ab90e75ba3e0f3f48f9e9ee"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-hd-selected/summary.json": {
+      "bytes": 778,
+      "sha256": "1f81e93b6378d10c0a6bf83d548206a3ef193ada80a345e14dd1c7a33d53e38b",
+      "source_sha256": "1f81e93b6378d10c0a6bf83d548206a3ef193ada80a345e14dd1c7a33d53e38b"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-matched-endpoint/mmlu.jsonl": {
+      "bytes": 966615,
+      "sha256": "2fa7ca2f92fd974bc1e416bbf8a970e4c1a5ad655b8429ef3e03f4b7ce6d1f7f",
+      "source_sha256": "2fa7ca2f92fd974bc1e416bbf8a970e4c1a5ad655b8429ef3e03f4b7ce6d1f7f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/mmlu-seed-3-matched-endpoint/summary.json": {
+      "bytes": 789,
+      "sha256": "7d61b892ee544fc7e50eaae84831a98191a8ee5bf91bca3514dc383ee02e2b2d",
+      "source_sha256": "7d61b892ee544fc7e50eaae84831a98191a8ee5bf91bca3514dc383ee02e2b2d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/plan.json": {
+      "bytes": 44185,
+      "sha256": "1a0da3dc0b132710c9e348c01fd3f5e7de16b88a5ba3909f6af01967675e6b36",
+      "source_sha256": "1a0da3dc0b132710c9e348c01fd3f5e7de16b88a5ba3909f6af01967675e6b36"
+    },
     "campaigns/llama-review-followup-20261207/evaluation/priority-plan.json": {
       "bytes": 12067,
       "sha256": "e393538aeb41fa3267a63bd53fec5896dbc2e78553b7360772db2114de8ef6cf",
@@ -11251,15 +12067,140 @@
       "sha256": "4bf0f1b3e42c3c8ac896f381b1140d729516f45c429cd832c2e7392b4eec7d05",
       "source_sha256": "4bf0f1b3e42c3c8ac896f381b1140d729516f45c429cd832c2e7392b4eec7d05"
     },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-cosine-0.002/race.jsonl": {
+      "bytes": 336413,
+      "sha256": "b3ecd399206311024a75ef73c13ba6d2cdf0d852c776fc9dba81ae56dce7db0f",
+      "source_sha256": "b3ecd399206311024a75ef73c13ba6d2cdf0d852c776fc9dba81ae56dce7db0f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-cosine-0.002/summary.json": {
+      "bytes": 777,
+      "sha256": "7a5930a21ac4fbe3a5e7da43776ee333a342037ac1d342bc3628ba4ebbd9d943",
+      "source_sha256": "7a5930a21ac4fbe3a5e7da43776ee333a342037ac1d342bc3628ba4ebbd9d943"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-fixed-selected/race.jsonl": {
+      "bytes": 335844,
+      "sha256": "3b27956a749a19509b4d13520c546e2a42310462352909c465b8c4f960ac117f",
+      "source_sha256": "3b27956a749a19509b4d13520c546e2a42310462352909c465b8c4f960ac117f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-fixed-selected/summary.json": {
+      "bytes": 779,
+      "sha256": "ed7032f8d88290851b9e056ba15819006e3611bc9c6d7a28b27127de2692b9a7",
+      "source_sha256": "ed7032f8d88290851b9e056ba15819006e3611bc9c6d7a28b27127de2692b9a7"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-hd-selected/race.jsonl": {
+      "bytes": 336466,
+      "sha256": "4f1c25a93d536a587a485cc68d995ebeef403b62b19fc22ab91af3a7e18ac51f",
+      "source_sha256": "4f1c25a93d536a587a485cc68d995ebeef403b62b19fc22ab91af3a7e18ac51f"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-hd-selected/summary.json": {
+      "bytes": 774,
+      "sha256": "56508f7f40c026d0c82caee8d87ff15a0e62a6bc0bae141bfd683a1d24820c06",
+      "source_sha256": "56508f7f40c026d0c82caee8d87ff15a0e62a6bc0bae141bfd683a1d24820c06"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-matched-endpoint/race.jsonl": {
+      "bytes": 336289,
+      "sha256": "10416cc95ff8e01563c6418a1dae8dba00f2cf40a25984d362a76261f8c34fdb",
+      "source_sha256": "10416cc95ff8e01563c6418a1dae8dba00f2cf40a25984d362a76261f8c34fdb"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-1-matched-endpoint/summary.json": {
+      "bytes": 787,
+      "sha256": "42f1ee2746057c1ed26a3479c48a85d5f626ba6015138790addeeef5979d188d",
+      "source_sha256": "42f1ee2746057c1ed26a3479c48a85d5f626ba6015138790addeeef5979d188d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-cosine-0.002/race.jsonl": {
+      "bytes": 336498,
+      "sha256": "0c173a36ce8434791e95ebf41c75a91f6a06449ffa955cc04dfb4d479b8afecb",
+      "source_sha256": "0c173a36ce8434791e95ebf41c75a91f6a06449ffa955cc04dfb4d479b8afecb"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-cosine-0.002/summary.json": {
+      "bytes": 776,
+      "sha256": "a7f72ff70c442d90ae903e09d5e23bf1be3bbe025215c7fcad55953b9f099db1",
+      "source_sha256": "a7f72ff70c442d90ae903e09d5e23bf1be3bbe025215c7fcad55953b9f099db1"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-fixed-selected/race.jsonl": {
+      "bytes": 335816,
+      "sha256": "c62feff469084b23da5db728bcc036e1e5aec5441c7b44473377d848afc16347",
+      "source_sha256": "c62feff469084b23da5db728bcc036e1e5aec5441c7b44473377d848afc16347"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-fixed-selected/summary.json": {
+      "bytes": 777,
+      "sha256": "dbcde1e18507d8faa0bfc96589f325111873ff90b4779a4ef4be963ed1b0f13e",
+      "source_sha256": "dbcde1e18507d8faa0bfc96589f325111873ff90b4779a4ef4be963ed1b0f13e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-hd-selected/race.jsonl": {
+      "bytes": 336634,
+      "sha256": "e54a6d6033f9c75bae77f3b20f0346cd5c9180ea5ba3d39fbe9246245dfa5110",
+      "source_sha256": "e54a6d6033f9c75bae77f3b20f0346cd5c9180ea5ba3d39fbe9246245dfa5110"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-hd-selected/summary.json": {
+      "bytes": 776,
+      "sha256": "cfa76495e8ebbb72533e887d2af1b318ce42031cdd4fc3ad50f13b7d5dc90fea",
+      "source_sha256": "cfa76495e8ebbb72533e887d2af1b318ce42031cdd4fc3ad50f13b7d5dc90fea"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-matched-endpoint/race.jsonl": {
+      "bytes": 336357,
+      "sha256": "c7e158824f686fa6c79c02fa95fb482477ec43128a6d4f2c14335ba81ff40849",
+      "source_sha256": "c7e158824f686fa6c79c02fa95fb482477ec43128a6d4f2c14335ba81ff40849"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-2-matched-endpoint/summary.json": {
+      "bytes": 786,
+      "sha256": "7b7a8ce807422e59c2ec6948a1c753d2f8986a2b6d4ca9782e92da3b08a63000",
+      "source_sha256": "7b7a8ce807422e59c2ec6948a1c753d2f8986a2b6d4ca9782e92da3b08a63000"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-cosine-0.002/race.jsonl": {
+      "bytes": 337060,
+      "sha256": "5d393fe5b0d97ea4990c81af4ac740a342a23b65c46777edaa09994cdc82ef5d",
+      "source_sha256": "5d393fe5b0d97ea4990c81af4ac740a342a23b65c46777edaa09994cdc82ef5d"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-cosine-0.002/summary.json": {
+      "bytes": 776,
+      "sha256": "34dcc41a61051aa325890a017dc3cace41b475c72e98187bd0e7e1933d819997",
+      "source_sha256": "34dcc41a61051aa325890a017dc3cace41b475c72e98187bd0e7e1933d819997"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-fixed-selected/race.jsonl": {
+      "bytes": 335926,
+      "sha256": "bc5d0320bb3b668fbf142324a5a889e1034964ea5d2e30801facf26b40605b5e",
+      "source_sha256": "bc5d0320bb3b668fbf142324a5a889e1034964ea5d2e30801facf26b40605b5e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-fixed-selected/summary.json": {
+      "bytes": 778,
+      "sha256": "cc4a27ea55a576d0f62ed62de4c83d08a49c7238495d8bbc1a7828696ae55ab9",
+      "source_sha256": "cc4a27ea55a576d0f62ed62de4c83d08a49c7238495d8bbc1a7828696ae55ab9"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-hd-selected/race.jsonl": {
+      "bytes": 336867,
+      "sha256": "ac1c439ea8931c8be6c7fc2f52794ecc78416b3595a85be185a1f56885abeed6",
+      "source_sha256": "ac1c439ea8931c8be6c7fc2f52794ecc78416b3595a85be185a1f56885abeed6"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-hd-selected/summary.json": {
+      "bytes": 775,
+      "sha256": "9c2b9266162879b4de1fc03bf35de63cfb430c3c1ac38518bee7898682fffbd2",
+      "source_sha256": "9c2b9266162879b4de1fc03bf35de63cfb430c3c1ac38518bee7898682fffbd2"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-matched-endpoint/race.jsonl": {
+      "bytes": 336297,
+      "sha256": "ccb83015580c757ab8e99fbe3167e85f088f72d9bb27be98193d9cb26c4ae18e",
+      "source_sha256": "ccb83015580c757ab8e99fbe3167e85f088f72d9bb27be98193d9cb26c4ae18e"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/race-seed-3-matched-endpoint/summary.json": {
+      "bytes": 787,
+      "sha256": "8c34fd12e2f20725455bbb81c5a929f4a52fdd7df6a060b7046b0ee0a4cb247c",
+      "source_sha256": "8c34fd12e2f20725455bbb81c5a929f4a52fdd7df6a060b7046b0ee0a4cb247c"
+    },
+    "campaigns/llama-review-followup-20261207/evaluation/selection.json": {
+      "bytes": 9870,
+      "sha256": "d324e61fbe3b50449da04088fdc32c8dc5404a181d27e58a786185d3dfe1970b",
+      "source_sha256": "d324e61fbe3b50449da04088fdc32c8dc5404a181d27e58a786185d3dfe1970b"
+    },
     "campaigns/llama-review-followup-20261207/evaluation-preflight.log": {
       "bytes": 2849,
       "sha256": "d9380f1c2935d6d346f193dcf000043e1a2b521bff333003e57afd86c78b1be2",
       "source_sha256": "d9380f1c2935d6d346f193dcf000043e1a2b521bff333003e57afd86c78b1be2"
     },
     "campaigns/llama-review-followup-20261207/events.jsonl": {
-      "bytes": 190885,
-      "sha256": "68c657bd79fb5bf5454d44dcc9915093c016e668c7954c687c0819b5531faf98",
-      "source_sha256": "68c657bd79fb5bf5454d44dcc9915093c016e668c7954c687c0819b5531faf98"
+      "bytes": 228564,
+      "sha256": "57e3faf16d544a6af99ca1d54381d1288b69be2d3e6033091c5bc9d01c47ea71",
+      "source_sha256": "57e3faf16d544a6af99ca1d54381d1288b69be2d3e6033091c5bc9d01c47ea71"
     },
     "campaigns/llama-review-followup-20261207/figures/adaptive.png": {
       "bytes": 255009,
@@ -12727,9 +13668,9 @@
       "source_sha256": "eb9e788b18549172a9c5709ea318b4535d68be31027c6c1a3ed353ba0655932a"
     },
     "campaigns/llama-review-followup-20261207/paired-seed-results.json": {
-      "bytes": 47955,
-      "sha256": "35a6e129c1506ab93be2c226099956a4e23a75ad6ec278ee9caafdc33bfa36ad",
-      "source_sha256": "35a6e129c1506ab93be2c226099956a4e23a75ad6ec278ee9caafdc33bfa36ad"
+      "bytes": 51856,
+      "sha256": "bb2957f5dae3530ebc37e4385e43ab3d0858e648312e0adb2e0ee3384816f445",
+      "source_sha256": "bb2957f5dae3530ebc37e4385e43ab3d0858e648312e0adb2e0ee3384816f445"
     },
     "campaigns/llama-review-followup-20261207/preflight/cosine/best.json": {
       "bytes": 56,
@@ -13267,9 +14208,9 @@
       "source_sha256": "0967e52a7bc7c3ff5743248b7806b78924d90e2c0683590e5048b4c68511bb94"
     },
     "campaigns/llama-review-followup-20261207/status.json": {
-      "bytes": 1157,
-      "sha256": "3eb007ab67a943842e91ad8303f144c224847f426c8b114469ec8efc537578a1",
-      "source_sha256": "3eb007ab67a943842e91ad8303f144c224847f426c8b114469ec8efc537578a1"
+      "bytes": 1435,
+      "sha256": "25bf22cc247b75e04236dc81d3e7a5cab89d8d59877e7f5bca481a2a805085dd",
+      "source_sha256": "25bf22cc247b75e04236dc81d3e7a5cab89d8d59877e7f5bca481a2a805085dd"
     },
     "campaigns/llama-review-cosine-transfer-20261207/RESULTS.md": {
       "bytes": 1032,
@@ -14562,12 +15503,12 @@
       "source_sha256": "b7ac103d48eaa76fc43e7b807be58db440bf5171c06fea1945b9eb7413d380a1"
     },
     "MONDAY_RESULTS.md": {
-      "bytes": 8735,
-      "sha256": "5553bea5fa52bdc55b094f0e8c70f6e284e38f389c641255df2db6176b502281"
+      "bytes": 8739,
+      "sha256": "7f2dde5efa4e7f0865f901635b25534c0ad3de0e70f4bf3f1e26a93962eb86b3"
     },
     "MONDAY_RESULTS.pdf": {
-      "bytes": 1296019,
-      "sha256": "1a14294ba9322c7bf6d696748e5af6023a6c3eed2f7b30ad436afb1ba8879d8e"
+      "bytes": 1295996,
+      "sha256": "c53a9ccb493113f548cf4768d4f228b5f0b101b3e83ec1d689cc5cc45a476a01"
     },
     "EXPERIMENT_SUMMARY.md": {
       "bytes": 5886,
@@ -14576,6 +15517,14 @@
     "EXPERIMENT_SUMMARY.pdf": {
       "bytes": 2094217,
       "sha256": "f39dd05787a7a36ee69fbc3fb7fc7123f5a8ed56e051cd32da5b42b272c73e6a"
+    },
+    "FINAL_RESULTS.md": {
+      "bytes": 10259,
+      "sha256": "532c0e477c2af400f108378591eed9d75c65cee4ced39771c7d186581382dad6"
+    },
+    "FINAL_RESULTS.pdf": {
+      "bytes": 1298230,
+      "sha256": "7d0ee672c869ce6f749fa1c850e4b1468a592654cf9edad0b6c892b7cf9d7dd4"
     }
   }
 }

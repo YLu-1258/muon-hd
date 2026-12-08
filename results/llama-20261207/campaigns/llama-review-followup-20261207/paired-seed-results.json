@@ -1620,6 +1620,168 @@
         "note": "Signal reconstructed from the applied LR update; additive=dot product, multiplicative=cosine."
       }
     },
+    "math/matched-endpoint": {
+      "best": {
+        "n": 3,
+        "mean": 0.9126665592193604,
+        "sd": 0.004079476836197495,
+        "values": [
+          0.9165475368499756,
+          0.9084140062332153,
+          0.9130381345748901
+        ]
+      },
+      "final": {
+        "n": 3,
+        "mean": 1.1146655877431233,
+        "sd": 0.014946640984451273,
+        "values": [
+          1.1119184494018555,
+          1.1307952404022217,
+          1.101283073425293
+        ]
+      },
+      "step20": {
+        "n": 3,
+        "mean": 0.9169953068097433,
+        "sd": 0.004310225468377954,
+        "values": [
+          0.9204117655754089,
+          0.9121527671813965,
+          0.9184213876724243
+        ]
+      },
+      "step120": {
+        "n": 3,
+        "mean": 0.9719809691111246,
+        "sd": 0.007252741037233872,
+        "values": [
+          0.9803536534309387,
+          0.9676337838172913,
+          0.967955470085144
+        ]
+      },
+      "negative_lr_updates": [
+        0,
+        0,
+        0
+      ],
+      "hypergradient_signal": {
+        "count": 0,
+        "mean": null,
+        "median_absolute": null,
+        "p95_absolute": null,
+        "note": "Signal reconstructed from the applied LR update; additive=dot product, multiplicative=cosine."
+      }
+    },
+    "race/matched-endpoint": {
+      "best": {
+        "n": 3,
+        "mean": 0.43372342983881634,
+        "sd": 0.010425264706235894,
+        "values": [
+          0.4232370853424072,
+          0.4440865218639374,
+          0.43384668231010437
+        ]
+      },
+      "final": {
+        "n": 3,
+        "mean": 0.4519031047821045,
+        "sd": 0.01924195142876825,
+        "values": [
+          0.4297958314418793,
+          0.4648813307285309,
+          0.4610321521759033
+        ]
+      },
+      "step20": {
+        "n": 3,
+        "mean": 0.5658614635467529,
+        "sd": 0.01486223344485347,
+        "values": [
+          0.5784599781036377,
+          0.5494704246520996,
+          0.5696539878845215
+        ]
+      },
+      "step120": {
+        "n": 3,
+        "mean": 0.4857408404350281,
+        "sd": 0.016353861070004055,
+        "values": [
+          0.47192656993865967,
+          0.48149794340133667,
+          0.5037980079650879
+        ]
+      },
+      "negative_lr_updates": [
+        0,
+        0,
+        0
+      ],
+      "hypergradient_signal": {
+        "count": 0,
+        "mean": null,
+        "median_absolute": null,
+        "p95_absolute": null,
+        "note": "Signal reconstructed from the applied LR update; additive=dot product, multiplicative=cosine."
+      }
+    },
+    "mmlu/matched-endpoint": {
+      "best": {
+        "n": 3,
+        "mean": 0.6672328511873881,
+        "sd": 0.004720104860033146,
+        "values": [
+          0.6635290384292603,
+          0.6656219959259033,
+          0.6725475192070007
+        ]
+      },
+      "final": {
+        "n": 3,
+        "mean": 0.7175250053405762,
+        "sd": 0.019075891183702016,
+        "values": [
+          0.7325711250305176,
+          0.6960699558258057,
+          0.7239339351654053
+        ]
+      },
+      "step20": {
+        "n": 3,
+        "mean": 0.704590380191803,
+        "sd": 0.029739097430543735,
+        "values": [
+          0.6928554177284241,
+          0.7384065985679626,
+          0.6825091242790222
+        ]
+      },
+      "step120": {
+        "n": 3,
+        "mean": 0.7398665944735209,
+        "sd": 0.016160490831405375,
+        "values": [
+          0.7285470962524414,
+          0.7326786518096924,
+          0.758374035358429
+        ]
+      },
+      "negative_lr_updates": [
+        0,
+        0,
+        0
+      ],
+      "hypergradient_signal": {
+        "count": 0,
+        "mean": null,
+        "median_absolute": null,
+        "p95_absolute": null,
+        "note": "Signal reconstructed from the applied LR update; additive=dot product, multiplicative=cosine."
+      }
+    },
     "endpoint-beta75": {
       "best": {
         "n": 3,

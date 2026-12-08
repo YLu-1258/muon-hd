@@ -14,6 +14,69 @@
       "flexible_accuracy": 0.12509476876421532
     }
   },
+  "math-seed-1-fixed-selected": {
+    "math": {
+      "correct": 265,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4936,
+      "accuracy": 0.053,
+      "seconds": 2795.9467903496698,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-1-fixed-selected": {
+    "mmlu": {
+      "correct": 5958,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.424298532972511,
+      "seconds": 102.14330911682919,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "math-seed-1-hd-selected": {
+    "math": {
+      "correct": 188,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4728,
+      "accuracy": 0.0376,
+      "seconds": 2883.544784308877,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "aime-seed-2-hd-selected": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 39.12370548490435,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 37.00226655229926,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-2-adaptive": {
     "gsm8k": {
       "correct": 169,
@@ -27,6 +90,82 @@
       "split": "test",
       "flexible_correct": 170,
       "flexible_accuracy": 0.1288855193328279
+    }
+  },
+  "historical-gsm8k-reviewer-literal": {
+    "gsm8k": {
+      "correct": 215,
+      "total": 1319,
+      "available": 1319,
+      "parsed": 1252,
+      "accuracy": 0.16300227445034116,
+      "seconds": 488.4515639669262,
+      "dataset": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "split": "test",
+      "flexible_correct": 216,
+      "flexible_accuracy": 0.16376042456406367
+    }
+  },
+  "aime-seed-1-cosine-0.002": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.0,
+      "seconds": 39.068370446097106,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 9,
+      "accuracy": 0.0,
+      "seconds": 37.59906305698678,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "math-seed-3-hd-selected": {
+    "math": {
+      "correct": 207,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4885,
+      "accuracy": 0.0414,
+      "seconds": 2829.6772163379937,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "aime-seed-2-cosine-0.002": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.0,
+      "seconds": 42.84076636796817,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 4,
+      "accuracy": 0.0,
+      "seconds": 37.63115888694301,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
     }
   },
   "gsm8k-seed-2-beta75": {
@@ -44,6 +183,30 @@
       "flexible_accuracy": 0.13874147081122062
     }
   },
+  "aime-seed-3-cosine-0.002": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 5,
+      "accuracy": 0.0,
+      "seconds": 40.03538125194609,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 3,
+      "accuracy": 0.0,
+      "seconds": 38.4690180439502,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-1-fixed-literal": {
     "gsm8k": {
       "correct": 179,
@@ -57,6 +220,121 @@
       "split": "test",
       "flexible_correct": 180,
       "flexible_accuracy": 0.13646702047005307
+    }
+  },
+  "race-seed-1-hd-selected": {
+    "race": {
+      "correct": 2870,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.581678151601135,
+      "seconds": 92.87077247304842,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "math-seed-3-fixed-selected": {
+    "math": {
+      "correct": 251,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4904,
+      "accuracy": 0.0502,
+      "seconds": 2867.1888152970932,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "math-seed-2-matched-endpoint": {
+    "math": {
+      "correct": 214,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4828,
+      "accuracy": 0.0428,
+      "seconds": 2824.8347809109837,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-3-fixed-selected": {
+    "mmlu": {
+      "correct": 5897,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.41995442244694486,
+      "seconds": 103.04910162696615,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "race-seed-2-fixed-selected": {
+    "race": {
+      "correct": 3520,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.713417105796514,
+      "seconds": 93.78309791022912,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-2-matched-endpoint": {
+    "mmlu": {
+      "correct": 5063,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.3605611736219912,
+      "seconds": 103.08677115803584,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "aime-seed-3-matched-endpoint": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 39.455935592763126,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 1,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.03333333333333333,
+      "seconds": 37.74935144279152,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-1-hd-selected": {
+    "mmlu": {
+      "correct": 4340,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.3090727816550349,
+      "seconds": 103.214664215222,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
     }
   },
   "gsm8k-seed-1-matched-endpoint": {
@@ -89,6 +367,69 @@
       "flexible_accuracy": 0.15845337376800606
     }
   },
+  "mmlu-seed-3-matched-endpoint": {
+    "mmlu": {
+      "correct": 5215,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.3713858424725823,
+      "seconds": 104.13351845182478,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "aime-seed-2-matched-endpoint": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 11,
+      "accuracy": 0.0,
+      "seconds": 38.84840884478763,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.0,
+      "seconds": 37.55188211379573,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "math-seed-3-matched-endpoint": {
+    "math": {
+      "correct": 209,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4900,
+      "accuracy": 0.0418,
+      "seconds": 2813.3158820429817,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "historical-race-winning-beta-endpoint": {
+    "race": {
+      "correct": 3007,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.6094446696392379,
+      "seconds": 92.53835406340659,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-3-matched-endpoint": {
     "gsm8k": {
       "correct": 187,
@@ -102,6 +443,56 @@
       "split": "test",
       "flexible_correct": 190,
       "flexible_accuracy": 0.14404852160727824
+    }
+  },
+  "race-seed-3-hd-selected": {
+    "race": {
+      "correct": 2469,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.5004053506282935,
+      "seconds": 92.81294508930296,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "aime-seed-1-matched-endpoint": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 9,
+      "accuracy": 0.0,
+      "seconds": 39.19389580888674,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 4,
+      "accuracy": 0.0,
+      "seconds": 37.71194171300158,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-3-hd-selected": {
+    "mmlu": {
+      "correct": 3833,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.27296681384418175,
+      "seconds": 103.16568850399926,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
     }
   },
   "gsm8k-seed-3-adaptive": {
@@ -134,6 +525,56 @@
       "flexible_accuracy": 0.14556482183472327
     }
   },
+  "mmlu-seed-1-matched-endpoint": {
+    "mmlu": {
+      "correct": 5407,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.38505910838911833,
+      "seconds": 103.39432517113164,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "math-seed-1-matched-endpoint": {
+    "math": {
+      "correct": 191,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4758,
+      "accuracy": 0.0382,
+      "seconds": 2909.079425843898,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "aime-seed-2-fixed-selected": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 13,
+      "accuracy": 0.0,
+      "seconds": 38.720819359179586,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 9,
+      "accuracy": 0.0,
+      "seconds": 37.29531186586246,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-1-schedule": {
     "gsm8k": {
       "correct": 293,
@@ -147,6 +588,58 @@
       "split": "test",
       "flexible_correct": 293,
       "flexible_accuracy": 0.2221379833206975
+    }
+  },
+  "historical-mmlu-winning-beta-endpoint": {
+    "mmlu": {
+      "correct": 5081,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.3618430423016664,
+      "seconds": 103.06602960219607,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "historical-math-winning-beta-endpoint": {
+    "math": {
+      "correct": 223,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4854,
+      "accuracy": 0.0446,
+      "seconds": 2874.699783396907,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-2-cosine-0.002": {
+    "mmlu": {
+      "correct": 4562,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.32488249537102976,
+      "seconds": 102.43204296799377,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "race-seed-3-matched-endpoint": {
+    "race": {
+      "correct": 3039,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.6159302796919335,
+      "seconds": 93.26500988006592,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
     }
   },
   "gsm8k-seed-1-fixed": {
@@ -164,6 +657,32 @@
       "flexible_accuracy": 0.19408642911296436
     }
   },
+  "race-seed-1-cosine-0.002": {
+    "race": {
+      "correct": 2923,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.5924199432509121,
+      "seconds": 93.20520453294739,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-3-cosine-0.002": {
+    "mmlu": {
+      "correct": 3751,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.2671271898589944,
+      "seconds": 103.2638077409938,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-2-schedule": {
     "gsm8k": {
       "correct": 325,
@@ -177,6 +696,108 @@
       "split": "test",
       "flexible_correct": 326,
       "flexible_accuracy": 0.24715693707354056
+    }
+  },
+  "mmlu-seed-1-cosine-0.002": {
+    "mmlu": {
+      "correct": 4219,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.3004557755305512,
+      "seconds": 102.69355818396434,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "race-seed-3-cosine-0.002": {
+    "race": {
+      "correct": 2276,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.46128901499797326,
+      "seconds": 93.1734905410558,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "race-seed-2-cosine-0.002": {
+    "race": {
+      "correct": 2838,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.5751925415484394,
+      "seconds": 93.77196667017415,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "race-seed-2-matched-endpoint": {
+    "race": {
+      "correct": 2979,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.6037697608431293,
+      "seconds": 94.26142832497135,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "aime-seed-3-fixed-selected": {
+    "aime24": {
+      "correct": 1,
+      "total": 30,
+      "available": 30,
+      "parsed": 10,
+      "accuracy": 0.03333333333333333,
+      "seconds": 39.04301972221583,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 7,
+      "accuracy": 0.0,
+      "seconds": 37.51754963211715,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "math-seed-2-fixed-selected": {
+    "math": {
+      "correct": 243,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4927,
+      "accuracy": 0.0486,
+      "seconds": 2783.3407053640112,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-2-fixed-selected": {
+    "mmlu": {
+      "correct": 5818,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.4143284432417035,
+      "seconds": 104.57007795386016,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
     }
   },
   "gsm8k-seed-3-additive": {
@@ -194,6 +815,58 @@
       "flexible_accuracy": 0.13874147081122062
     }
   },
+  "race-seed-3-fixed-selected": {
+    "race": {
+      "correct": 3410,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.6911228212403729,
+      "seconds": 93.39892055699602,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "race-seed-1-matched-endpoint": {
+    "race": {
+      "correct": 3047,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.6175516822051074,
+      "seconds": 93.23629248281941,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "mmlu-seed-2-hd-selected": {
+    "mmlu": {
+      "correct": 4619,
+      "total": 14042,
+      "available": 14042,
+      "parsed": 14042,
+      "accuracy": 0.32894174619000144,
+      "seconds": 103.11531413393095,
+      "dataset": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "split": "test"
+    }
+  },
+  "race-seed-2-hd-selected": {
+    "race": {
+      "correct": 2702,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.5476286988244832,
+      "seconds": 92.22895778901875,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-2-fixed-literal": {
     "gsm8k": {
       "correct": 188,
@@ -207,6 +880,30 @@
       "split": "test",
       "flexible_correct": 189,
       "flexible_accuracy": 0.14329037149355572
+    }
+  },
+  "aime-seed-3-hd-selected": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 8,
+      "accuracy": 0.0,
+      "seconds": 39.280432565137744,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 37.72722906805575,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
     }
   },
   "gsm8k-seed-1-beta75": {
@@ -239,6 +936,30 @@
       "flexible_accuracy": 0.2221379833206975
     }
   },
+  "aime-seed-1-fixed-selected": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 10,
+      "accuracy": 0.0,
+      "seconds": 39.03778525814414,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 10,
+      "accuracy": 0.0,
+      "seconds": 37.260787778068334,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-1-adaptive": {
     "gsm8k": {
       "correct": 177,
@@ -269,6 +990,19 @@
       "flexible_accuracy": 0.24336618650492797
     }
   },
+  "math-seed-1-cosine-0.002": {
+    "math": {
+      "correct": 193,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4684,
+      "accuracy": 0.0386,
+      "seconds": 2907.322833023034,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
   "gsm8k-seed-3-beta75": {
     "gsm8k": {
       "correct": 200,
@@ -282,6 +1016,43 @@
       "split": "test",
       "flexible_correct": 202,
       "flexible_accuracy": 0.15314632297194844
+    }
+  },
+  "aime-seed-1-hd-selected": {
+    "aime24": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 4,
+      "accuracy": 0.0,
+      "seconds": 41.712165931239724,
+      "dataset": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "split": "train"
+    },
+    "aime25": {
+      "correct": 0,
+      "total": 30,
+      "available": 30,
+      "parsed": 6,
+      "accuracy": 0.0,
+      "seconds": 37.905888942070305,
+      "dataset": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "split": "test"
+    }
+  },
+  "math-seed-2-hd-selected": {
+    "math": {
+      "correct": 178,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4772,
+      "accuracy": 0.0356,
+      "seconds": 2832.570038339123,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
     }
   },
   "gsm8k-seed-2-fixed": {
@@ -299,6 +1070,21 @@
       "flexible_accuracy": 0.22289613343442002
     }
   },
+  "historical-gsm8k-replication-beta75-endpoint": {
+    "gsm8k": {
+      "correct": 212,
+      "total": 1319,
+      "available": 1319,
+      "parsed": 1254,
+      "accuracy": 0.1607278241091736,
+      "seconds": 501.50936169503257,
+      "dataset": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "split": "test",
+      "flexible_correct": 213,
+      "flexible_accuracy": 0.16148597422289612
+    }
+  },
   "gsm8k-seed-2-additive": {
     "gsm8k": {
       "correct": 173,
@@ -312,6 +1098,60 @@
       "split": "test",
       "flexible_correct": 176,
       "flexible_accuracy": 0.133434420015163
+    }
+  },
+  "race-seed-1-fixed-selected": {
+    "race": {
+      "correct": 3492,
+      "total": 4934,
+      "available": 4934,
+      "parsed": 4934,
+      "accuracy": 0.7077421970004053,
+      "seconds": 93.69489374803379,
+      "dataset": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "split": "test"
+    }
+  },
+  "math-seed-2-cosine-0.002": {
+    "math": {
+      "correct": 188,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4790,
+      "accuracy": 0.0376,
+      "seconds": 2854.9894517157227,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "math-seed-3-cosine-0.002": {
+    "math": {
+      "correct": 198,
+      "total": 5000,
+      "available": 5000,
+      "parsed": 4891,
+      "accuracy": 0.0396,
+      "seconds": 2787.436697658617,
+      "dataset": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "split": "test"
+    }
+  },
+  "historical-gsm8k-winning-beta-endpoint": {
+    "gsm8k": {
+      "correct": 160,
+      "total": 1319,
+      "available": 1319,
+      "parsed": 1174,
+      "accuracy": 0.12130401819560273,
+      "seconds": 653.8945927210152,
+      "dataset": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "split": "test",
+      "flexible_correct": 161,
+      "flexible_accuracy": 0.12206216830932524
     }
   }
 }

@@ -1,8 +1,8 @@
 # Llama reproduction progress
 
-2026-12-08 01:04:12 UTC
+2026-12-08 04:14:51 UTC
 
-Overall state: **running**; launcher PID: 4047365
+Overall state: **complete**; launcher PID: 4047365
 
 | Stage | State | Attempts | Elapsed hours |
 | --- | --- | ---: | ---: |
@@ -14,34 +14,27 @@ Overall state: **running**; launcher PID: 4047365
 | math-budget-probe | complete | 1 | 0.31 |
 | fine-discovery | complete | 1 | 3.43 |
 | cross250 | complete | 1 | 4.45 |
-| cross-endpoints | running | 1 | 0.00 |
+| cross-endpoints | complete | 1 | 1.57 |
+| evaluation | complete | 1 | 1.72 |
+| report | complete | 1 | 0.00 |
 
-Training job states: {'complete': 128, 'running': 9}
+Training job states: {'complete': 137}
 
 | Active training run | Last logged step | Budget |
 | --- | ---: | ---: |
-| cross-endpoints/math/seed-1/matched-endpoint | 19 | 250 |
-| cross-endpoints/math/seed-2/matched-endpoint | 19 | 250 |
-| cross-endpoints/math/seed-3/matched-endpoint | 19 | 250 |
-| cross-endpoints/race/seed-1/matched-endpoint | 15 | 250 |
-| cross-endpoints/race/seed-2/matched-endpoint | 12 | 250 |
-| cross-endpoints/race/seed-3/matched-endpoint | 10 | 250 |
-| cross-endpoints/mmlu/seed-3/matched-endpoint | 14 | 250 |
-| cross-endpoints/mmlu/seed-1/matched-endpoint | 10 | 250 |
-| cross-endpoints/mmlu/seed-2/matched-endpoint | 18 | 250 |
 
 ```text
 index, memory.used [MiB], utilization.gpu [%]
-0, 19831 MiB, 90 %
-1, 19870 MiB, 91 %
-2, 20201 MiB, 8 %
-3, 20163 MiB, 98 %
-4, 20181 MiB, 98 %
+0, 49 MiB, 0 %
+1, 48 MiB, 0 %
+2, 444 MiB, 0 %
+3, 444 MiB, 0 %
+4, 444 MiB, 0 %
 5, 476 MiB, 0 %
-6, 19890 MiB, 98 %
-7, 19750 MiB, 100 %
-8, 19768 MiB, 95 %
-9, 19830 MiB, 91 %
+6, 47 MiB, 0 %
+7, 48 MiB, 0 %
+8, 47 MiB, 0 %
+9, 47 MiB, 0 %
 ```
 
 Full logs: launcher.log, events.jsonl, per-stage logs/. Verified results: RESULTS.md.

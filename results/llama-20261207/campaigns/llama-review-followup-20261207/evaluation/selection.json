@@ -1,0 +1,464 @@
+{
+  "gsm8k-seed-1-fixed": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/fixed-0.00025"
+  },
+  "gsm8k-seed-1-adaptive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/mult-0.1"
+  },
+  "gsm8k-seed-1-additive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/add-1e-06"
+  },
+  "gsm8k-seed-1-schedule": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/linear-0.001"
+  },
+  "gsm8k-seed-1-beta75": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/mult-0.75"
+  },
+  "gsm8k-seed-1-matched-endpoint": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core-endpoints/seed-1/from-mult-0.75"
+  },
+  "gsm8k-seed-1-fixed-literal": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-1/fixed-0.00186"
+  },
+  "gsm8k-seed-2-fixed": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/fixed-0.00025"
+  },
+  "gsm8k-seed-2-adaptive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/mult-0.02"
+  },
+  "gsm8k-seed-2-additive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/add-1e-06"
+  },
+  "gsm8k-seed-2-schedule": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/linear-0.001"
+  },
+  "gsm8k-seed-2-beta75": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/mult-0.75"
+  },
+  "gsm8k-seed-2-matched-endpoint": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core-endpoints/seed-2/from-mult-0.75"
+  },
+  "gsm8k-seed-2-fixed-literal": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-2/fixed-0.00186"
+  },
+  "gsm8k-seed-3-fixed": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/fixed-0.0005"
+  },
+  "gsm8k-seed-3-adaptive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/mult-0.75"
+  },
+  "gsm8k-seed-3-additive": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/add-1e-06"
+  },
+  "gsm8k-seed-3-schedule": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/linear-0.001"
+  },
+  "gsm8k-seed-3-beta75": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/mult-0.75"
+  },
+  "gsm8k-seed-3-matched-endpoint": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core-endpoints/seed-3/from-mult-0.75"
+  },
+  "gsm8k-seed-3-fixed-literal": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "core120/seed-3/fixed-0.00186"
+  },
+  "math-seed-1-fixed-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-1/fixed-selected"
+  },
+  "aime-seed-1-fixed-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-1/fixed-selected"
+  },
+  "math-seed-1-hd-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-1/hd-selected"
+  },
+  "aime-seed-1-hd-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-1/hd-selected"
+  },
+  "math-seed-1-cosine-0.002": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-1/cosine-0.002"
+  },
+  "aime-seed-1-cosine-0.002": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-1/cosine-0.002"
+  },
+  "math-seed-1-matched-endpoint": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-1/matched-endpoint"
+  },
+  "aime-seed-1-matched-endpoint": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-1/matched-endpoint"
+  },
+  "math-seed-2-fixed-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-2/fixed-selected"
+  },
+  "aime-seed-2-fixed-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-2/fixed-selected"
+  },
+  "math-seed-2-hd-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-2/hd-selected"
+  },
+  "aime-seed-2-hd-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-2/hd-selected"
+  },
+  "math-seed-2-cosine-0.002": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-2/cosine-0.002"
+  },
+  "aime-seed-2-cosine-0.002": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-2/cosine-0.002"
+  },
+  "math-seed-2-matched-endpoint": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-2/matched-endpoint"
+  },
+  "aime-seed-2-matched-endpoint": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-2/matched-endpoint"
+  },
+  "math-seed-3-fixed-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-3/fixed-selected"
+  },
+  "aime-seed-3-fixed-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-3/fixed-selected"
+  },
+  "math-seed-3-hd-selected": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-3/hd-selected"
+  },
+  "aime-seed-3-hd-selected": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-3/hd-selected"
+  },
+  "math-seed-3-cosine-0.002": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross250/math/seed-3/cosine-0.002"
+  },
+  "aime-seed-3-cosine-0.002": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross250/math/seed-3/cosine-0.002"
+  },
+  "math-seed-3-matched-endpoint": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-3/matched-endpoint"
+  },
+  "aime-seed-3-matched-endpoint": {
+    "tasks": [
+      "aime24",
+      "aime25"
+    ],
+    "checkpoint": "cross-endpoints/math/seed-3/matched-endpoint"
+  },
+  "mmlu-seed-1-fixed-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-1/fixed-selected"
+  },
+  "mmlu-seed-1-hd-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-1/hd-selected"
+  },
+  "mmlu-seed-1-cosine-0.002": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-1/cosine-0.002"
+  },
+  "mmlu-seed-1-matched-endpoint": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross-endpoints/mmlu/seed-1/matched-endpoint"
+  },
+  "mmlu-seed-2-fixed-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-2/fixed-selected"
+  },
+  "mmlu-seed-2-hd-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-2/hd-selected"
+  },
+  "mmlu-seed-2-cosine-0.002": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-2/cosine-0.002"
+  },
+  "mmlu-seed-2-matched-endpoint": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross-endpoints/mmlu/seed-2/matched-endpoint"
+  },
+  "mmlu-seed-3-fixed-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-3/fixed-selected"
+  },
+  "mmlu-seed-3-hd-selected": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-3/hd-selected"
+  },
+  "mmlu-seed-3-cosine-0.002": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross250/mmlu/seed-3/cosine-0.002"
+  },
+  "mmlu-seed-3-matched-endpoint": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "cross-endpoints/mmlu/seed-3/matched-endpoint"
+  },
+  "race-seed-1-fixed-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-1/fixed-selected"
+  },
+  "race-seed-1-hd-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-1/hd-selected"
+  },
+  "race-seed-1-cosine-0.002": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-1/cosine-0.002"
+  },
+  "race-seed-1-matched-endpoint": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross-endpoints/race/seed-1/matched-endpoint"
+  },
+  "race-seed-2-fixed-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-2/fixed-selected"
+  },
+  "race-seed-2-hd-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-2/hd-selected"
+  },
+  "race-seed-2-cosine-0.002": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-2/cosine-0.002"
+  },
+  "race-seed-2-matched-endpoint": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross-endpoints/race/seed-2/matched-endpoint"
+  },
+  "race-seed-3-fixed-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-3/fixed-selected"
+  },
+  "race-seed-3-hd-selected": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-3/hd-selected"
+  },
+  "race-seed-3-cosine-0.002": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross250/race/seed-3/cosine-0.002"
+  },
+  "race-seed-3-matched-endpoint": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "cross-endpoints/race/seed-3/matched-endpoint"
+  },
+  "historical-gsm8k-reviewer-literal": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "fine-discovery/gsm8k/reviewer-literal"
+  },
+  "historical-gsm8k-replication-beta75-endpoint": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "fine-discovery/gsm8k/replication-beta75-endpoint"
+  },
+  "historical-gsm8k-winning-beta-endpoint": {
+    "tasks": [
+      "gsm8k"
+    ],
+    "checkpoint": "fine-discovery/gsm8k/winning-beta-endpoint"
+  },
+  "historical-math-winning-beta-endpoint": {
+    "tasks": [
+      "math"
+    ],
+    "checkpoint": "fine-discovery/math/winning-beta-endpoint"
+  },
+  "historical-mmlu-winning-beta-endpoint": {
+    "tasks": [
+      "mmlu"
+    ],
+    "checkpoint": "fine-discovery/mmlu/winning-beta-endpoint"
+  },
+  "historical-race-winning-beta-endpoint": {
+    "tasks": [
+      "race"
+    ],
+    "checkpoint": "fine-discovery/race/winning-beta-endpoint"
+  }
+}

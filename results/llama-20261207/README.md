@@ -1,8 +1,10 @@
 # Llama experiment results — December 7, 2026
 
-Snapshot taken **December 7 at 5:04 p.m. Pacific** (December 8, 01:04 UTC). This snapshot contains **2,887 evidence files**, approximately 215 MB before Git compression, plus this index and the snapshot manifest. Remaining runs continue on the experiment node; this commit does not claim they have finished.
+Final snapshot taken **2026-12-08T05:08:58.134857+00:00**. All reviewer and cosine-extension stages completed. Contains **3075 evidence files** plus this index and manifest.
 
 ## Reports
+
+- [Final complete results](FINAL_RESULTS.md) / [standalone PDF](FINAL_RESULTS.pdf)
 
 - [Current three-seed results and training charts](MONDAY_RESULTS.md) / [standalone PDF](MONDAY_RESULTS.pdf)
 - [Original completed campaign](EXPERIMENT_SUMMARY.md) / [standalone PDF](EXPERIMENT_SUMMARY.pdf)
@@ -12,7 +14,7 @@ Snapshot taken **December 7 at 5:04 p.m. Pacific** (December 8, 01:04 UTC). This
 
 ## Current findings
 
-The stronger fixed-rate baselines outperform adaptive-only training on development loss. Across three fresh seeds, selected fixed rates achieve mean best development CE of **0.86795 on MATH, 0.61549 on MMLU, and 0.32731 on RACE**, versus **0.93574, 0.68499, and 0.50129** for the selected adaptive configurations. These are training/development results; the follow-up cross-task test evaluations are still pending.
+The stronger fixed-rate baselines outperform adaptive-only training on development loss. Across three fresh seeds, selected fixed rates achieve mean best development CE of **0.86795 on MATH, 0.61549 on MMLU, and 0.32731 on RACE**, versus **0.93574, 0.68499, and 0.50129** for the selected adaptive configurations. These are training/development results; the completed follow-up test evaluations appear in the final report linked above.
 
 On full GSM8K test evaluation, mean accuracy across three seeds is **21.30% for selected fixed rates**, **13.80% for selected adaptive-only runs**, **23.73% for selected linear decay**, and **23.78% for short adaptive discovery followed by cosine decay**. The development-selected cosine sweep scores **22.01%**. The 0.05-percentage-point difference against linear decay does not establish superiority.
 
@@ -30,8 +32,8 @@ Multiplicative adaptation adds approximately **0.51% update time** in the short 
 | Learned cosine peak: 18 new training runs and 12 full-test jobs | Complete |
 | Time/memory profiling, MATH generation-length diagnostic, finer-rate discovery | Complete |
 | MATH/MMLU/RACE confirmation: 27 runs × 250 updates | Complete |
-| Nine matched cross-task endpoint controls | Running |
-| Remaining cross-task/full-test evaluations | Pending |
+| Nine matched cross-task endpoint controls | Complete |
+| Remaining cross-task/full-test evaluations | Complete |
 
 ## Raw evidence
 

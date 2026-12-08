@@ -26,9 +26,11 @@ Only completed trials contribute to statistics. Mean ± sample standard deviatio
 | math/cosine-0.002 | 3 | 0.943247 ± 0.004562 | 0.952061 ± 0.005809 | 1.067599 ± 0.004209 |
 | math/fixed-selected | 3 | 0.867952 ± 0.003451 | 0.887136 ± 0.002338 | 1.054125 ± 0.006196 |
 | math/hd-selected | 3 | 0.935741 ± 0.001725 | 0.942173 ± 0.005309 | 1.133639 ± 0.011005 |
+| math/matched-endpoint | 3 | 0.912667 ± 0.004079 | 0.916995 ± 0.004310 | 1.114666 ± 0.014947 |
 | mmlu/cosine-0.002 | 3 | 0.680905 ± 0.013368 | 0.712035 ± 0.028427 | 0.730937 ± 0.015240 |
 | mmlu/fixed-selected | 3 | 0.615490 ± 0.007192 | 0.695860 ± 0.024434 | 0.636173 ± 0.016316 |
 | mmlu/hd-selected | 3 | 0.684987 ± 0.006089 | 0.709081 ± 0.022264 | 0.710959 ± 0.010515 |
+| mmlu/matched-endpoint | 3 | 0.667233 ± 0.004720 | 0.704590 ± 0.029739 | 0.717525 ± 0.019076 |
 | mult-0.02 | 3 | 0.672438 ± 0.002789 | 0.673966 ± 0.003378 | 0.748107 ± 0.005841 |
 | mult-0.1 | 3 | 0.672271 ± 0.002945 | 0.673890 ± 0.003312 | 0.748705 ± 0.008405 |
 | mult-0.5 | 3 | 0.673635 ± 0.002422 | 0.675453 ± 0.002279 | 0.740039 ± 0.005389 |
@@ -37,11 +39,36 @@ Only completed trials contribute to statistics. Mean ± sample standard deviatio
 | race/cosine-0.002 | 3 | 0.518852 ± 0.055240 | 0.681242 ± 0.037589 | 0.519818 ± 0.055195 |
 | race/fixed-selected | 3 | 0.327314 ± 0.010528 | 0.557661 ± 0.002583 | 0.343844 ± 0.010592 |
 | race/hd-selected | 3 | 0.501292 ± 0.040459 | 0.658689 ± 0.042578 | 0.510963 ± 0.052354 |
+| race/matched-endpoint | 3 | 0.433723 ± 0.010425 | 0.565861 ± 0.014862 | 0.451903 ± 0.019242 |
 
 ## Full-test evaluations
 
 | Evaluation | Task | Correct / total | Accuracy |
 | --- | --- | ---: | ---: |
+| aime-seed-1-cosine-0.002 | aime24 | 0/30 | 0.00% |
+| aime-seed-1-cosine-0.002 | aime25 | 0/30 | 0.00% |
+| aime-seed-1-fixed-selected | aime24 | 0/30 | 0.00% |
+| aime-seed-1-fixed-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-1-hd-selected | aime24 | 0/30 | 0.00% |
+| aime-seed-1-hd-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-1-matched-endpoint | aime24 | 0/30 | 0.00% |
+| aime-seed-1-matched-endpoint | aime25 | 0/30 | 0.00% |
+| aime-seed-2-cosine-0.002 | aime24 | 0/30 | 0.00% |
+| aime-seed-2-cosine-0.002 | aime25 | 0/30 | 0.00% |
+| aime-seed-2-fixed-selected | aime24 | 0/30 | 0.00% |
+| aime-seed-2-fixed-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-2-hd-selected | aime24 | 0/30 | 0.00% |
+| aime-seed-2-hd-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-2-matched-endpoint | aime24 | 0/30 | 0.00% |
+| aime-seed-2-matched-endpoint | aime25 | 0/30 | 0.00% |
+| aime-seed-3-cosine-0.002 | aime24 | 0/30 | 0.00% |
+| aime-seed-3-cosine-0.002 | aime25 | 0/30 | 0.00% |
+| aime-seed-3-fixed-selected | aime24 | 1/30 | 3.33% |
+| aime-seed-3-fixed-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-3-hd-selected | aime24 | 0/30 | 0.00% |
+| aime-seed-3-hd-selected | aime25 | 0/30 | 0.00% |
+| aime-seed-3-matched-endpoint | aime24 | 0/30 | 0.00% |
+| aime-seed-3-matched-endpoint | aime25 | 1/30 | 3.33% |
 | gsm8k-seed-1-adaptive | gsm8k | 177/1319 | 13.42% |
 | gsm8k-seed-1-additive | gsm8k | 164/1319 | 12.43% |
 | gsm8k-seed-1-beta75 | gsm8k | 179/1319 | 13.57% |
@@ -63,6 +90,48 @@ Only completed trials contribute to statistics. Mean ± sample standard deviatio
 | gsm8k-seed-3-fixed-literal | gsm8k | 207/1319 | 15.69% |
 | gsm8k-seed-3-matched-endpoint | gsm8k | 187/1319 | 14.18% |
 | gsm8k-seed-3-schedule | gsm8k | 321/1319 | 24.34% |
+| historical-gsm8k-replication-beta75-endpoint | gsm8k | 212/1319 | 16.07% |
+| historical-gsm8k-reviewer-literal | gsm8k | 215/1319 | 16.30% |
+| historical-gsm8k-winning-beta-endpoint | gsm8k | 160/1319 | 12.13% |
+| historical-math-winning-beta-endpoint | math | 223/5000 | 4.46% |
+| historical-mmlu-winning-beta-endpoint | mmlu | 5081/14042 | 36.18% |
+| historical-race-winning-beta-endpoint | race | 3007/4934 | 60.94% |
+| math-seed-1-cosine-0.002 | math | 193/5000 | 3.86% |
+| math-seed-1-fixed-selected | math | 265/5000 | 5.30% |
+| math-seed-1-hd-selected | math | 188/5000 | 3.76% |
+| math-seed-1-matched-endpoint | math | 191/5000 | 3.82% |
+| math-seed-2-cosine-0.002 | math | 188/5000 | 3.76% |
+| math-seed-2-fixed-selected | math | 243/5000 | 4.86% |
+| math-seed-2-hd-selected | math | 178/5000 | 3.56% |
+| math-seed-2-matched-endpoint | math | 214/5000 | 4.28% |
+| math-seed-3-cosine-0.002 | math | 198/5000 | 3.96% |
+| math-seed-3-fixed-selected | math | 251/5000 | 5.02% |
+| math-seed-3-hd-selected | math | 207/5000 | 4.14% |
+| math-seed-3-matched-endpoint | math | 209/5000 | 4.18% |
+| mmlu-seed-1-cosine-0.002 | mmlu | 4219/14042 | 30.05% |
+| mmlu-seed-1-fixed-selected | mmlu | 5958/14042 | 42.43% |
+| mmlu-seed-1-hd-selected | mmlu | 4340/14042 | 30.91% |
+| mmlu-seed-1-matched-endpoint | mmlu | 5407/14042 | 38.51% |
+| mmlu-seed-2-cosine-0.002 | mmlu | 4562/14042 | 32.49% |
+| mmlu-seed-2-fixed-selected | mmlu | 5818/14042 | 41.43% |
+| mmlu-seed-2-hd-selected | mmlu | 4619/14042 | 32.89% |
+| mmlu-seed-2-matched-endpoint | mmlu | 5063/14042 | 36.06% |
+| mmlu-seed-3-cosine-0.002 | mmlu | 3751/14042 | 26.71% |
+| mmlu-seed-3-fixed-selected | mmlu | 5897/14042 | 42.00% |
+| mmlu-seed-3-hd-selected | mmlu | 3833/14042 | 27.30% |
+| mmlu-seed-3-matched-endpoint | mmlu | 5215/14042 | 37.14% |
+| race-seed-1-cosine-0.002 | race | 2923/4934 | 59.24% |
+| race-seed-1-fixed-selected | race | 3492/4934 | 70.77% |
+| race-seed-1-hd-selected | race | 2870/4934 | 58.17% |
+| race-seed-1-matched-endpoint | race | 3047/4934 | 61.76% |
+| race-seed-2-cosine-0.002 | race | 2838/4934 | 57.52% |
+| race-seed-2-fixed-selected | race | 3520/4934 | 71.34% |
+| race-seed-2-hd-selected | race | 2702/4934 | 54.76% |
+| race-seed-2-matched-endpoint | race | 2979/4934 | 60.38% |
+| race-seed-3-cosine-0.002 | race | 2276/4934 | 46.13% |
+| race-seed-3-fixed-selected | race | 3410/4934 | 69.11% |
+| race-seed-3-hd-selected | race | 2469/4934 | 50.04% |
+| race-seed-3-matched-endpoint | race | 3039/4934 | 61.59% |
 
 ## Training curves
 

@@ -41,12 +41,23 @@
       "elapsed_seconds": 16025.189418394119
     },
     "cross-endpoints": {
-      "state": "running",
-      "attempt": 1
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 5638.1653877268545
+    },
+    "evaluation": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 6196.8662915755995
+    },
+    "report": {
+      "state": "complete",
+      "attempt": 1,
+      "elapsed_seconds": 2.250895136035979
     }
   },
-  "state": "running",
+  "state": "complete",
   "pid": 4047365,
-  "updated_utc": "2026-12-08T00:56:30Z",
+  "updated_utc": "2026-12-08T04:13:51Z",
   "error": ""
 }
