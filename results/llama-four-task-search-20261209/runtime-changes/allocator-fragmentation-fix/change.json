@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-10T06:40:12.851008+00:00",
+  "change": "Default PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True before torch import; record setting in runtime.json. Explicit operator settings respected.",
+  "reason": "Four MATH HD attempts ran out of memory with roughly 3 GiB reserved but unallocated; preserved in logs and queued for retry.",
+  "applies_to": "Training subprocesses launched after this change; existing processes continue unchanged.",
+  "protocol": "No changes to data, seeds, minibatches, LR, optimizer or training horizon. GPU timing may depend on allocator setting; runtime provenance records it.",
+  "validation": "Import/configuration check passed with CUDA_VISIBLE_DEVICES empty; no GPU test or model loading."
+}

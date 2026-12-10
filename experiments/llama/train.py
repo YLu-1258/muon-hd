@@ -7,6 +7,10 @@ import platform
 import struct
 import time
 
+# Variable sequence lengths can fragment the caching allocator on 24 GiB GPUs.
+# Respect an explicit operator setting; configure before torch initializes CUDA.
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
+
 import torch
 from torch import nn
 from torch.nn.functional import cross_entropy
@@ -111,6 +115,7 @@ def train(a, log):
     model.to(a.device)
     log.write("runtime.json", dict(host=platform.node(), pid=os.getpid(),
         cuda_visible_devices=os.environ.get("CUDA_VISIBLE_DEVICES"), python=platform.python_version(),
+        pytorch_cuda_alloc_conf=os.environ.get("PYTORCH_CUDA_ALLOC_CONF"),
         torch=torch.__version__, cuda=torch.version.cuda,
         gpu=torch.cuda.get_device_name(a.device) if a.device.startswith("cuda") else None))
     excluded = {id(model.get_input_embeddings().weight), id(model.get_output_embeddings().weight)}
