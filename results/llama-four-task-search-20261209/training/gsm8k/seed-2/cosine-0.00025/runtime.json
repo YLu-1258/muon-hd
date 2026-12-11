@@ -1,0 +1,10 @@
+{
+  "host": "somali",
+  "pid": 3798412,
+  "cuda_visible_devices": "8",
+  "python": "3.11.16",
+  "pytorch_cuda_alloc_conf": "expandable_segments:True",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA RTX A5000"
+}

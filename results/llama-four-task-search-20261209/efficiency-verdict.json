@@ -1,0 +1,98 @@
+{
+  "gsm8k/seed-1": {
+    "update_gpu_time_ratio_hd_over_fine": 0.434095077557644,
+    "run_plus_evaluation_gpu_time_ratio": 0.4362219947775597,
+    "validation_ratio_hd_over_coarse_fixed": 1.0102709580631564,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "gsm8k/seed-2": {
+    "update_gpu_time_ratio_hd_over_fine": 0.42739686886623307,
+    "run_plus_evaluation_gpu_time_ratio": 0.42666895907701496,
+    "validation_ratio_hd_over_coarse_fixed": 1.0096232326461103,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "gsm8k/seed-3": {
+    "update_gpu_time_ratio_hd_over_fine": 0.4303815207722104,
+    "run_plus_evaluation_gpu_time_ratio": 0.42782221597102454,
+    "validation_ratio_hd_over_coarse_fixed": 1.0116147420979602,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "math/seed-1": {
+    "update_gpu_time_ratio_hd_over_fine": 0.4270919792259437,
+    "run_plus_evaluation_gpu_time_ratio": 0.4685645860597231,
+    "validation_ratio_hd_over_coarse_fixed": 1.0125676160936077,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "math/seed-2": {
+    "update_gpu_time_ratio_hd_over_fine": 0.4252486823796802,
+    "run_plus_evaluation_gpu_time_ratio": 0.4535287815910152,
+    "validation_ratio_hd_over_coarse_fixed": 1.010263159589538,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "math/seed-3": {
+    "update_gpu_time_ratio_hd_over_fine": 0.4293484383090837,
+    "run_plus_evaluation_gpu_time_ratio": 0.45014545101785564,
+    "validation_ratio_hd_over_coarse_fixed": 1.0039069542036188,
+    "primary_quality_and_update_time_win": true,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": true
+  },
+  "mmlu/seed-1": {
+    "update_gpu_time_ratio_hd_over_fine": 0.43015195354584784,
+    "run_plus_evaluation_gpu_time_ratio": 0.43225455025872145,
+    "validation_ratio_hd_over_coarse_fixed": 1.0427778221416708,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "mmlu/seed-2": {
+    "update_gpu_time_ratio_hd_over_fine": 0.43014632378014983,
+    "run_plus_evaluation_gpu_time_ratio": 0.4271889368027932,
+    "validation_ratio_hd_over_coarse_fixed": 1.0205933979815172,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "mmlu/seed-3": {
+    "update_gpu_time_ratio_hd_over_fine": 0.42919913753009026,
+    "run_plus_evaluation_gpu_time_ratio": 0.4195702859404216,
+    "validation_ratio_hd_over_coarse_fixed": 1.0278975966604278,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "race/seed-1": {
+    "update_gpu_time_ratio_hd_over_fine": 0.4326226632223975,
+    "run_plus_evaluation_gpu_time_ratio": 0.42939060713580635,
+    "validation_ratio_hd_over_coarse_fixed": 0.9604438606884539,
+    "primary_quality_and_update_time_win": true,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": true
+  },
+  "race/seed-2": {
+    "update_gpu_time_ratio_hd_over_fine": 0.43019223800499173,
+    "run_plus_evaluation_gpu_time_ratio": 0.4190355787188081,
+    "validation_ratio_hd_over_coarse_fixed": 0.9687468987941777,
+    "primary_quality_and_update_time_win": false,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": false
+  },
+  "race/seed-3": {
+    "update_gpu_time_ratio_hd_over_fine": 0.43046389451167333,
+    "run_plus_evaluation_gpu_time_ratio": 0.42044876901563977,
+    "validation_ratio_hd_over_coarse_fixed": 0.9925361579878309,
+    "primary_quality_and_update_time_win": true,
+    "secondary_quality_and_update_time_win": true,
+    "primary_plus_test_margin": true
+  }
+}

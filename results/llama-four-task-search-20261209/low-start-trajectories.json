@@ -1,0 +1,674 @@
+{
+  "gsm8k/seed-1/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0005928455755496344,
+    "final_over_initial": 4.742764604397075,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.6931471805599453,
+    "final_log_distance": 0.17032585443579584,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0005228941505317762
+  },
+  "math/seed-1/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0005091434099036574,
+    "final_over_initial": 4.07314727922926,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.018121626781966462,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.00032154170700490764
+  },
+  "mmlu/seed-1/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.00027439332061519065,
+    "final_over_initial": 2.195146564921525,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.6000455446481028,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0002750738282765015
+  },
+  "race/seed-1/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.00026059931873718284,
+    "final_over_initial": 2.0847945498974627,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.651624047943679,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0002587471785188388
+  },
+  "gsm8k/seed-2/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0006005875579832479,
+    "final_over_initial": 4.804700463865983,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.6931471805599453,
+    "final_log_distance": 0.1833003409338511,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0005383926235528467
+  },
+  "math/seed-2/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0004991641004687333,
+    "final_over_initial": 3.9933128037498666,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.0016731980780520452,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0003333598000834259
+  },
+  "mmlu/seed-2/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0002744065693325844,
+    "final_over_initial": 2.195252554660675,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.5999972621406207,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0002920252193584343
+  },
+  "race/seed-2/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.00025420665886696753,
+    "final_over_initial": 2.03365327093574,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.6764605446245358,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00025420665886696753
+  },
+  "gsm8k/seed-3/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0006006760950396067,
+    "final_over_initial": 4.805408760316853,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.6931471805599453,
+    "final_log_distance": 0.18344774746912124,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0005312699472785455
+  },
+  "math/seed-3/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0004887572610707576,
+    "final_over_initial": 3.910058088566061,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.02274213082221444,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0003429651370010715
+  },
+  "mmlu/seed-3/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.00028338711988302816,
+    "final_over_initial": 2.2670969590642254,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.5677942207410245,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00029925067176062096
+  },
+  "race/seed-3/hd-0.000125": {
+    "initial": 0.000125,
+    "final": 0.0002597503243293954,
+    "final_over_initial": 2.0780025946351635,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.6548872198222855,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0002609739901839992
+  },
+  "gsm8k/seed-1/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0008618282816679643,
+    "final_over_initial": 1.7236565633359284,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.544447943194815,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0008121555167313821
+  },
+  "math/seed-1/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0007521143623423306,
+    "final_over_initial": 1.5042287246846613,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.40828029154791123,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0006653142588818532
+  },
+  "mmlu/seed-1/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0004888213035775749,
+    "final_over_initial": 0.9776426071551498,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.022611108090691952,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0004891523967029091
+  },
+  "race/seed-1/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.00045068470283367095,
+    "final_over_initial": 0.9013694056673419,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.1038401102075833,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.00045245124654954216
+  },
+  "gsm8k/seed-2/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0008681027687925082,
+    "final_over_initial": 1.7362055375850165,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.551702006456152,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0008094019927773168
+  },
+  "math/seed-2/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0007358622682230492,
+    "final_over_initial": 1.4717245364460985,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.38643486722813036,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0006714413309674968
+  },
+  "mmlu/seed-2/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0004817368611980246,
+    "final_over_initial": 0.9634737223960491,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.037210064570676896,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0005370877085396301
+  },
+  "race/seed-2/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0004598593085686829,
+    "final_over_initial": 0.9197186171373658,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.08368750665863406,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0004818874983703234
+  },
+  "gsm8k/seed-3/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0008699004048101208,
+    "final_over_initial": 1.7398008096202415,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.5537706294436733,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0008180652249935447
+  },
+  "math/seed-3/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0007234515156179523,
+    "final_over_initial": 1.4469030312359046,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.3694254317451613,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0006613389500298697
+  },
+  "mmlu/seed-3/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.0005079033303238146,
+    "final_over_initial": 1.0158066606476293,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.015683036409807997,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0005092974806544275
+  },
+  "race/seed-3/hd-0.0005": {
+    "initial": 0.0005,
+    "final": 0.00048334798286604785,
+    "final_over_initial": 0.9666959657320957,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 0.0,
+    "final_log_distance": 0.03387124275697131,
+    "moved_closer": false,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0004867218601287731
+  },
+  "gsm8k/seed-1/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.001751989244839322,
+    "final_over_initial": 0.875994622419661,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.2538990342649612,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.002019463964868139
+  },
+  "math/seed-1/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0014398277309696876,
+    "final_over_initial": 0.7199138654848438,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.057670655720413,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0018668823276624066
+  },
+  "mmlu/seed-1/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0013740167199235622,
+    "final_over_initial": 0.6870083599617811,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.010885543080505,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0017926302238474242
+  },
+  "race/seed-1/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0012260834107224172,
+    "final_over_initial": 0.6130417053612086,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.8969720506066958,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.001239118257024285
+  },
+  "gsm8k/seed-2/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0017824907356128494,
+    "final_over_initial": 0.8912453678064246,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.2711588564406064,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.001990643612312845
+  },
+  "math/seed-2/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0014287154487183636,
+    "final_over_initial": 0.7143577243591818,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.049922933520132,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0018030585328424453
+  },
+  "mmlu/seed-2/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0013134074598478587,
+    "final_over_initial": 0.6567037299239293,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.9657720551174379,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0019318349975556057
+  },
+  "race/seed-2/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0012222895791348246,
+    "final_over_initial": 0.6111447895674122,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.8938729847048051,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0012306517686983467
+  },
+  "gsm8k/seed-3/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.001769610435237549,
+    "final_over_initial": 0.8848052176187744,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.2639066098355147,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0019811671018424497
+  },
+  "math/seed-3/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0014011588874772447,
+    "final_over_initial": 0.7005794437386224,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 1.0304468515323797,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0017934630218630777
+  },
+  "mmlu/seed-3/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0011623659142146663,
+    "final_over_initial": 0.5811829571073331,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.8436046897758094,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0015187884817007232
+  },
+  "race/seed-3/hd-0.002": {
+    "initial": 0.002,
+    "final": 0.0012097575282352935,
+    "final_over_initial": 0.6048787641176467,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.8835671301996715,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0012626234510054088
+  },
+  "gsm8k/seed-1/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0005445349676894097,
+    "final_over_initial": 8.712559483030555,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.08532406170408048,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.00046272468099129815
+  },
+  "math/seed-1/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0004622699326041478,
+    "final_over_initial": 7.3963189216663645,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.07845910825359491,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0002857524263980767
+  },
+  "mmlu/seed-1/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0002117332070424537,
+    "final_over_initial": 3.3877313126792594,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.8592810736195163,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00021439056175567197
+  },
+  "race/seed-1/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.00022466360789947335,
+    "final_over_initial": 3.5946177263915735,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.8000038909614466,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00022464189872476313
+  },
+  "gsm8k/seed-2/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0005505368312949804,
+    "final_over_initial": 8.808589300719685,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.0962857606704853,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.000478626505591234
+  },
+  "math/seed-2/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0004535662921812045,
+    "final_over_initial": 7.257060674899272,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.09746666053973711,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0003074447740244862
+  },
+  "mmlu/seed-2/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.00023728827891308528,
+    "final_over_initial": 3.7966124626093642,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.7453323297398384,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.0002375869876892152
+  },
+  "race/seed-2/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.00021682258008877116,
+    "final_over_initial": 3.4691612814203383,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.8355286825791385,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00021682258008877116
+  },
+  "gsm8k/seed-3/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0005467252108810434,
+    "final_over_initial": 8.747603374096695,
+    "prior_fixed_target": [
+      0.00025,
+      0.0005
+    ],
+    "initial_log_distance": 1.3862943611198906,
+    "final_log_distance": 0.08933822106896812,
+    "moved_closer": true,
+    "ever_within_10_percent": true,
+    "best_checkpoint_lr": 0.0004584820158271908
+  },
+  "math/seed-3/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.00043825147355366196,
+    "final_over_initial": 7.012023576858591,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.13181521226788795,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00028908678556681833
+  },
+  "mmlu/seed-3/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0002293647350020584,
+    "final_over_initial": 3.6698357600329343,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.779294632649382,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00022948040165442037
+  },
+  "race/seed-3/hd-6.25e-05": {
+    "initial": 6.25e-05,
+    "final": 0.0002152787166916619,
+    "final_over_initial": 3.44445946706659,
+    "prior_fixed_target": [
+      0.0005,
+      0.0005
+    ],
+    "initial_log_distance": 2.0794415416798357,
+    "final_log_distance": 0.8426745531339905,
+    "moved_closer": true,
+    "ever_within_10_percent": false,
+    "best_checkpoint_lr": 0.00021586055525102312
+  }
+}

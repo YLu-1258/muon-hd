@@ -1,0 +1,30 @@
+{
+  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model_revision": "local",
+  "dtype": "torch.bfloat16",
+  "seed": 17,
+  "limit_per_non_aime_task": null,
+  "batch_size": 16,
+  "prompt_format": "plain",
+  "max_new_tokens": 512,
+  "checkpoint": "/data/local/smahapatra/muon-hd/llama-four-task-search-20261209/training/gsm8k/seed-2/cosine-0.00025",
+  "best_checkpoint": {
+    "step": 96,
+    "validation_loss": 0.6132086515426636
+  },
+  "tasks": {
+    "gsm8k": {
+      "correct": 277,
+      "total": 1319,
+      "available": 1319,
+      "parsed": 1294,
+      "accuracy": 0.2100075815011372,
+      "seconds": 382.3573532109149,
+      "dataset": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "split": "test",
+      "flexible_correct": 279,
+      "flexible_accuracy": 0.21152388172858225
+    }
+  }
+}

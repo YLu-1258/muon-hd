@@ -1,0 +1,81 @@
+{
+  "tasks": [
+    "gsm8k",
+    "math",
+    "mmlu",
+    "race"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "fine_fixed_rates": [
+    6.25e-05,
+    0.000125,
+    0.00025,
+    0.0005,
+    0.001,
+    0.002,
+    0.004
+  ],
+  "coarse_rates": [
+    0.000125,
+    0.0005,
+    0.002
+  ],
+  "hd_rates": [
+    6.25e-05,
+    0.000125,
+    0.0005,
+    0.002
+  ],
+  "hd_beta": 0.75,
+  "cosine_peaks": [
+    6.25e-05,
+    0.000125,
+    0.00025,
+    0.0005,
+    0.001,
+    0.0015,
+    0.001791,
+    0.002,
+    0.004
+  ],
+  "training_budget": {
+    "gsm8k": 120,
+    "math": 250,
+    "mmlu": 250,
+    "race": 250
+  },
+  "selection": "Minimum post-update validation CE per family and seed; never test-selected.",
+  "quality": {
+    "primary_relative_validation_tolerance": 0.01,
+    "secondary": 0.05,
+    "descriptive_test_accuracy_margin_percentage_points": 1.0
+  },
+  "cost": "Charge all candidates, including reused runs, at measured GPU update time and logged run time. Report official evaluation time separately and allocation time for all new attempts.",
+  "low_start_reference": {
+    "gsm8k": [
+      0.00025,
+      0.0005
+    ],
+    "math": [
+      0.0005,
+      0.0005
+    ],
+    "mmlu": [
+      0.0005,
+      0.0005
+    ],
+    "race": [
+      0.0005,
+      0.0005
+    ]
+  },
+  "prior_information": "Starts, grids, and beta .75 informed by earlier experiments. This tests an informed search, not zero-prior tuning.",
+  "caveat": "Full training horizons match the earlier study; no GPU smoke runs. Boundary winners will be flagged rather than called globally optimal.",
+  "total_candidates": 240,
+  "new_training_runs": 189,
+  "reused_training_runs": 51
+}
