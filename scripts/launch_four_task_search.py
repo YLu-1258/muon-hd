@@ -170,14 +170,25 @@ def valid_eval(path, task):
             sum(r['correct'] for r in predictions) == score['correct'])
 
 
-def queue(root, jobs, gpus, phase):
+def queue(root, jobs, gpus, phase, *, after_training=None):
+    after_training = after_training or {}
     def done(job):
         path = Path(job['output'])
-        return completed(path, job['config']) if phase == 'training' else valid_eval(path, job['task'])
-    pending = deque((job, 1) for job in jobs if not done(job))
+        return completed(path, job['config']) if job.get('kind', phase) == 'training' else valid_eval(path, job['task'])
+    pending = deque()
     active, failed = {}, []
-    initially_done = len(jobs)-len(pending)
-    finished = initially_done
+    finished = 0
+    for job in jobs:
+        if not done(job):
+            pending.append((job, 1))
+            continue
+        finished += 1
+        if job['name'] in after_training:
+            follow = after_training[job['name']]
+            if done(follow):
+                finished += 1
+            else:
+                pending.append((follow, 1))
     (root/'logs'/phase).mkdir(parents=True, exist_ok=True)
     last_status = 0
     try:
@@ -189,11 +200,13 @@ def queue(root, jobs, gpus, phase):
                     continue
                 elapsed = time.monotonic()-started
                 ok = code == 0 and done(job)
-                event(root, phase=phase, job=job['name'], gpu=gpu, attempt=attempt,
+                event(root, phase=job.get('kind', phase), job=job['name'], gpu=gpu, attempt=attempt,
                       state='complete' if ok else 'failed', returncode=code, gpu_allocated_seconds=elapsed)
                 del active[gpu]
                 if ok:
                     finished += 1
+                    if job['name'] in after_training:
+                        pending.appendleft((after_training[job['name']], 1))
                 elif attempt < 2:
                     pending.append((job, attempt+1))
                 else:
@@ -216,11 +229,11 @@ def queue(root, jobs, gpus, phase):
                     process = subprocess.Popen(job['command'], cwd=REPO, env=env,
                                                stdout=handle, stderr=subprocess.STDOUT)
                 active[gpu] = job, attempt, process, time.monotonic()
-                event(root, phase=phase, job=job['name'], state='started', gpu=gpu,
+                event(root, phase=job.get('kind', phase), job=job['name'], state='started', gpu=gpu,
                       attempt=attempt, pid=process.pid, log=str(log))
             if time.monotonic()-last_status > 5:
                 write(root/'status.json', dict(state='running', phase=phase, pid=os.getpid(),
-                      completed=finished, total=len(jobs), queued=len(pending), failed=failed,
+                      completed=finished, total=len(jobs)+len(after_training), queued=len(pending), failed=failed,
                       active={str(g): dict(name=e[0]['name'], pid=e[2].pid) for g,e in active.items()}))
                 last_status = time.monotonic()
             time.sleep(.5)
