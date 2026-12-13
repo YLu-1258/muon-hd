@@ -8,12 +8,28 @@ This repository compares fixed learning rates, multiplicative hypergradient desc
 
 **Which scores to use.** The campaign reports preserve the original evaluator. The paper ledger applies final-answer grader v2.1 to saved GSM8K and MATH generations. For instance, the three-start MATH HD score changes from 5.39% to 4.86%. MMLU and RACE use the original answer-letter scores. Validation loss and checkpoint selection are unchanged.
 
+## Quick paper check on CPU
+
+With Python 3.11, run the following from a fresh directory. These commands rebuild the tables and plots from recorded metrics and grading counts. They require neither a model download nor training.
+
+```bash
+git clone --depth 1 --branch review/paper-reproduction https://github.com/YLu-1258/muon-hd.git
+cd muon-hd
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install matplotlib==3.10.8
+python -m scripts.build_paper_results
+python -m scripts.build_sweep_appendix
+```
+
+Open `reports/paper-reproduction/matched-summary.json` for the paper's main comparisons, including the starting-rate groups and local search. The expected pooled loss gaps are 8.90% for HD and 11.36% for fixed rates. The full training environment below is needed for the optimizer tests, rescoring and new training.
+
 ## Recreate the environment
 
 Use Bash on Linux, Python 3.11 and [uv](https://docs.astral.sh/uv/). Run commands from the repository root. The recorded environment used PyTorch 2.7.1 with CUDA 12.6 and Transformers 4.57.6. The first install selects the CUDA build of PyTorch. The second installs the rest of the [pinned environment](results/llama-20261207/campaigns/llama-review-followup-20261207/environment.lock.txt).
 
 ```bash
-git clone https://github.com/YLu-1258/muon-hd.git
+git clone --branch review/paper-reproduction https://github.com/YLu-1258/muon-hd.git
 cd muon-hd
 uv venv --python 3.11 .venv
 source .venv/bin/activate
