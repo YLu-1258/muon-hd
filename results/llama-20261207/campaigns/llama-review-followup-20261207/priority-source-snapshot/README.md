@@ -74,45 +74,7 @@ Let `D_prev` be the previous Muon direction after Newton–Schulz and shape scal
 
 The upstream source revisions are recorded in `vendor/sources.json`. The Baydin repo is the authors' PyTorch reimplementation of their original LuaTorch experiments. See the [paper](https://arxiv.org/abs/1703.04782), [authors' code](https://github.com/gbaydin/hypergradient-descent), and [upstream Muon](https://github.com/KellerJordan/Muon).
 
-## Gemma learning-rate comparison
-
-The `gemma` suite defaults to `google/gemma-3-1b-it`. Set `--model google/gemma-3-270m-it` after `--train-args` for a faster pilot. The two model revisions and benchmark dataset revisions are pinned in the code. Hugging Face requires accepting Google's Gemma terms for access to the official weights.
-
-See [RESULTS.md](RESULTS.md) for the earlier completed sweeps and benchmark scores. Use [HANDOFF.md](HANDOFF.md) for the full multi-GPU 250-update campaign, full-split evaluation, and restart instructions.
-
-```bash
-python run.py gemma --gpus 0 --output runs/gemma-1b-gsm8k \
-  --rates 0.00003 0.0001 0.0003 0.001 0.003 \
-  --hd-starts 0.0003 0.001 --hd-beta 0.5 \
-  --train-args --steps 40 --eval-every 5 --batch-size 8 --microbatch 1 \
-    --val-size 64 --train-size 1536 --max-length 512 --no-gradient-checkpointing --save-best
-python -m experiments.llama.compare runs/gemma-1b-gsm8k
-```
-
-The fixed and multiplicative HD runs use identical initial weights, example sampling, development examples, and fixed AdamW settings. Gemma uses its chat template and supervises the complete assistant response. Examples that exceed the training context are counted in `split.json`. `best.json` records the step of the lowest post-update development loss if `--save-best` is set.
-
-The cost report measures the updates and synchronized training time to get within 1% of the best post-update fixed-rate development loss. It reports each HD starting rate and also charges both runs for an HD portfolio. For either portfolio, the cost to target assumes all candidates get equal budget at each validation point. The report includes the full exhaustive cost and each run's initial, best, and terminal scores. `run_seconds` includes validation, loading, and any checkpoint writes after the training log starts. `update_seconds` includes forward, backward, and optimizer updates.
-
-### Reproduce the paper protocol with Gemma 1B
-
-```bash
-python run.py gemma --gpus 0 --output runs/gemma-1b-paper-grid \
-  --modes fixed additive multiplicative --train-args \
-    --steps 120 --eval-every 10 --prompt-format plain --microbatch 4
-python run.py gemma --gpus 0 --output runs/gemma-1b-paper-beta \
-  --initial-lr 0.002 --betas 0.1 0.2 0.5 0.75 0.95 \
-  --fixed-control-lr 0.00186 --reference-suite runs/gemma-1b-paper-grid
-```
-
-The first command crosses the five paper rates with fixed Muon, additive HD at beta `0.001`, and multiplicative HD at beta `0.02`. The second reuses the fixed and beta `0.02` runs at `0.002` and inherits their training settings. The paper used microbatch one and gradient checkpointing. The commands above keep its 128-example effective batch and use microbatch four with checkpointing enabled. Use `--microbatch 1` to match the archived setting. `--prompt-format plain` uses the original GSM8K Question/Answer format.
-
 ## Benchmarks
-
-```bash
-python -m experiments.llama.evaluate --output runs/gemma-1b-base-eval --limit 256 --batch-size 16
-python -m experiments.llama.evaluate --checkpoint runs/gemma-1b-gsm8k/<job> \
-  --output runs/gemma-1b-selected-eval --limit 256 --batch-size 16
-```
 
 Choose checkpoints using development loss before scoring the test questions. Remove `--limit` for full test splits. `--tasks` accepts `gsm8k`, `math`, `mmlu`, `race`, `aime24`, and `aime25`.
 

@@ -109,7 +109,7 @@ def build():
     for name in ['core120','core-endpoints','priority-evaluation','cosine-extension','overhead','math-budget-probe','fine-discovery','cross250','cross-endpoints','evaluation']:
         lines.append(f"- {name}: {state.get('stages',{}).get(name,{}).get('state','queued')}.")
     lines += ['', 'All original experiment conditions remain scheduled. Work unfinished at the deadline continues afterward. A completed subset is not presented as completion of the expanded study.','',
-        f'[Detailed reviewer results]({ROOT}/RESULTS.md); [cosine results]({COSINE}/RESULTS.md); [declared plan]({REPO}/REVIEWER_FOLLOWUP_PLAN.md).','', '## Training charts','']
+        f'[Detailed reviewer results]({ROOT}/RESULTS.md); [cosine results]({COSINE}/RESULTS.md).','', '## Training charts','']
     for p in [ROOT/'figures'/f'{name}.png' for name in ['fixed','adaptive','schedules']]+[COSINE/'training-curves.png']:
         if p.exists():lines.append(f'![{p.stem}]({p})')
     target=REPO/'MONDAY_RESULTS.md';tmp=target.with_suffix('.md.tmp')

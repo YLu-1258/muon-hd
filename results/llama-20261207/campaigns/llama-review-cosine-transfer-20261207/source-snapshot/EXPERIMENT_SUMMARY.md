@@ -34,19 +34,13 @@ GSM8K flexible numeric scoring: original 49/1,319 (3.71%); fixed 199/1,319 (15.0
 - MNIST final test error improved from 1.56% with Adam to 1.38% with Adam-HD, and from 1.77% with AdamW to 1.32% with AdamW-HD.
 - All completed Llama configurations used seed 0. Small differences are provisional until matched multi-seed comparisons finish.
 
-## Reviewer follow-ups
-
-**Running; final follow-up results pending:** three fresh matched seeds, finer fixed rates, smaller additive betas, cosine/linear schedule baselines, matched endpoint controls, equal-budget search accounting, and measured time/memory overhead. See [the declared plan](REVIEWER_FOLLOWUP_PLAN.md) and [live progress](runs/llama-review-followup-20261207/PROGRESS.md).
-
-A separate cosine extension compares five peak rates with a peak learned from 20 adaptive updates, then restarts training from the original weights. It includes constant-rate and 120-update discovery controls, three matched seeds, and explicit discovery costs. This extension waits for the current campaign to release its GPUs. These are pending experiments, not evidence of an optimal LR or a search-efficiency advantage.
-
 ## Why development loss rises, and why MATH is weak
 
 The curves are consistent with overfitting. For fixed-rate MATH training at 0.002, training loss falls from 0.931 at update 12 to 0.145 at update 250, while development loss rises from 0.951 to 1.164. Evaluation already uses the best development checkpoint, so late overfitting alone does not explain the low test accuracy.
 
 MATH answer extraction succeeds on over 95% of completions, but inspected solutions contain basic arithmetic/algebra errors. About 79% of original-model, 40% of fixed-model, and 50% of adaptive-model completions are near the 512-token limit (at least 500 tokens when re-tokenized). A paired 512-versus-1,024-token diagnostic on 256 questions is included in the follow-up plan. Longer output is not assumed to fix incorrect reasoning.
 
-Detailed evidence: [full run results](runs/llama-reproduction-20261206-experiments/RESULTS.md), [campaign summary](runs/llama-reproduction-20261206-experiments/full250/summary.json), and [execution record](LLAMA_EXECUTION.md).
+Detailed evidence: [full run results](runs/llama-reproduction-20261206-experiments/RESULTS.md), [campaign summary](runs/llama-reproduction-20261206-experiments/full250/summary.json).
 
 ## Training charts
 
