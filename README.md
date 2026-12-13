@@ -1,6 +1,6 @@
 # Online learning-rate adaptation for Muon
 
-This repository compares fixed learning rates, multiplicative hypergradient descent (HD), and cosine decay while fine-tuning **Llama 3.2 1B base** on GSM8K, MATH, MMLU, and RACE. The original MNIST, GSM8K and Gemma experiments are documented below.
+This repository compares fixed learning rates, multiplicative hypergradient descent (HD), and cosine decay while fine-tuning **Llama 3.2 1B base** on GSM8K, MATH, MMLU, and RACE. The original MNIST and GSM8K experiments are documented below.
 
 - [Per-seed paper results](results/paper/search-by-seed.csv) and [full sweep ledger](results/paper/sweep-runs.csv)
 - [Four-task design](results/llama-four-task-search-20261209/design.json) and [training results](results/llama-four-task-search-20261209/RESULTS.md)
@@ -13,7 +13,7 @@ This repository compares fixed learning rates, multiplicative hypergradient desc
 With Python 3.11, run the following from a fresh directory. These commands rebuild the tables and plots from recorded metrics and grading counts. They require neither a model download nor training.
 
 ```bash
-git clone --depth 1 --branch review/paper-reproduction https://github.com/YLu-1258/muon-hd.git
+git clone --depth 1 --branch master https://github.com/YLu-1258/muon-hd.git
 cd muon-hd
 python3 -m venv .venv
 source .venv/bin/activate
@@ -22,6 +22,8 @@ python -m scripts.build_paper_results
 python -m scripts.build_sweep_appendix
 ```
 
+Open `reports/paper-reproduction/sweep-appendix.tex` for the numerical appendix. The figures are in the adjacent `figures/` directory.
+
 Open `reports/paper-reproduction/matched-summary.json` for the paper's main comparisons, including the starting-rate groups and local search. The expected pooled loss gaps are 8.90% for HD and 11.36% for fixed rates. The full training environment below is needed for the optimizer tests, rescoring and new training.
 
 ## Recreate the environment
@@ -29,7 +31,7 @@ Open `reports/paper-reproduction/matched-summary.json` for the paper's main comp
 Use Bash on Linux, Python 3.11 and [uv](https://docs.astral.sh/uv/). Run commands from the repository root. The recorded environment used PyTorch 2.7.1 with CUDA 12.6 and Transformers 4.57.6. The first install selects the CUDA build of PyTorch. The second installs the rest of the [pinned environment](results/llama-20261207/campaigns/llama-review-followup-20261207/environment.lock.txt).
 
 ```bash
-git clone --branch review/paper-reproduction https://github.com/YLu-1258/muon-hd.git
+git clone --branch master https://github.com/YLu-1258/muon-hd.git
 cd muon-hd
 uv venv --python 3.11 .venv
 source .venv/bin/activate
@@ -115,7 +117,7 @@ bash scripts/run_reviewer_followup.sh 0
 bash scripts/run_cosine_transfer.sh 0
 ```
 
-See the [earlier campaign report](results/llama-20261207/EXPERIMENT_SUMMARY.md), [execution record](LLAMA_EXECUTION.md), and [reviewer plan](REVIEWER_FOLLOWUP_PLAN.md). Archived paths are relative to the repository root. Hostnames have been removed. The archives are evidence for analysis and exclude model weights. Use the top-level launchers to create new plans.
+See the [earlier campaign report](results/llama-20261207/EXPERIMENT_SUMMARY.md). Archived paths are relative to the repository root. Hostnames have been removed. The archives are evidence for analysis and exclude model weights. Use the top-level launchers to create new plans.
 
 ### Original MNIST and GSM8K suites
 
@@ -153,45 +155,7 @@ Let `D_prev` be the previous Muon direction after Newton–Schulz and shape scal
 
 The upstream source revisions are recorded in `vendor/sources.json`. The Baydin repo is the authors' PyTorch reimplementation of their original LuaTorch experiments. See the [paper](https://arxiv.org/abs/1703.04782), [authors' code](https://github.com/gbaydin/hypergradient-descent), and [upstream Muon](https://github.com/KellerJordan/Muon).
 
-## Gemma learning-rate comparison
-
-The `gemma` suite defaults to `google/gemma-3-1b-it`. Set `--model google/gemma-3-270m-it` after `--train-args` for a faster pilot. The two model revisions and benchmark dataset revisions are pinned in the code. Hugging Face requires accepting Google's Gemma terms for access to the official weights.
-
-See [RESULTS.md](RESULTS.md) for the earlier completed sweeps and benchmark scores. Use [HANDOFF.md](HANDOFF.md) for the full multi-GPU 250-update campaign, full-split evaluation, and restart instructions.
-
-```bash
-python run.py gemma --gpus 0 --output runs/gemma-1b-gsm8k \
-  --rates 0.00003 0.0001 0.0003 0.001 0.003 \
-  --hd-starts 0.0003 0.001 --hd-beta 0.5 \
-  --train-args --steps 40 --eval-every 5 --batch-size 8 --microbatch 1 \
-    --val-size 64 --train-size 1536 --max-length 512 --no-gradient-checkpointing --save-best
-python -m experiments.llama.compare runs/gemma-1b-gsm8k
-```
-
-The fixed and multiplicative HD runs use identical initial weights, example sampling, development examples, and fixed AdamW settings. Gemma uses its chat template and supervises the complete assistant response. Examples that exceed the training context are counted in `split.json`. `best.json` records the step of the lowest post-update validation loss if `--save-best` is set.
-
-The cost report measures the updates and synchronized training time to get within 1% of the best post-update fixed-rate validation loss. It reports each HD starting rate and also charges both runs for an HD portfolio. For either portfolio, the cost to target assumes all candidates get equal budget at each validation point. The report includes the full exhaustive cost and each run's initial, best, and terminal scores. `run_seconds` includes validation, loading, and any checkpoint writes after the training log starts. `update_seconds` includes forward, backward, and optimizer updates.
-
-### Reproduce the paper protocol with Gemma 1B
-
-```bash
-python run.py gemma --gpus 0 --output runs/gemma-1b-paper-grid \
-  --modes fixed additive multiplicative --train-args \
-    --steps 120 --eval-every 10 --prompt-format plain --microbatch 4
-python run.py gemma --gpus 0 --output runs/gemma-1b-paper-beta \
-  --initial-lr 0.002 --betas 0.1 0.2 0.5 0.75 0.95 \
-  --fixed-control-lr 0.00186 --reference-suite runs/gemma-1b-paper-grid
-```
-
-The first command crosses the five paper rates with fixed Muon, additive HD at beta `0.001`, and multiplicative HD at beta `0.02`. The second reuses the fixed and beta `0.02` runs at `0.002` and inherits their training settings. The paper used microbatch one and gradient checkpointing. The commands above keep its 128-example effective batch and use microbatch four with checkpointing enabled. Use `--microbatch 1` to match the archived setting. `--prompt-format plain` uses the original GSM8K Question/Answer format.
-
 ## Benchmarks
-
-```bash
-python -m experiments.llama.evaluate --output runs/gemma-1b-base-eval --limit 256 --batch-size 16
-python -m experiments.llama.evaluate --checkpoint runs/gemma-1b-gsm8k/<job> \
-  --output runs/gemma-1b-selected-eval --limit 256 --batch-size 16
-```
 
 Choose checkpoints using validation loss before scoring the test questions. Remove `--limit` for full test splits. `--tasks` accepts `gsm8k`, `math`, `mmlu`, `race`, `aime24`, and `aime25`.
 

@@ -7,8 +7,6 @@ Final snapshot taken **2026-12-08T05:08:58.134857+00:00**. All reviewer and cosi
 - [Three-seed reviewer follow-up](campaigns/llama-review-followup-20261207/RESULTS.md)
 - [Cosine schedule results](campaigns/llama-review-cosine-transfer-20261207/RESULTS.md)
 - [Original completed campaign](EXPERIMENT_SUMMARY.md) / [standalone PDF](EXPERIMENT_SUMMARY.pdf)
-- [Declared follow-up plan](../../REVIEWER_FOLLOWUP_PLAN.md)
-- [Execution and recovery record](../../LLAMA_EXECUTION.md)
 - [Per-file SHA-256 manifest and captured campaign states](SNAPSHOT.json)
 
 ## Current findings

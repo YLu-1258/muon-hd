@@ -147,9 +147,9 @@
       "superseded_pid": 3754085
     }
   },
-  "files": 3075,
-  "total_bytes": 282853237,
-  "note": "File-by-file snapshot while remaining runs continue. Running statuses and metric prefixes are provisional. Markdown links are made repository-relative. Incomplete JSONL trailing lines are omitted. Local paths and hostnames were normalized after capture. sha256 and bytes describe the portable copies. source_sha256 preserves the original capture hash.",
+  "files": 3057,
+  "total_bytes": 282688041,
+  "note": "File-by-file snapshot while remaining runs continue. Running statuses and metric prefixes are provisional. Markdown links are made repository-relative. Incomplete JSONL trailing lines are omitted. Local paths and hostnames were normalized after capture. sha256 and bytes describe the portable copies. source_sha256 preserves the original capture hash. Obsolete Markdown was removed from the portable copies after publication.",
   "excluded": [
     "model weights and checkpoints, including temporary checkpoints",
     "caches and original datasets",
@@ -5898,34 +5898,14 @@
       "source_sha256": "a0c12ea2ba8976f6d68063215590854874beb9a5e350c745a83172b9e5dea4ca"
     },
     "campaigns/llama-reproduction-20261206-experiments/source-manifest.json": {
-      "bytes": 3650,
-      "sha256": "ff17fd0b89bd71791650ce0d61596f4ddbfe554251ed5fc973c38ef139e042b7",
+      "bytes": 3296,
+      "sha256": "24ed90fb05b8186dfaf8fe11bd0254546e44fc405c32fcf46a837299bef49ab9",
       "source_sha256": "26f711dd2bbeaddf65c91c47153d03d924898da2318c88c15dc3857708fbeb1c"
     },
-    "campaigns/llama-reproduction-20261206-experiments/source-snapshot/HANDOFF.md": {
-      "bytes": 8753,
-      "sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188",
-      "source_sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188"
-    },
-    "campaigns/llama-reproduction-20261206-experiments/source-snapshot/LLAMA_EXECUTION.md": {
-      "bytes": 7174,
-      "sha256": "dbef9071b21280570b896440d1606e9370c70f4c2cec8203f9cc783fed3d1260",
-      "source_sha256": "322c853e9d1b4faceafe05f207f455a5bfdfab0dda673097ebc1ba9f3d68ead2"
-    },
-    "campaigns/llama-reproduction-20261206-experiments/source-snapshot/PAPER_REPLICATION.md": {
-      "bytes": 3953,
-      "sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404",
-      "source_sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404"
-    },
     "campaigns/llama-reproduction-20261206-experiments/source-snapshot/README.md": {
-      "bytes": 10489,
-      "sha256": "513124e837a8c0691e677691385b0095b5740eb5f23764613abb395708c4128c",
+      "bytes": 7373,
+      "sha256": "aa3ef2b98d3078874d9021f9ad1f95001aa6c91a11422a0bd80a96ade2573867",
       "source_sha256": "3b4459dd8c74f53496e5a02345f55516fcf7cbeccc953bbfc26f0ab24c68888d"
-    },
-    "campaigns/llama-reproduction-20261206-experiments/source-snapshot/RESULTS.md": {
-      "bytes": 7256,
-      "sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c",
-      "source_sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c"
     },
     "campaigns/llama-reproduction-20261206-experiments/source-snapshot/common/adam_hd.py": {
       "bytes": 3977,
@@ -13728,49 +13708,24 @@
       "source_sha256": "ae2f947716a5a24bfe6cc4c5c0e6d588aa4c096054a74c3766930a4652f8e767"
     },
     "campaigns/llama-review-followup-20261207/priority-source-manifest.json": {
-      "bytes": 5195,
-      "sha256": "3d8b6a9663c44345da577adc9734301be60f681959dc3d16b1a5b7466a3fb56b",
+      "bytes": 4742,
+      "sha256": "b9ca70b613b1881d4e89f2d71953fe949b954376bd75599b1052731ad2370f8a",
       "source_sha256": "9859d298a2be90a8ad3107bb7c3232f08ca238f0f65b229c8ba5f0749c14d811"
     },
     "campaigns/llama-review-followup-20261207/priority-source-snapshot/EXPERIMENT_SUMMARY.md": {
-      "bytes": 5829,
-      "sha256": "185e25add4acbac8108e007bea2dab961edb492f86a4fb592b1c989340573863",
+      "bytes": 4744,
+      "sha256": "49fece475a587e2dad0981a7a4ec943ac34e55c9535e7cdfdb475133ca40321e",
       "source_sha256": "185e25add4acbac8108e007bea2dab961edb492f86a4fb592b1c989340573863"
-    },
-    "campaigns/llama-review-followup-20261207/priority-source-snapshot/HANDOFF.md": {
-      "bytes": 8753,
-      "sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188",
-      "source_sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188"
-    },
-    "campaigns/llama-review-followup-20261207/priority-source-snapshot/LLAMA_EXECUTION.md": {
-      "bytes": 13158,
-      "sha256": "06be8ebaa7244fe41ca7409da7a5b4328996770b7d2b0974491d52519fa0d673",
-      "source_sha256": "100baf62ab61c27d9d6c63276a96266bc0f35d02f7f2d879b366d4236abc8065"
     },
     "campaigns/llama-review-followup-20261207/priority-source-snapshot/MONDAY_RESULTS.md": {
       "bytes": 3422,
       "sha256": "eb098297c7c29dfb987d7636cc537814f67dab317501e3a89d921a7872dbd800",
       "source_sha256": "d8ff46f8ed0971af4ff3f5d95720155ff1860c02768cedd2137920f25a92f887"
     },
-    "campaigns/llama-review-followup-20261207/priority-source-snapshot/PAPER_REPLICATION.md": {
-      "bytes": 3953,
-      "sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404",
-      "source_sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404"
-    },
     "campaigns/llama-review-followup-20261207/priority-source-snapshot/README.md": {
-      "bytes": 10489,
-      "sha256": "513124e837a8c0691e677691385b0095b5740eb5f23764613abb395708c4128c",
+      "bytes": 7373,
+      "sha256": "aa3ef2b98d3078874d9021f9ad1f95001aa6c91a11422a0bd80a96ade2573867",
       "source_sha256": "3b4459dd8c74f53496e5a02345f55516fcf7cbeccc953bbfc26f0ab24c68888d"
-    },
-    "campaigns/llama-review-followup-20261207/priority-source-snapshot/RESULTS.md": {
-      "bytes": 7256,
-      "sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c",
-      "source_sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c"
-    },
-    "campaigns/llama-review-followup-20261207/priority-source-snapshot/REVIEWER_FOLLOWUP_PLAN.md": {
-      "bytes": 14925,
-      "sha256": "029b4db2545cd94381af26e7d81b625f472036555e274f646865c7a9fe89e68c",
-      "source_sha256": "029b4db2545cd94381af26e7d81b625f472036555e274f646865c7a9fe89e68c"
     },
     "campaigns/llama-review-followup-20261207/priority-source-snapshot/common/adam_hd.py": {
       "bytes": 3977,
@@ -13988,39 +13943,19 @@
       "source_sha256": "4504a5c6e44ab72ae87e6204df7ae2520c93c1ff6fa2e6eb1a287b194cf6e895"
     },
     "campaigns/llama-review-followup-20261207/source-manifest.json": {
-      "bytes": 4496,
-      "sha256": "0e5a7f9c8edda2d2464b4e36da52c762030b3adb3c5da8669f54429c33616a97",
+      "bytes": 4135,
+      "sha256": "804f1c5772739c0655931b19238d9f1d9acdd44aaa52f926e83afa1f81d3639a",
       "source_sha256": "8644aae64603e9267339365dd029356eee37cc91f2d976c30dbd39a33a3f0b3f"
     },
     "campaigns/llama-review-followup-20261207/source-snapshot/EXPERIMENT_SUMMARY.md": {
-      "bytes": 5111,
-      "sha256": "bc89297626dd49f09a19521cb6883afba910f71f642852c324d47336cd2b08cb",
+      "bytes": 4744,
+      "sha256": "49fece475a587e2dad0981a7a4ec943ac34e55c9535e7cdfdb475133ca40321e",
       "source_sha256": "bc89297626dd49f09a19521cb6883afba910f71f642852c324d47336cd2b08cb"
     },
-    "campaigns/llama-review-followup-20261207/source-snapshot/HANDOFF.md": {
-      "bytes": 8753,
-      "sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188",
-      "source_sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188"
-    },
-    "campaigns/llama-review-followup-20261207/source-snapshot/PAPER_REPLICATION.md": {
-      "bytes": 3953,
-      "sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404",
-      "source_sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404"
-    },
     "campaigns/llama-review-followup-20261207/source-snapshot/README.md": {
-      "bytes": 10489,
-      "sha256": "513124e837a8c0691e677691385b0095b5740eb5f23764613abb395708c4128c",
+      "bytes": 7373,
+      "sha256": "aa3ef2b98d3078874d9021f9ad1f95001aa6c91a11422a0bd80a96ade2573867",
       "source_sha256": "3b4459dd8c74f53496e5a02345f55516fcf7cbeccc953bbfc26f0ab24c68888d"
-    },
-    "campaigns/llama-review-followup-20261207/source-snapshot/RESULTS.md": {
-      "bytes": 7256,
-      "sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c",
-      "source_sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c"
-    },
-    "campaigns/llama-review-followup-20261207/source-snapshot/REVIEWER_FOLLOWUP_PLAN.md": {
-      "bytes": 8529,
-      "sha256": "f73fc5cb546343de7e8ed1424228b9c7da270eea093521df6cb0d2a45c19fecd",
-      "source_sha256": "f73fc5cb546343de7e8ed1424228b9c7da270eea093521df6cb0d2a45c19fecd"
     },
     "campaigns/llama-review-followup-20261207/source-snapshot/common/adam_hd.py": {
       "bytes": 3977,
@@ -14443,44 +14378,19 @@
       "source_sha256": "2395f7a1395a38600e1086d02f2abe8cc5338e50218d806b9ac10f21fe971337"
     },
     "campaigns/llama-review-cosine-transfer-20261207/source-manifest.json": {
-      "bytes": 4675,
-      "sha256": "83c8ca0a9fc326be746742adf1f125a69bb9633d8b3bb579ffe331701bdeb7e7",
+      "bytes": 4222,
+      "sha256": "f1cfb6a5997ac2663b37aefb688aa57fd1966681315bc14ce0ac66d101f2a622",
       "source_sha256": "1913b6f56477f201dfe70bb8d49e171d01097600e638afcf7ff2d7156e3c95b7"
     },
     "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/EXPERIMENT_SUMMARY.md": {
-      "bytes": 5602,
-      "sha256": "c2f40196ad1a4d0ccb7892bbf039b3f83dfaffa7c5a15641c743571399c9e5c2",
+      "bytes": 4744,
+      "sha256": "49fece475a587e2dad0981a7a4ec943ac34e55c9535e7cdfdb475133ca40321e",
       "source_sha256": "c2f40196ad1a4d0ccb7892bbf039b3f83dfaffa7c5a15641c743571399c9e5c2"
     },
-    "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/HANDOFF.md": {
-      "bytes": 8753,
-      "sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188",
-      "source_sha256": "378d433fbe8b1094df355811ea8ab8483c0a21c9debcda675fa838b60fc08188"
-    },
-    "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/LLAMA_EXECUTION.md": {
-      "bytes": 11750,
-      "sha256": "c4c58eb35aec3b1f65c9a9b985845a23ce2614ef085760abb4709737c857f162",
-      "source_sha256": "64ce83d67475a219ae4fb6146b7a313b810800640da41be069bb0480b71a2cc3"
-    },
-    "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/PAPER_REPLICATION.md": {
-      "bytes": 3953,
-      "sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404",
-      "source_sha256": "c227f003000b8e213a8f783ee8329e7c6d627193f203c8b66899644544590404"
-    },
     "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/README.md": {
-      "bytes": 10489,
-      "sha256": "513124e837a8c0691e677691385b0095b5740eb5f23764613abb395708c4128c",
+      "bytes": 7373,
+      "sha256": "aa3ef2b98d3078874d9021f9ad1f95001aa6c91a11422a0bd80a96ade2573867",
       "source_sha256": "3b4459dd8c74f53496e5a02345f55516fcf7cbeccc953bbfc26f0ab24c68888d"
-    },
-    "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/RESULTS.md": {
-      "bytes": 7256,
-      "sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c",
-      "source_sha256": "b8006fa23a062a9dce5f2380c8a5cdf62a8f61a8eba0fda4f056be4a0f6c6b4c"
-    },
-    "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/REVIEWER_FOLLOWUP_PLAN.md": {
-      "bytes": 12315,
-      "sha256": "7dc0ba329bfcda89e6c2b6c335b6c21bc40d1a92aaa19566b9127ff2d90ca1d0",
-      "source_sha256": "7dc0ba329bfcda89e6c2b6c335b6c21bc40d1a92aaa19566b9127ff2d90ca1d0"
     },
     "campaigns/llama-review-cosine-transfer-20261207/source-snapshot/common/adam_hd.py": {
       "bytes": 3977,
@@ -15511,8 +15421,9 @@
       "sha256": "c53a9ccb493113f548cf4768d4f228b5f0b101b3e83ec1d689cc5cc45a476a01"
     },
     "EXPERIMENT_SUMMARY.md": {
-      "bytes": 5886,
-      "sha256": "bde406456c9a618016d92e5d8207c5aaa7fd2afea8a12c5db52f741f319d3460"
+      "bytes": 4784,
+      "sha256": "243d34275e194bd1c5db0e98127466126f09c8414a87e3f777dc294516b7e765",
+      "source_sha256": "bde406456c9a618016d92e5d8207c5aaa7fd2afea8a12c5db52f741f319d3460"
     },
     "EXPERIMENT_SUMMARY.pdf": {
       "bytes": 2094217,
