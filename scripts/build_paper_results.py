@@ -16,6 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.lines import Line2D
+from scripts import matched_results
 
 base = Path("results/llama-four-task-search-20261209")
 follow = Path("results/llama-submission-20261212")
@@ -23,6 +24,9 @@ early = Path("results/llama-20261207/campaigns")
 out = Path(os.environ.get("MUON_FIGURES", "reports/paper-reproduction/figures"))
 out.mkdir(parents=True, exist_ok=True)
 audit = Path("results/paper")
+
+
+matched_results.check_scores(audit)
 
 
 def read(p):
@@ -668,3 +672,5 @@ for j, t in enumerate(tasks):
             if not j:
                 ax.set_ylabel(["Validation loss", "Learning rate"][row])
 save(fig, "beta-pilot", [r"$\beta=$" + str(b) for b in [0.1, 0.2, 0.5, 0.75, 0.95]])
+
+matched_results.compare(out, base, design, run, best)

@@ -36,7 +36,7 @@ python -m scripts.build_paper_results
 python -m scripts.build_sweep_appendix
 ```
 
-The smoke tests use synthetic CPU data and require fresh output directories. The last two commands read the committed records, regenerate the two CSV ledgers under `results/paper/`, and write ten PDF figures and LaTeX tables under `reports/paper-reproduction/`. They use the archived v2.1 grading counts. To repeat the answer grading itself, see [Rescore saved generations](#rescore-saved-generations).
+The smoke tests use synthetic CPU data and require fresh output directories. The last two commands read the committed records, regenerate the two CSV ledgers under `results/paper/`, and write twelve PDF figures and LaTeX tables under `reports/paper-reproduction/`. They check the hashes of all 46 response files against the v2.1 ledgers and use the archived grading counts. See [matched starts](results/paper/README.md#matched-starts) for the single-run analysis and the retrospective local search. To repeat the answer grading itself, see [Rescore saved generations](#rescore-saved-generations).
 
 ## Reproduce the four-task study
 
