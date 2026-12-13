@@ -1,12 +1,11 @@
 # Llama experiment results — December 7, 2026
 
-Final snapshot taken **2026-12-08T05:08:58.134857+00:00**. All reviewer and cosine-extension stages completed. Contains **3075 evidence files** plus this index and manifest.
+Final snapshot taken **2026-12-08T05:08:58.134857+00:00**. All reviewer and cosine-extension stages completed. The manifest lists 3,075 records. The Git archive contains 3,070 of them. The two Monday reports, two final reports and one duplicate Monday source file were excluded by the original ignore rules.
 
 ## Reports
 
-- [Final complete results](FINAL_RESULTS.md) / [standalone PDF](FINAL_RESULTS.pdf)
-
-- [Current three-seed results and training charts](MONDAY_RESULTS.md) / [standalone PDF](MONDAY_RESULTS.pdf)
+- [Three-seed reviewer follow-up](campaigns/llama-review-followup-20261207/RESULTS.md)
+- [Cosine schedule results](campaigns/llama-review-cosine-transfer-20261207/RESULTS.md)
 - [Original completed campaign](EXPERIMENT_SUMMARY.md) / [standalone PDF](EXPERIMENT_SUMMARY.pdf)
 - [Declared follow-up plan](../../REVIEWER_FOLLOWUP_PLAN.md)
 - [Execution and recovery record](../../LLAMA_EXECUTION.md)
@@ -14,7 +13,7 @@ Final snapshot taken **2026-12-08T05:08:58.134857+00:00**. All reviewer and cosi
 
 ## Current findings
 
-The stronger fixed-rate baselines outperform adaptive-only training on development loss. Across three fresh seeds, selected fixed rates achieve mean best development CE of **0.86795 on MATH, 0.61549 on MMLU, and 0.32731 on RACE**, versus **0.93574, 0.68499, and 0.50129** for the selected adaptive configurations. These are training/development results; the completed follow-up test evaluations appear in the final report linked above.
+The stronger fixed-rate baselines outperform adaptive-only training on development loss. Across three fresh seeds, selected fixed rates achieve mean best development CE of **0.86795 on MATH, 0.61549 on MMLU, and 0.32731 on RACE**, versus **0.93574, 0.68499, and 0.50129** for the selected adaptive configurations. These are training/development results; see the follow-up report above for test evaluations.
 
 On full GSM8K test evaluation, mean accuracy across three seeds is **21.30% for selected fixed rates**, **13.80% for selected adaptive-only runs**, **23.73% for selected linear decay**, and **23.78% for short adaptive discovery followed by cosine decay**. The development-selected cosine sweep scores **22.01%**. The 0.05-percentage-point difference against linear decay does not establish superiority.
 
@@ -45,20 +44,8 @@ Multiplicative adaptation adds approximately **0.51% update time** in the short 
 
 The evidence includes per-update loss and LR logs, trial configurations, sampled-data fingerprints, split records, best-checkpoint metadata, complete available per-question predictions, summaries, failed-attempt logs, source snapshots and environment locks. Files from active trials are provisional prefixes. The snapshot is taken file by file, not by stopping training; its start/end timestamps and campaign states are recorded in `SNAPSHOT.json`.
 
-Excluded: model weights, checkpoints (including temporary writes), caches, original dataset downloads, process IDs, empty runtime locks, and synthetic smoke campaigns. Preflight artifacts inside a production campaign remain available but are not scientific results. Markdown links are converted to repository-relative paths; raw JSON retains original node paths for provenance. The manifest records both original and exported hashes where applicable.
+Excluded: model weights, checkpoints (including temporary writes), caches, original dataset downloads, process IDs, empty runtime locks, and synthetic smoke campaigns. Preflight artifacts inside a production campaign remain available but are not scientific results. The portable archive uses repository-relative paths. The manifest records exported hashes and preserves the original capture hashes where available.
 
 ## Reproduction
 
-The experiment code and tests are committed alongside these results. Launch scripts in `scripts/` record the actual node settings and contain node-specific model/cache paths; adapt those paths to another machine. The raw source snapshots preserve the code used at launch. Training requires separately obtaining the Llama weights and datasets; these are not distributed here.
-
-Refresh this evidence snapshot on the experiment node with:
-
-```bash
-.venv/bin/python scripts/snapshot_llama_results.py
-```
-
-Update this index's timestamp and completion statements when publishing a later snapshot. Run the protocol checks with:
-
-```bash
-.venv/bin/python -m unittest tests.test_llama_protocol tests.test_reviewer_followup tests.test_cosine_transfer
-```
+Follow the [repository setup and training instructions](../../README.md). Historical source snapshots describe the software at launch with local paths removed. Use the current top-level scripts for new runs.

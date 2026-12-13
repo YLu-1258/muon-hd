@@ -211,7 +211,7 @@ def queue(root, jobs, gpus, phase):
                 log = root/'logs'/phase/(job['name'].replace('/', '__')+f'-{time.time_ns()}.log')
                 env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu), OMP_NUM_THREADS='1',
                            MKL_NUM_THREADS='1', TOKENIZERS_PARALLELISM='false', PYTHONUNBUFFERED='1',
-                           MUON_DATA_CACHE='/data/local/smahapatra/muon-hd/tokenized-data-cache')
+                           MUON_DATA_CACHE='.cache/tokenized-data-cache')
                 with log.open('w') as handle:
                     process = subprocess.Popen(job['command'], cwd=REPO, env=env,
                                                stdout=handle, stderr=subprocess.STDOUT)

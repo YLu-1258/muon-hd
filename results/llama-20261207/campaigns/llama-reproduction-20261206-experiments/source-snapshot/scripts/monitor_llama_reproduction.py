@@ -4,7 +4,7 @@ import subprocess
 import time
 from pathlib import Path
 
-root=Path('/home/smahapatra/muon-hd/runs/llama-reproduction-20261206-experiments')
+root=Path('runs/llama-reproduction-20261206-experiments')
 
 
 def read(path):

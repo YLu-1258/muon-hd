@@ -17,9 +17,9 @@ Costs charge every candidate, including reused runs. Report summed measured upda
 
 Track final/initial LR, distance to prior successful fixed rates, and whether the trajectory enters a 10% neighborhood of those rates. GSM8K's prior target interval is 0.00025–0.0005; the other tasks' prior target is 0.0005. A boundary winner is not globally optimal.
 
-The launcher retries failed jobs once, preserves failed attempt outputs, checks complete metrics and matched sample fingerprints, writes full results and per-seed efficiency verdicts, then publishes evidence to this GitHub branch. Weights remain on the node.
+The launcher retries failed jobs once, preserves failed attempt outputs, checks complete metrics and matched sample fingerprints, and writes full results and per-seed efficiency verdicts. Current runs save locally by default. See the [reproduction instructions](../../README.md). Weights remain on the node.
 
 Monitor: `runs/llama-four-task-search-20261209/status.json` and `launcher.log`.
-Resume: `.venv/bin/python -m scripts.launch_four_task_search --run --output /data/local/smahapatra/muon-hd/llama-four-task-search-20261209 --gpus 0 1 2 3 4 5 6 7 8 9`
+Resume: `.venv/bin/python -m scripts.launch_four_task_search --run --output runs/llama-four-task-search-20261209 --gpus 0 1 2 3 4 5 6 7 8 9`
 
 Initial estimate from historical runs: approximately 253 GPU-hours of new training (25–30 hours on ten GPUs), plus official evaluations. This is not a completion guarantee.

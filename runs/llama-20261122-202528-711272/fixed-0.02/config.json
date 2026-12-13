@@ -1,6 +1,6 @@
 {
   "mode": "fixed",
-  "output": "/data/alexl/muon-hd/runs/llama-20261122-202528-711272/fixed-0.02",
+  "output": "runs/llama-20261122-202528-711272/fixed-0.02",
   "lr": 0.02,
   "beta": 0,
   "granularity": "global",

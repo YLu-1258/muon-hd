@@ -6,7 +6,7 @@ import subprocess
 import time
 from pathlib import Path
 
-REPO=Path('/home/smahapatra/muon-hd')
+REPO=Path('.')
 ROOT=REPO/'runs/llama-review-followup-20261207'
 COSINE=REPO/'runs/llama-review-cosine-transfer-20261207'
 

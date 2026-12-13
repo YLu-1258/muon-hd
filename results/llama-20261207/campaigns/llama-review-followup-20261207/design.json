@@ -1,6 +1,6 @@
 {
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
-  "previous": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
+  "previous": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments",
   "seeds": [
     1,
     2,

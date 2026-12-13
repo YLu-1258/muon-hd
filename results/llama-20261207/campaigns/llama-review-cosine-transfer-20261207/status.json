@@ -1,7 +1,7 @@
 {
   "state": "complete",
   "pid": 4047365,
-  "dependency": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207",
+  "dependency": "results/llama-20261207/campaigns/llama-review-followup-20261207",
   "updated_utc": "2026-12-07T16:24:06Z",
   "stages": {
     "training": {

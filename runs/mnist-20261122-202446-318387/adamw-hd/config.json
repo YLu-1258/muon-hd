@@ -1,6 +1,6 @@
 {
   "method": "adamw-hd",
-  "output": "/data/alexl/muon-hd/runs/mnist-20261122-202446-318387/adamw-hd",
+  "output": "runs/mnist-20261122-202446-318387/adamw-hd",
   "data": "data/mnist",
   "epochs": 100,
   "device": "cuda",

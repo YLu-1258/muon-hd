@@ -1,6 +1,6 @@
 {
   "method": "adam-hd",
-  "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/mnist/adam-hd",
+  "output": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/mnist/adam-hd",
   "data": "data/mnist",
   "epochs": 100,
   "device": "cuda",

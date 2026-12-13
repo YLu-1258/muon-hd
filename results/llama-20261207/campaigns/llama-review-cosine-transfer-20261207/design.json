@@ -5,8 +5,8 @@
     3
   ],
   "smoke": false,
-  "previous": "/data/local/smahapatra/muon-hd/llama-review-followup-20261207",
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "previous": "results/llama-20261207/campaigns/llama-review-followup-20261207",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "cosine_peaks": [
     0.0005,
     0.001,

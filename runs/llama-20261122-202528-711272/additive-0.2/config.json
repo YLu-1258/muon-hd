@@ -1,6 +1,6 @@
 {
   "mode": "additive",
-  "output": "/data/alexl/muon-hd/runs/llama-20261122-202528-711272/additive-0.2",
+  "output": "runs/llama-20261122-202528-711272/additive-0.2",
   "lr": 0.2,
   "beta": 0.001,
   "granularity": "global",

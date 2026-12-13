@@ -1,6 +1,6 @@
 {
   "mode": "multiplicative",
-  "output": "/data/alexl/muon-hd/runs/llama-beta-lr0.002/beta-0.5",
+  "output": "runs/llama-beta-lr0.002/beta-0.5",
   "lr": 0.002,
   "beta": 0.5,
   "granularity": "global",

@@ -69,7 +69,7 @@ At 21:31:19 UTC, `scripts/retry_math_oom.py` (PID 1714606) archived the two fail
 
 The user highlighted search efficiency as the main argument. `interim-efficiency-audit.json` records the current accounting: at the short40 5% loss tolerance, the two-start adaptive portfolio costs 40 aggregate updates / 70.70 update-seconds versus 125 / 220.77 for the five-rate fixed grid. With the same 0.0003 start supplied, adaptive reaches that target at 20 updates / 35.45 seconds versus fixed at 25 / 43.45. Neither adaptive start reaches the stricter 1% target. These are conditional comparisons: the pilot/start-selection and beta-tuning costs must also be reported. Since full250 selects its beta anchor from the fixed grid, it cannot on its own establish that adaptive search eliminates that grid.
 
-The production output is `runs/llama-reproduction-20261206-experiments`, a symlink to `/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments`. Local disk has sufficient capacity and avoids slow network-home checkpoint writes.
+The production output directory is `runs/llama-reproduction-20261206-experiments`. It can be a symlink to local storage.
 
 Launch/restart the same settings with:
 

@@ -51,7 +51,7 @@ See `runs/llama-reproduction-20261206/` for logs and artifacts.
 
 ## Running and restarting
 
-The production output is `runs/llama-reproduction-20261206-experiments`, a symlink to `/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments`. Local disk has sufficient capacity and avoids slow network-home checkpoint writes.
+The production output is `runs/llama-reproduction-20261206-experiments`.
 
 Launch/restart the same settings with:
 

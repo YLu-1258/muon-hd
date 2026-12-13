@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 from experiments.llama import campaign as c
 from experiments.llama.reviewer_report import inspect, stats
 
-REPO=Path('/home/smahapatra/muon-hd')
+REPO=Path(__file__).resolve().parents[1]
 ROOT=REPO/'runs/llama-review-followup-20261207'
 COSINE=REPO/'runs/llama-review-cosine-transfer-20261207'
 PACIFIC=ZoneInfo('America/Los_Angeles')

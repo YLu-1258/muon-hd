@@ -1,6 +1,6 @@
 {
   "deadline": "2026-12-07T18:00:00-08:00",
-  "cosine_output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207",
+  "cosine_output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207",
   "change": "Execution order only; all original conditions, budgets, and selection criteria retained",
   "priority": [
     "core120",

@@ -29,7 +29,7 @@ class FourTaskSearchTests(unittest.TestCase):
 
     def test_constants_are_checked_but_not_sent_as_unsupported_flags(self):
         cfg = settings('math', 1, 'hd', .000125)
-        command = training_command(cfg, Path('/tmp/test-training-output'))
+        command = training_command(cfg, Path('test-training-output'))
         self.assertEqual(cfg['ns_steps'], 5)
         self.assertNotIn('--ns-steps', command)
         self.assertEqual(command[command.index('--beta')+1], '0.75')

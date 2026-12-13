@@ -25,7 +25,7 @@
       "-m",
       "experiments.llama.reviewer",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--previous",
       "runs/llama-reproduction-20261206-experiments",
       "--output",
@@ -50,11 +50,11 @@
       "parent": 3733008,
       "started": "245420528",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -99,7 +99,7 @@
         "--lr",
         "0.001",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/fixed-0.001"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-3/fixed-0.001"
       ]
     },
     {
@@ -108,11 +108,11 @@
       "parent": 3733008,
       "started": "245428735",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -157,7 +157,7 @@
         "--lr",
         "0.0015",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/fixed-0.0015"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-1/fixed-0.0015"
       ]
     },
     {
@@ -166,11 +166,11 @@
       "parent": 3733008,
       "started": "245443847",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -215,7 +215,7 @@
         "--lr",
         "0.0015",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/fixed-0.0015"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-2/fixed-0.0015"
       ]
     },
     {
@@ -224,11 +224,11 @@
       "parent": 3733008,
       "started": "245443947",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -273,7 +273,7 @@
         "--lr",
         "0.0015",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/fixed-0.0015"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-3/fixed-0.0015"
       ]
     },
     {
@@ -282,11 +282,11 @@
       "parent": 3733008,
       "started": "245445949",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -333,7 +333,7 @@
         "--beta",
         "0.02",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/mult-0.02"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-1/mult-0.02"
       ]
     },
     {
@@ -342,11 +342,11 @@
       "parent": 3733008,
       "started": "245446274",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -393,7 +393,7 @@
         "--beta",
         "0.02",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/mult-0.02"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-2/mult-0.02"
       ]
     },
     {
@@ -402,11 +402,11 @@
       "parent": 3733008,
       "started": "245446850",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -453,7 +453,7 @@
         "--beta",
         "0.02",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/mult-0.02"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-3/mult-0.02"
       ]
     },
     {
@@ -462,11 +462,11 @@
       "parent": 3733008,
       "started": "245447576",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -513,7 +513,7 @@
         "--beta",
         "0.1",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-1/mult-0.1"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-1/mult-0.1"
       ]
     },
     {
@@ -522,11 +522,11 @@
       "parent": 3733008,
       "started": "245449853",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -573,7 +573,7 @@
         "--beta",
         "0.1",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-2/mult-0.1"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-2/mult-0.1"
       ]
     },
     {
@@ -582,11 +582,11 @@
       "parent": 3733008,
       "started": "245451330",
       "command": [
-        "/home/smahapatra/muon-hd/.venv/bin/python",
+        "python",
         "-m",
         "experiments.llama.train",
         "--model",
-        "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+        "Llama-3.2-checkpoints/Llama-3.2-1B",
         "--model-revision",
         "local",
         "--task",
@@ -633,7 +633,7 @@
         "--beta",
         "0.1",
         "--output",
-        "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core120/seed-3/mult-0.1"
+        "results/llama-20261207/campaigns/llama-review-followup-20261207/core120/seed-3/mult-0.1"
       ]
     }
   ],

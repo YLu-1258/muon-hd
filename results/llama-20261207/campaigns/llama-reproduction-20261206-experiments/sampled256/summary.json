@@ -1,6 +1,6 @@
 {
   "gsm8k-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -27,7 +27,7 @@
     }
   },
   "gsm8k-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -35,7 +35,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -57,7 +57,7 @@
     }
   },
   "gsm8k-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -65,7 +65,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456
@@ -87,7 +87,7 @@
     }
   },
   "math-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -112,7 +112,7 @@
     }
   },
   "math-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -120,7 +120,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -140,7 +140,7 @@
     }
   },
   "math-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -148,7 +148,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456
@@ -168,7 +168,7 @@
     }
   },
   "mmlu-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -193,7 +193,7 @@
     }
   },
   "mmlu-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -201,7 +201,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -221,7 +221,7 @@
     }
   },
   "mmlu-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -229,7 +229,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456
@@ -249,7 +249,7 @@
     }
   },
   "race-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -274,7 +274,7 @@
     }
   },
   "race-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -282,7 +282,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -302,7 +302,7 @@
     }
   },
   "race-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -310,7 +310,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456
@@ -330,7 +330,7 @@
     }
   },
   "aime24-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -355,7 +355,7 @@
     }
   },
   "aime24-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -363,7 +363,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -383,7 +383,7 @@
     }
   },
   "aime24-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -391,7 +391,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456
@@ -411,7 +411,7 @@
     }
   },
   "aime25-base": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -436,7 +436,7 @@
     }
   },
   "aime25-fixed": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -444,7 +444,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.750055193901062
@@ -464,7 +464,7 @@
     }
   },
   "aime25-hd": {
-    "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
     "model_revision": "local",
     "dtype": "torch.bfloat16",
     "seed": 17,
@@ -472,7 +472,7 @@
     "batch_size": 4,
     "prompt_format": "auto",
     "max_new_tokens": 256,
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/multiplicative-0.0003",
     "best_checkpoint": {
       "step": 40,
       "validation_loss": 0.7612847089767456

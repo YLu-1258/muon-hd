@@ -1,13 +1,13 @@
 {
   "math": {
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
     "best": {
       "step": 250,
       "validation_loss": 2.726539134979248
     },
     "config": {
       "mode": "additive",
-      "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "output": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "lr": 0.002,
       "beta": 0.001,
       "granularity": "global",
@@ -21,7 +21,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "math",
       "prompt_format": "auto",
@@ -44,14 +44,14 @@
     }
   },
   "mmlu": {
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
     "best": {
       "step": 112,
       "validation_loss": 0.6911138296127319
     },
     "config": {
       "mode": "additive",
-      "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
+      "output": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
       "lr": 0.2,
       "beta": 0.001,
       "granularity": "global",
@@ -65,7 +65,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "mmlu",
       "prompt_format": "auto",
@@ -88,14 +88,14 @@
     }
   },
   "race": {
-    "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
+    "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
     "best": {
       "step": 32,
       "validation_loss": 0.6890231370925903
     },
     "config": {
       "mode": "additive",
-      "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
+      "output": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
       "lr": 0.2,
       "beta": 0.001,
       "granularity": "global",
@@ -109,7 +109,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "race",
       "prompt_format": "auto",

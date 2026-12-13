@@ -1,4 +1,6 @@
+import os
 import unittest
+from pathlib import Path
 from types import SimpleNamespace
 
 import torch
@@ -32,7 +34,10 @@ class LlamaProtocolTests(unittest.TestCase):
             torch.testing.assert_close(p.grad, gradients[name], rtol=1e-4, atol=1e-6)
 
     def test_base_llama_prompts_and_answer_preservation(self):
-        tokenizer = AutoTokenizer.from_pretrained('Llama-3.2-checkpoints/Llama-3.2-1B', local_files_only=True)
+        model = Path(os.environ.get('MUON_MODEL', 'Llama-3.2-checkpoints/Llama-3.2-1B')).expanduser()
+        if not (model/'tokenizer.json').is_file():
+            self.skipTest('Download the Llama base tokenizer to run this integration check')
+        tokenizer = AutoTokenizer.from_pretrained(model, local_files_only=True)
         self.assertFalse(tokenizer.chat_template)
         row = {'question': 'What is 2 + 2?', 'answer': '2 + 2 = 4. #### 4'}
         for mode in ('auto', 'plain'):
@@ -47,7 +52,7 @@ class LlamaProtocolTests(unittest.TestCase):
             self.assertEqual(data.example_text(tokenizer, task, row), data.prompt_and_answer(task, row))
 
     def test_campaign_accepts_local_model_revision(self):
-        args = SimpleNamespace(model='/local/Llama-3.2-1B', model_revision='local-sha256',
+        args = SimpleNamespace(model='Llama-3.2-checkpoints/Llama-3.2-1B', model_revision='local-sha256',
             steps=250, eval_every=2, microbatch=1, smoke=False)
         command = training_args(args, 'math')
         self.assertEqual(command[command.index('--model')+1], args.model)

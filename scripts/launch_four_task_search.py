@@ -24,7 +24,7 @@ COSINE = tuple(sorted(set(FINE) | {.0015, .001791}))
 HD = (.0000625, *COARSE)
 PREVIOUS = REPO/'runs/llama-review-followup-20261207'
 OLD_COSINE = REPO/'runs/llama-review-cosine-transfer-20261207'
-MODEL = str(REPO/'Llama-3.2-checkpoints/Llama-3.2-1B')
+MODEL = str(Path(os.environ.get('MUON_MODEL', REPO/'Llama-3.2-checkpoints/Llama-3.2-1B')).expanduser().resolve())
 REVISIONS = dict(gsm8k='740312add88f781978c0658806c59bc2815b9866',
                  math='21a5633873b6a120296cce3e2df9d5550074f4a3',
                  mmlu='c30699e8356da336a370243923dbaf21066bb9fe',
@@ -224,7 +224,7 @@ def queue(root, jobs, gpus, phase, *, after_training=None):
                 log = root/'logs'/phase/(job['name'].replace('/', '__')+f'-{time.time_ns()}.log')
                 env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu), OMP_NUM_THREADS='1',
                            MKL_NUM_THREADS='1', TOKENIZERS_PARALLELISM='false', PYTHONUNBUFFERED='1',
-                           MUON_DATA_CACHE='/data/local/smahapatra/muon-hd/tokenized-data-cache')
+                           MUON_DATA_CACHE=os.environ.get('MUON_DATA_CACHE', str(REPO/'.cache/tokenized-data-cache')))
                 with log.open('w') as handle:
                     process = subprocess.Popen(job['command'], cwd=REPO, env=env,
                                                stdout=handle, stderr=subprocess.STDOUT)
@@ -406,10 +406,12 @@ def publish(root, plan):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--gpus', nargs='+', default=[str(i) for i in range(10)])
+    parser.add_argument('--gpus', nargs='+', default=['0'])
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--plan', action='store_true')
     mode.add_argument('--run', action='store_true')
+    parser.add_argument('--publish', action='store_true',
+                        help='Opt in to the original project-specific Git publication step')
     args = parser.parse_args()
     root = args.output.resolve()
     root.mkdir(parents=True, exist_ok=True)
@@ -429,10 +431,12 @@ def main():
         plan = read(root/'plan.json')
         if not plan:
             raise RuntimeError('Run --plan before --run')
+        if plan['candidates'][0]['config']['model'] != MODEL or not Path(MODEL, 'config.json').is_file():
+            parser.error('Set MUON_MODEL to the local model directory used for --plan with config.json present')
         snapshot = root/'source-snapshot'
         for name in ('scripts/launch_four_task_search.py','experiments/llama/train.py',
                      'experiments/llama/evaluate.py','experiments/llama/optim.py','experiments/llama/data.py',
-                     'pyproject.toml','uv.lock'):
+                     'requirements.txt'):
             target = snapshot/name
             target.parent.mkdir(parents=True, exist_ok=True)
             if not target.exists() and (REPO/name).exists():
@@ -446,6 +450,8 @@ def main():
         except BaseException as error:
             write(root/'status.json', dict(state='failed', error=repr(error)))
             raise
+        if not args.publish:
+            return
         try:
             publish(root, plan)
             write(root/'publication.json', dict(state='pushed'))

@@ -132,11 +132,11 @@
   ],
   "commands": {
     "rep-0/fixed": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -181,14 +181,14 @@
       "--lr",
       ".002",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-0/fixed"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-0/fixed"
     ],
     "rep-0/multiplicative": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -235,14 +235,14 @@
       "--beta",
       ".75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-0/multiplicative"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-0/multiplicative"
     ],
     "rep-0/additive": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -289,14 +289,14 @@
       "--beta",
       "1e-5",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-0/additive"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-0/additive"
     ],
     "rep-1/multiplicative": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -343,14 +343,14 @@
       "--beta",
       ".75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-1/multiplicative"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-1/multiplicative"
     ],
     "rep-1/additive": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -397,14 +397,14 @@
       "--beta",
       "1e-5",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-1/additive"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-1/additive"
     ],
     "rep-1/fixed": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -449,14 +449,14 @@
       "--lr",
       ".002",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-1/fixed"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-1/fixed"
     ],
     "rep-2/additive": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -503,14 +503,14 @@
       "--beta",
       "1e-5",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-2/additive"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-2/additive"
     ],
     "rep-2/fixed": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -555,14 +555,14 @@
       "--lr",
       ".002",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-2/fixed"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-2/fixed"
     ],
     "rep-2/multiplicative": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -609,7 +609,7 @@
       "--beta",
       ".75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/overhead/rep-2/multiplicative"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/overhead/rep-2/multiplicative"
     ]
   }
 }

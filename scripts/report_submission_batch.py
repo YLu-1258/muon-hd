@@ -108,7 +108,7 @@ def render(root):
     section('MMLU sensitivity, seeds 1–3','All arms start at 0.000125. The original β = 0.75 and fixed-rate runs serve as paired controls. No β was selected by test accuracy.')
     base=[]
     for s in study.SEEDS:
-        c=selected[f'mmlu/seed-{s}/fine_fixed']
+        c=plan['controls'][str(s)] if 'controls' in plan else selected[f'mmlu/seed-{s}/fine_fixed']
         assert c['candidate']['rate']==START
         value=score(c['candidate']['path'],c['evaluation'],'mmlu',s)
         data[f'mmlu-control/seed-{s}']=value

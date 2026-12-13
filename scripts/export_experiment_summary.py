@@ -4,6 +4,7 @@ import argparse
 import re
 from pathlib import Path
 
+import matplotlib
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
@@ -16,7 +17,7 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source',nargs='?',type=Path,default=Path('EXPERIMENT_SUMMARY.md'))
 source=parser.parse_args().source
 target=source.with_suffix('.pdf')
-font_dir=next(Path('.venv/lib').glob('python*/site-packages/matplotlib/mpl-data/fonts/ttf'))
+font_dir=Path(matplotlib.get_data_path()) / 'fonts/ttf'
 pdfmetrics.registerFont(TTFont('SummarySans',str(font_dir/'DejaVuSans.ttf')))
 pdfmetrics.registerFont(TTFont('SummarySans-Bold',str(font_dir/'DejaVuSans-Bold.ttf')))
 pdfmetrics.registerFontFamily('SummarySans',normal='SummarySans',bold='SummarySans-Bold',italic='SummarySans',boldItalic='SummarySans-Bold')

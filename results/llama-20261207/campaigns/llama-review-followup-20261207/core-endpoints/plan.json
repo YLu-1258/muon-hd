@@ -94,11 +94,11 @@
   ],
   "commands": {
     "seed-1/from-mult-0.75": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -143,14 +143,14 @@
       "--lr",
       "0.0017519892",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-1/from-mult-0.75"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-1/from-mult-0.75"
     ],
     "seed-1/from-mult-0.1": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -195,14 +195,14 @@
       "--lr",
       "0.0019595661",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-1/from-mult-0.1"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-1/from-mult-0.1"
     ],
     "seed-2/from-mult-0.75": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -247,14 +247,14 @@
       "--lr",
       "0.0017824907",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.75"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.75"
     ],
     "seed-2/from-mult-0.02": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -299,14 +299,14 @@
       "--lr",
       "0.0019925876",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.02"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.02"
     ],
     "seed-2/from-mult-0.95": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -351,14 +351,14 @@
       "--lr",
       "0.0017395588",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.95"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-2/from-mult-0.95"
     ],
     "seed-3/from-mult-0.75": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -403,14 +403,14 @@
       "--lr",
       "0.0017696104",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-3/from-mult-0.75"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-3/from-mult-0.75"
     ],
     "seed-3/from-mult-0.95": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -455,7 +455,7 @@
       "--lr",
       "0.0017253098",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/core-endpoints/seed-3/from-mult-0.95"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/core-endpoints/seed-3/from-mult-0.95"
     ]
   }
 }

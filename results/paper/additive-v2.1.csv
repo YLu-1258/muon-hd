@@ -1,0 +1,12 @@
+file,task,n,old,v2,added,removed,extracted,sha256
+runs/llama-review-followup-20261207/evaluation/gsm8k-seed-1-additive/gsm8k.jsonl,gsm8k,1319,164,164,0,0,1246,3a068efe8e3e55eff5103e06656c0fdb69a240721c03d0a83fcdc54bb7aa0e26
+runs/llama-review-followup-20261207/evaluation/gsm8k-seed-2-additive/gsm8k.jsonl,gsm8k,1319,173,173,0,0,1172,2e9f22be68b5f7071bc68e2f4f623ae03fb42190172ba2557e11db53735d1e9c
+runs/llama-review-followup-20261207/evaluation/gsm8k-seed-3-additive/gsm8k.jsonl,gsm8k,1319,182,182,0,0,1295,085ba53bd8f7bf2ef1ead979a83b924a54ed3f51b533a5a4f67d4067ee604218
+results/llama-20261208-additive-evaluation/math-0/math.jsonl,math,625,11,0,0,11,13,c06713cda8952b6a66fd2660a0d8a246077a3dfb1ef697542d4ebb91fa4c89d9
+results/llama-20261208-additive-evaluation/math-1/math.jsonl,math,625,12,0,0,12,16,f8cb3655749dfa35898746654355c3836911ae717b7de4ab299151fa32fb3b68
+results/llama-20261208-additive-evaluation/math-2/math.jsonl,math,625,9,1,0,8,12,41d50b7f9c5c78cfb476dbf4f2bdb428aed891a5db6f133a60da078e0416b939
+results/llama-20261208-additive-evaluation/math-3/math.jsonl,math,625,11,1,0,10,8,98e16e8a86d8c591ec96d63132fb55ed30e5fa1a393a9fde1edef5249d0e4c9f
+results/llama-20261208-additive-evaluation/math-4/math.jsonl,math,625,9,0,0,9,11,3021650ecc7e52e0195037cf99358e39f5fa6cb4c1e698b17a010e8a9683a28b
+results/llama-20261208-additive-evaluation/math-5/math.jsonl,math,625,13,1,0,12,4,688f1093e2e5d58e3ff4c37eca16066ea91fd549d82d1b53db6ebf270110c8e7
+results/llama-20261208-additive-evaluation/math-6/math.jsonl,math,625,8,1,0,7,8,4b54966cd8fc59f9534f64aaa1ae48db4690a99d547bab395da236fb7bbfc721
+results/llama-20261208-additive-evaluation/math-7/math.jsonl,math,625,7,1,0,6,12,d9333c80e07531b29b1431967202bf28f6faf52b5a0dfb2207fa86af9b3c3e33

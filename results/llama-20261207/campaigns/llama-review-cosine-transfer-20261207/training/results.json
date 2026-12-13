@@ -1,6 +1,6 @@
 {
   "seed-1/cosine-0.0005": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0005,
@@ -61,7 +61,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
       "lr": 0.0005,
       "beta": 0,
       "granularity": "global",
@@ -78,7 +78,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -105,7 +105,7 @@
     }
   },
   "seed-1/cosine-0.0015": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0015,
@@ -166,7 +166,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015",
       "lr": 0.0015,
       "beta": 0,
       "granularity": "global",
@@ -183,7 +183,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -210,7 +210,7 @@
     }
   },
   "seed-1/cosine-0.001791": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001791,
@@ -271,7 +271,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791",
       "lr": 0.001791,
       "beta": 0,
       "granularity": "global",
@@ -288,7 +288,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -315,7 +315,7 @@
     }
   },
   "seed-1/learn20-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0019971751750187854,
@@ -376,7 +376,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
       "lr": 0.0019971751750187854,
       "beta": 0,
       "granularity": "global",
@@ -393,7 +393,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -420,7 +420,7 @@
     }
   },
   "seed-1/learn20-constant": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0019971751750187854,
@@ -481,7 +481,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
       "lr": 0.0019971751750187854,
       "beta": 0,
       "granularity": "global",
@@ -498,7 +498,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -525,7 +525,7 @@
     }
   },
   "seed-1/learn120-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001751989244839322,
@@ -586,7 +586,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
       "lr": 0.001751989244839322,
       "beta": 0,
       "granularity": "global",
@@ -603,7 +603,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -630,7 +630,7 @@
     }
   },
   "seed-2/cosine-0.0005": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0005,
@@ -691,7 +691,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
       "lr": 0.0005,
       "beta": 0,
       "granularity": "global",
@@ -708,7 +708,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -735,7 +735,7 @@
     }
   },
   "seed-2/cosine-0.0015": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0015,
@@ -796,7 +796,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015",
       "lr": 0.0015,
       "beta": 0,
       "granularity": "global",
@@ -813,7 +813,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -840,7 +840,7 @@
     }
   },
   "seed-2/cosine-0.001791": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001791,
@@ -901,7 +901,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791",
       "lr": 0.001791,
       "beta": 0,
       "granularity": "global",
@@ -918,7 +918,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -945,7 +945,7 @@
     }
   },
   "seed-2/learn20-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001990643612312845,
@@ -1006,7 +1006,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
       "lr": 0.001990643612312845,
       "beta": 0,
       "granularity": "global",
@@ -1023,7 +1023,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1050,7 +1050,7 @@
     }
   },
   "seed-2/learn20-constant": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001990643612312845,
@@ -1111,7 +1111,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
       "lr": 0.001990643612312845,
       "beta": 0,
       "granularity": "global",
@@ -1128,7 +1128,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1155,7 +1155,7 @@
     }
   },
   "seed-2/learn120-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0017824907356128494,
@@ -1216,7 +1216,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
       "lr": 0.0017824907356128494,
       "beta": 0,
       "granularity": "global",
@@ -1233,7 +1233,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1260,7 +1260,7 @@
     }
   },
   "seed-3/cosine-0.0005": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0005,
@@ -1321,7 +1321,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
       "lr": 0.0005,
       "beta": 0,
       "granularity": "global",
@@ -1338,7 +1338,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1365,7 +1365,7 @@
     }
   },
   "seed-3/cosine-0.0015": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0015,
@@ -1426,7 +1426,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015",
       "lr": 0.0015,
       "beta": 0,
       "granularity": "global",
@@ -1443,7 +1443,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1470,7 +1470,7 @@
     }
   },
   "seed-3/cosine-0.001791": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001791,
@@ -1531,7 +1531,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791",
       "lr": 0.001791,
       "beta": 0,
       "granularity": "global",
@@ -1548,7 +1548,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1575,7 +1575,7 @@
     }
   },
   "seed-3/learn20-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0019811671018424497,
@@ -1636,7 +1636,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
       "lr": 0.0019811671018424497,
       "beta": 0,
       "granularity": "global",
@@ -1653,7 +1653,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1680,7 +1680,7 @@
     }
   },
   "seed-3/learn20-constant": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.0019811671018424497,
@@ -1741,7 +1741,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
       "lr": 0.0019811671018424497,
       "beta": 0,
       "granularity": "global",
@@ -1758,7 +1758,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",
@@ -1785,7 +1785,7 @@
     }
   },
   "seed-3/learn120-cosine": {
-    "path": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+    "path": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
     "mode": "fixed",
     "beta": 0,
     "initial_lr": 0.001769610435237549,
@@ -1846,7 +1846,7 @@
     },
     "config": {
       "mode": "fixed",
-      "output": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+      "output": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
       "lr": 0.001769610435237549,
       "beta": 0,
       "granularity": "global",
@@ -1863,7 +1863,7 @@
       "split_seed": 42,
       "val_size": 256,
       "max_length": 1024,
-      "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
       "model_revision": "local",
       "task": "gsm8k",
       "prompt_format": "plain",

@@ -390,11 +390,11 @@
   ],
   "commands": {
     "math/seed-1/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -439,14 +439,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-1/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-1/fixed-selected"
     ],
     "math/seed-2/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -491,14 +491,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-2/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-2/fixed-selected"
     ],
     "math/seed-3/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -543,14 +543,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-3/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-3/fixed-selected"
     ],
     "math/seed-1/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -597,14 +597,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-1/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-1/hd-selected"
     ],
     "math/seed-2/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -651,14 +651,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-2/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-2/hd-selected"
     ],
     "math/seed-3/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -705,14 +705,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-3/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-3/hd-selected"
     ],
     "math/seed-1/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -759,14 +759,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-1/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-1/cosine-0.002"
     ],
     "math/seed-2/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -813,14 +813,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-2/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-2/cosine-0.002"
     ],
     "math/seed-3/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -867,14 +867,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/math/seed-3/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/math/seed-3/cosine-0.002"
     ],
     "mmlu/seed-1/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -919,14 +919,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-1/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-1/fixed-selected"
     ],
     "mmlu/seed-2/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -971,14 +971,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-2/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-2/fixed-selected"
     ],
     "mmlu/seed-3/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1023,14 +1023,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-3/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-3/fixed-selected"
     ],
     "mmlu/seed-1/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1077,14 +1077,14 @@
       "--beta",
       "0.75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-1/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-1/hd-selected"
     ],
     "mmlu/seed-2/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1131,14 +1131,14 @@
       "--beta",
       "0.75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-2/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-2/hd-selected"
     ],
     "mmlu/seed-3/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1185,14 +1185,14 @@
       "--beta",
       "0.75",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-3/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-3/hd-selected"
     ],
     "mmlu/seed-1/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1239,14 +1239,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-1/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-1/cosine-0.002"
     ],
     "mmlu/seed-2/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1293,14 +1293,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-2/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-2/cosine-0.002"
     ],
     "mmlu/seed-3/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1347,14 +1347,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/mmlu/seed-3/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/mmlu/seed-3/cosine-0.002"
     ],
     "race/seed-1/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1399,14 +1399,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-1/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-1/fixed-selected"
     ],
     "race/seed-2/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1451,14 +1451,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-2/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-2/fixed-selected"
     ],
     "race/seed-3/fixed-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1503,14 +1503,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-3/fixed-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-3/fixed-selected"
     ],
     "race/seed-1/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1557,14 +1557,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-1/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-1/hd-selected"
     ],
     "race/seed-2/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1611,14 +1611,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-2/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-2/hd-selected"
     ],
     "race/seed-3/hd-selected": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1665,14 +1665,14 @@
       "--beta",
       "0.95",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-3/hd-selected"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-3/hd-selected"
     ],
     "race/seed-1/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1719,14 +1719,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-1/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-1/cosine-0.002"
     ],
     "race/seed-2/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1773,14 +1773,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-2/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-2/cosine-0.002"
     ],
     "race/seed-3/cosine-0.002": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1827,7 +1827,7 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/cross250/race/seed-3/cosine-0.002"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/cross250/race/seed-3/cosine-0.002"
     ]
   }
 }

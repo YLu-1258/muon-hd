@@ -4,11 +4,11 @@
     "task": "math",
     "gpu": 0,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -22,7 +22,7 @@
       "--shard-index",
       "0",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-0"
+      "results/llama-20261208-additive-evaluation/math-0"
     ]
   },
   {
@@ -30,11 +30,11 @@
     "task": "math",
     "gpu": 1,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -48,7 +48,7 @@
       "--shard-index",
       "1",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-1"
+      "results/llama-20261208-additive-evaluation/math-1"
     ]
   },
   {
@@ -56,11 +56,11 @@
     "task": "math",
     "gpu": 2,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -74,7 +74,7 @@
       "--shard-index",
       "2",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-2"
+      "results/llama-20261208-additive-evaluation/math-2"
     ]
   },
   {
@@ -82,11 +82,11 @@
     "task": "math",
     "gpu": 3,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -100,7 +100,7 @@
       "--shard-index",
       "3",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-3"
+      "results/llama-20261208-additive-evaluation/math-3"
     ]
   },
   {
@@ -108,11 +108,11 @@
     "task": "math",
     "gpu": 4,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -126,7 +126,7 @@
       "--shard-index",
       "4",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-4"
+      "results/llama-20261208-additive-evaluation/math-4"
     ]
   },
   {
@@ -134,11 +134,11 @@
     "task": "math",
     "gpu": 5,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -152,7 +152,7 @@
       "--shard-index",
       "5",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-5"
+      "results/llama-20261208-additive-evaluation/math-5"
     ]
   },
   {
@@ -160,11 +160,11 @@
     "task": "math",
     "gpu": 6,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -178,7 +178,7 @@
       "--shard-index",
       "6",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-6"
+      "results/llama-20261208-additive-evaluation/math-6"
     ]
   },
   {
@@ -186,11 +186,11 @@
     "task": "math",
     "gpu": 7,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.002",
       "--tasks",
       "math",
       "--batch-size",
@@ -204,7 +204,7 @@
       "--shard-index",
       "7",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/math-7"
+      "results/llama-20261208-additive-evaluation/math-7"
     ]
   },
   {
@@ -212,11 +212,11 @@
     "task": "mmlu",
     "gpu": 8,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/mmlu/grid/additive-0.2",
       "--tasks",
       "mmlu",
       "--batch-size",
@@ -230,7 +230,7 @@
       "--shard-index",
       "0",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/mmlu-0"
+      "results/llama-20261208-additive-evaluation/mmlu-0"
     ]
   },
   {
@@ -238,11 +238,11 @@
     "task": "race",
     "gpu": 9,
     "command": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.evaluate",
       "--checkpoint",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/race/grid/additive-0.2",
       "--tasks",
       "race",
       "--batch-size",
@@ -256,7 +256,7 @@
       "--shard-index",
       "0",
       "--output",
-      "/home/smahapatra/muon-hd/results/llama-20261208-additive-evaluation/race-0"
+      "results/llama-20261208-additive-evaluation/race-0"
     ]
   }
 ]

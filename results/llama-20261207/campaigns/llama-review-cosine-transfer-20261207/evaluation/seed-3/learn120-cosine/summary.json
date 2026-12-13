@@ -1,5 +1,5 @@
 {
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "model_revision": "local",
   "dtype": "torch.bfloat16",
   "seed": 17,
@@ -7,7 +7,7 @@
   "batch_size": 16,
   "prompt_format": "plain",
   "max_new_tokens": 512,
-  "checkpoint": "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+  "checkpoint": "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
   "best_checkpoint": {
     "step": 114,
     "validation_loss": 0.6435311436653137

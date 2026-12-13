@@ -1,6 +1,6 @@
 {
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
-  "checkpoint": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
+  "checkpoint": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/short40/gsm8k/grid/fixed-0.0003",
   "sample_seed": 17,
   "sample_rule": "first 64 of sorted 256-question evaluation sample",
   "field_definition": "#### marker and final answer, excluding EOS",

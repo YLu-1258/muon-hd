@@ -22,4 +22,4 @@ CUDA_VISIBLE_DEVICES='' .venv/bin/python -m scripts.launch_submission_batch --pl
 .venv/bin/python -m scripts.launch_submission_batch --run
 ```
 
-The run command also resumes interrupted work. The controller uses an exclusive lock. Live status is recorded in `runs/llama-submission-20261212/status.json`, with 80 total jobs including evaluations that become ready after training.
+The run command also resumes interrupted work. The controller uses an exclusive lock. Live status is recorded in `runs/llama-submission-20261212/status.json`, with 80 jobs in the recorded run. The number of evaluations on a new machine depends on the available matching checkpoints. See the [current reproduction instructions](../../README.md).

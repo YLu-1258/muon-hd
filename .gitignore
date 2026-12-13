@@ -16,3 +16,11 @@ reports/final-github-push/
 reports/monday-20261207/*.pid
 reports/monday-20261207/*.log
 reports/monday-20261207/publisher-status.json
+
+# Local training outputs and the separate Overleaf checkout
+/runs/llama-four-task-*
+/runs/llama-submission-*
+/runs/repro-*/
+/paper/
+/reports/accuracy-v2*/
+/reports/paper-reproduction/

@@ -17,7 +17,7 @@
   "split_seed": 42,
   "val_size": 4,
   "max_length": 1024,
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "model_revision": "main",
   "task": "gsm8k",
   "prompt_format": "auto",

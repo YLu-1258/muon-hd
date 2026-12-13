@@ -13,11 +13,11 @@
   "updated_utc": "2026-12-06T22:57:27Z",
   "commands": {
     "additive-0.006": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -56,14 +56,14 @@
       "--lr",
       "0.006",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.006"
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/additive-0.006"
     ],
     "multiplicative-0.006": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -102,7 +102,7 @@
       "--lr",
       "0.006",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/full250/math/grid/multiplicative-0.006"
+      "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/full250/math/grid/multiplicative-0.006"
     ]
   },
   "failed": [],

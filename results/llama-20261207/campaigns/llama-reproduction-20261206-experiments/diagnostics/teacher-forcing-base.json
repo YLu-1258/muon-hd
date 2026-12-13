@@ -1,5 +1,5 @@
 {
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "checkpoint": null,
   "sample_seed": 17,
   "sample_rule": "first 64 of sorted 256-question evaluation sample",

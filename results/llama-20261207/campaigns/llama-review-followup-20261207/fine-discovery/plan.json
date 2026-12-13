@@ -276,11 +276,11 @@
   ],
   "commands": {
     "gsm8k/reviewer-literal": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -325,14 +325,14 @@
       "--lr",
       "0.001791",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/reviewer-literal"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/gsm8k/reviewer-literal"
     ],
     "gsm8k/replication-beta75-endpoint": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -377,14 +377,14 @@
       "--lr",
       "0.0018013968130296126",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/replication-beta75-endpoint"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/gsm8k/replication-beta75-endpoint"
     ],
     "math/fixed-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -429,14 +429,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.0005"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/fixed-0.0005"
     ],
     "math/fixed-0.001": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -481,14 +481,14 @@
       "--lr",
       "0.001",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.001"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/fixed-0.001"
     ],
     "math/fixed-0.00125": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -533,14 +533,14 @@
       "--lr",
       "0.00125",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.00125"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/fixed-0.00125"
     ],
     "math/fixed-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -585,14 +585,14 @@
       "--lr",
       "0.0015",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.0015"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/fixed-0.0015"
     ],
     "math/fixed-0.00175": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -637,14 +637,14 @@
       "--lr",
       "0.00175",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/fixed-0.00175"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/fixed-0.00175"
     ],
     "mmlu/fixed-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -689,14 +689,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0005"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0005"
     ],
     "mmlu/fixed-0.001": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -741,14 +741,14 @@
       "--lr",
       "0.001",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.001"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.001"
     ],
     "mmlu/fixed-0.00125": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -793,14 +793,14 @@
       "--lr",
       "0.00125",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00125"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00125"
     ],
     "mmlu/fixed-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -845,14 +845,14 @@
       "--lr",
       "0.0015",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0015"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.0015"
     ],
     "mmlu/fixed-0.00175": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -897,14 +897,14 @@
       "--lr",
       "0.00175",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00175"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/fixed-0.00175"
     ],
     "race/fixed-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -949,14 +949,14 @@
       "--lr",
       "0.0005",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.0005"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/fixed-0.0005"
     ],
     "race/fixed-0.001": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1001,14 +1001,14 @@
       "--lr",
       "0.001",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.001"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/fixed-0.001"
     ],
     "race/fixed-0.00125": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1053,14 +1053,14 @@
       "--lr",
       "0.00125",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.00125"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/fixed-0.00125"
     ],
     "race/fixed-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1105,14 +1105,14 @@
       "--lr",
       "0.0015",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.0015"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/fixed-0.0015"
     ],
     "race/fixed-0.00175": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1157,14 +1157,14 @@
       "--lr",
       "0.00175",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/fixed-0.00175"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/fixed-0.00175"
     ],
     "gsm8k/winning-beta-endpoint": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1209,14 +1209,14 @@
       "--lr",
       "0.0019247994",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/gsm8k/winning-beta-endpoint"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/gsm8k/winning-beta-endpoint"
     ],
     "math/winning-beta-endpoint": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1261,14 +1261,14 @@
       "--lr",
       "0.0013076838",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/math/winning-beta-endpoint"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/math/winning-beta-endpoint"
     ],
     "mmlu/winning-beta-endpoint": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1313,14 +1313,14 @@
       "--lr",
       "0.0012554792",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/mmlu/winning-beta-endpoint"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/mmlu/winning-beta-endpoint"
     ],
     "race/winning-beta-endpoint": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1365,7 +1365,7 @@
       "--lr",
       "0.001110254",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-followup-20261207/fine-discovery/race/winning-beta-endpoint"
+      "results/llama-20261207/campaigns/llama-review-followup-20261207/fine-discovery/race/winning-beta-endpoint"
     ]
   }
 }

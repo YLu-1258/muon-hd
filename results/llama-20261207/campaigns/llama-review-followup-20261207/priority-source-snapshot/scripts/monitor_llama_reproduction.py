@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 parser=argparse.ArgumentParser()
-parser.add_argument('--root',type=Path,default=Path('/home/smahapatra/muon-hd/runs/llama-reproduction-20261206-experiments'))
+parser.add_argument('--root',type=Path,default=Path('runs/llama-reproduction-20261206-experiments'))
 root=parser.parse_args().root
 
 

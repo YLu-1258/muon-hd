@@ -1,6 +1,6 @@
 {
   "mode": "fixed",
-  "output": "/data/local/smahapatra/muon-hd/llama-reproduction-20261206-experiments/paired20/math/grid/fixed-0.0003",
+  "output": "results/llama-20261207/campaigns/llama-reproduction-20261206-experiments/paired20/math/grid/fixed-0.0003",
   "lr": 0.0003,
   "beta": 0,
   "granularity": "global",
@@ -14,7 +14,7 @@
   "split_seed": 42,
   "val_size": 48,
   "max_length": 1024,
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "model_revision": "local",
   "task": "math",
   "prompt_format": "auto",

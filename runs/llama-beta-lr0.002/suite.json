@@ -79,8 +79,8 @@
     "global"
   ],
   "references": {
-    "Fixed (beta=0)": "/data/alexl/muon-hd/runs/llama-20261122-202528-711272/fixed-0.002",
-    "Multiplicative beta=0.02": "/data/alexl/muon-hd/runs/llama-20261122-202528-711272/multiplicative-0.002"
+    "Fixed (beta=0)": "runs/llama-20261122-202528-711272/fixed-0.002",
+    "Multiplicative beta=0.02": "runs/llama-20261122-202528-711272/multiplicative-0.002"
   },
   "job_extra": {
     "beta-0.75": [

@@ -273,11 +273,11 @@
   ],
   "commands": {
     "seed-1/cosine-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -324,14 +324,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005"
     ],
     "seed-1/cosine-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -378,14 +378,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0015"
     ],
     "seed-1/cosine-0.001791": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -432,14 +432,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.001791"
     ],
     "seed-1/learn20-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -486,14 +486,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine"
     ],
     "seed-1/learn20-constant": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -540,14 +540,14 @@
       "--schedule",
       "constant",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant"
     ],
     "seed-1/learn120-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -594,14 +594,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine"
     ],
     "seed-2/cosine-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -648,14 +648,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005"
     ],
     "seed-2/cosine-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -702,14 +702,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0015"
     ],
     "seed-2/cosine-0.001791": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -756,14 +756,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.001791"
     ],
     "seed-2/learn20-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -810,14 +810,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine"
     ],
     "seed-2/learn20-constant": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -864,14 +864,14 @@
       "--schedule",
       "constant",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant"
     ],
     "seed-2/learn120-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -918,14 +918,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine"
     ],
     "seed-3/cosine-0.0005": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -972,14 +972,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005"
     ],
     "seed-3/cosine-0.0015": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1026,14 +1026,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0015"
     ],
     "seed-3/cosine-0.001791": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1080,14 +1080,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.001791"
     ],
     "seed-3/learn20-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1134,14 +1134,14 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine"
     ],
     "seed-3/learn20-constant": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1188,14 +1188,14 @@
       "--schedule",
       "constant",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant"
     ],
     "seed-3/learn120-cosine": [
-      "/home/smahapatra/muon-hd/.venv/bin/python",
+      "python",
       "-m",
       "experiments.llama.train",
       "--model",
-      "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+      "Llama-3.2-checkpoints/Llama-3.2-1B",
       "--model-revision",
       "local",
       "--task",
@@ -1242,7 +1242,7 @@
       "--schedule",
       "cosine",
       "--output",
-      "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine"
+      "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine"
     ]
   }
 }

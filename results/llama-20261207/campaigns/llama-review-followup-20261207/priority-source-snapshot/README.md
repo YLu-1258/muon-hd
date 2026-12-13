@@ -9,13 +9,13 @@ The MNIST suite is in `experiments/mnist/`. The three GSM8K experiments share th
 | 3 | Same Llama and data | Additive HD from the same five initial rates |
 | 4 | Same Llama and data | Multiplicative HD from the same five initial rates |
 
-## Run on arti
+## Run locally
 
 From the repo root, use the environment's interpreter directly. The Llama run uses the pinned Hugging Face model snapshot and needs cache access or prior access to the gated model. MNIST downloads its IDX files on first use.
 
 ```bash
-cd /data/alexl/muon-hd
-PY=/data/alexl/miniconda3/env/muonp/bin/python
+cd .
+PY=python
 "$PY" run.py mnist --gpus 1
 "$PY" run.py llama --gpus 1 2 3 4
 ```
@@ -42,10 +42,10 @@ Wait for GPU 4 to become free before using it again.
 Run either suite independently. The launcher prints an absolute run path and a monitor command. Open the monitor in another terminal from the repo root.
 
 ```bash
-"$PY" -m report /absolute/path/to/run --watch
+"$PY" -m report runs/example --watch
 ```
 
-Each suite writes `comparison.png` after its jobs finish. Use `"$PY" -m report /absolute/path/to/run --plot` to regenerate it. Each job writes `config.json`, `metrics.jsonl`, and a status file. Training logs are under `logs/`. Llama's optional `--save-best` saves one full model state dict per job by lowest post-update development loss. Enable it via `--train-args --save-best`.
+Each suite writes `comparison.png` after its jobs finish. Use `"$PY" -m report runs/example --plot` to regenerate it. Each job writes `config.json`, `metrics.jsonl`, and a status file. Training logs are under `logs/`. Llama's optional `--save-best` saves one full model state dict per job by lowest post-update development loss. Enable it via `--train-args --save-best`.
 
 `--modes fixed`, `--modes additive`, and `--modes multiplicative` select individual sweeps. `--rates` takes distinct positive values. Put shared training overrides last, for example `--train-args --steps 120 --eval-every 10 --microbatch 1`. Use `--train-args --granularity matrix` for separate adaptive rates per eligible weight matrix. The default is one shared Muon rate. Every actual rate is recorded, and the plot shows the matrix mean and min–max range when applicable.
 

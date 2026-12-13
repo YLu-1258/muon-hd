@@ -1,12 +1,12 @@
 {
   "seed-1/learn20-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -16,16 +16,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn20-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn20-cosine"
   ],
   "seed-1/learn20-constant": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn20-constant",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -35,16 +35,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn20-constant"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn20-constant"
   ],
   "seed-1/learn120-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/learn120-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -54,16 +54,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn120-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-1/learn120-cosine"
   ],
   "seed-2/learn20-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -73,16 +73,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn20-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn20-cosine"
   ],
   "seed-2/learn20-constant": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn20-constant",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -92,16 +92,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn20-constant"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn20-constant"
   ],
   "seed-2/learn120-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/learn120-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -111,16 +111,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn120-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-2/learn120-cosine"
   ],
   "seed-3/learn20-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -130,16 +130,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn20-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn20-cosine"
   ],
   "seed-3/learn20-constant": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn20-constant",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -149,16 +149,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn20-constant"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn20-constant"
   ],
   "seed-3/learn120-cosine": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/learn120-cosine",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -168,16 +168,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn120-cosine"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-3/learn120-cosine"
   ],
   "seed-1/cosine-grid-selected": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-1/cosine-0.0005",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -187,16 +187,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-1/cosine-grid-selected"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-1/cosine-grid-selected"
   ],
   "seed-2/cosine-grid-selected": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-2/cosine-0.0005",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -206,16 +206,16 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-2/cosine-grid-selected"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-2/cosine-grid-selected"
   ],
   "seed-3/cosine-grid-selected": [
-    "/home/smahapatra/muon-hd/.venv/bin/python",
+    "python",
     "-m",
     "experiments.llama.evaluate",
     "--model",
-    "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+    "Llama-3.2-checkpoints/Llama-3.2-1B",
     "--checkpoint",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/training/seed-3/cosine-0.0005",
     "--tasks",
     "gsm8k",
     "--batch-size",
@@ -225,6 +225,6 @@
     "--prompt-format",
     "plain",
     "--output",
-    "/data/local/smahapatra/muon-hd/llama-review-cosine-transfer-20261207/evaluation/seed-3/cosine-grid-selected"
+    "results/llama-20261207/campaigns/llama-review-cosine-transfer-20261207/evaluation/seed-3/cosine-grid-selected"
   ]
 }

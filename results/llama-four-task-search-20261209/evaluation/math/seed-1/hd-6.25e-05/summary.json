@@ -1,5 +1,5 @@
 {
-  "model": "/home/smahapatra/muon-hd/Llama-3.2-checkpoints/Llama-3.2-1B",
+  "model": "Llama-3.2-checkpoints/Llama-3.2-1B",
   "model_revision": "local",
   "dtype": "torch.bfloat16",
   "seed": 17,
@@ -7,7 +7,7 @@
   "batch_size": 16,
   "prompt_format": "auto",
   "max_new_tokens": 512,
-  "checkpoint": "/data/local/smahapatra/muon-hd/llama-four-task-search-20261209/training/math/seed-1/hd-6.25e-05",
+  "checkpoint": "results/llama-four-task-search-20261209/training/math/seed-1/hd-6.25e-05",
   "best_checkpoint": {
     "step": 70,
     "validation_loss": 0.8623689413070679

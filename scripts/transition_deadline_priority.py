@@ -2,11 +2,12 @@
 import json
 import os
 import signal
+import sys
 import subprocess
 import time
 from pathlib import Path
 
-REPO=Path('/home/smahapatra/muon-hd')
+REPO=Path(__file__).resolve().parents[1]
 ROOT=REPO/'runs/llama-review-followup-20261207'
 COSINE=REPO/'runs/llama-review-cosine-transfer-20261207'
 
@@ -91,7 +92,7 @@ def main():
         if old_monitor and any('monitor_llama_reproduction.py' in s for s in old_monitor['command']):
             os.kill(old_monitor['pid'],signal.SIGTERM)
         with (ROOT/'deadline-monitor.log').open('ab') as log:
-            monitor=subprocess.Popen([str(REPO/'.venv/bin/python'),'scripts/monitor_llama_reproduction.py','--root',str(ROOT.resolve())],
+            monitor=subprocess.Popen([sys.executable,'scripts/monitor_llama_reproduction.py','--root',str(ROOT.resolve())],
                 cwd=REPO,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
         (ROOT/'monitor.pid').write_text(str(monitor.pid)+'\n')
         save('Priority scheduler running; all original experiments retained',state='complete',new_pid=new.pid,monitor_pid=monitor.pid)
