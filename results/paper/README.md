@@ -12,3 +12,17 @@ The paper's remaining follow-up results use `results/llama-submission-20261212/p
 ## Numerical appendix
 
 Run `python -m scripts.build_sweep_appendix` after the main figure script. It writes `reports/paper-reproduction/sweep-appendix.tex` and `results/paper/sweep-runs.csv`. The CSV records each archived campaign entry, including the 51 reused training records in the 240-entry main grid. It is not a count of independent model fits. For the two MNIST executions, the loss columns refer to the test split. The other loss columns refer to validation. Step zero is excluded. One row represents one completed configuration and seed within a campaign. The table generator checks that each included record appears in the appendix. Rates in the CSV are unscaled. The `additive-v2.1.csv` file records the rescored GSM8K additive predictions and eight MATH shards.
+
+## Matched starts
+
+The same `python -m scripts.build_paper_results` command also generates `hd-trajectories.pdf` and `hd-matched.pdf` in the figure directory. The two earlier diagnostics, `low-start.pdf` and `angle-response.pdf`, are retained for comparison. [Figure 1](00-hero.png) is a conceptual illustration. The build verifies hashes of the saved response files against the scoring ledgers and checks that the sampled training indices agree within each task and seed.
+
+Under `reports/paper-reproduction/` open these files:
+
+- `matched-table.csv` gives the manuscript's paired win, direction and tolerance counts by starting rate.
+- `matched-pairs.csv` gives each observation, including the cosine control with the same initial peak and the first validation check within 5% of the reference. Blank times mean the run never reached this threshold.
+- `matched-summary.json` gives the means and counts by task, starting rate and distance from the seven-rate winner. The four starts have equal weight. Relative gaps are computed within each task and seed before averaging. Time overhead uses total update hours. The low-start time reduction uses only pairs where both methods reached the threshold.
+
+The distance is the ratio of the larger rate to the smaller one. Using the fixed sweep winner in hindsight, distance at most 2 gives 23 pairs and distance at least 4 gives 25. We count strict wins in minimum post-update validation loss. These groups differ from the two extremes versus two interior starts. Direction is the sign of the net rate change. Starts equal to the winner are excluded only from direction counts.
+
+The local search is retrospective. Round HD's rate after update 20 to the nearest fixed grid point in log space and take it and its two neighbors. Shift inward at an endpoint to keep three rates. Compare the best of these existing runs to the seven-rate winner. This recovered the winner in 23/24 low-start cases and 0/12 highest-start cases. Deploying the procedure would cost a 20-update prefix plus three full trials. It is not a prospective comparison against a three-trial search. All four starts share one reference per task and seed.
