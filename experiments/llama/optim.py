@@ -22,7 +22,8 @@ class Muon(torch.optim.Optimizer):
         self.signals = {}
 
     @torch.no_grad()
-    def step(self):
+    def step(self, skip_adaptation=False):
+        self.signals = {}
         for group in self.param_groups:
             params = [p for p in group["params"] if p.grad is not None]
             pairs = [
@@ -30,8 +31,8 @@ class Muon(torch.optim.Optimizer):
                 for p in params if "previous" in self.state[p]
             ]
             old_lr = group["lr"]
-            group["lr"] = adapt(old_lr, self.beta, self.mode, pairs)
-            if pairs and self.beta and self.mode != "fixed":
+            group["lr"] = old_lr if skip_adaptation else adapt(old_lr, self.beta, self.mode, pairs)
+            if not skip_adaptation and pairs and self.beta and self.mode != "fixed":
                 signal = ((group["lr"] / old_lr - 1) / self.beta if self.mode == "multiplicative"
                           else (group["lr"] - old_lr) / self.beta)
                 self.signals[group['name']] = dict(kind='cosine' if self.mode == 'multiplicative' else 'dot',

@@ -151,12 +151,19 @@ def train(a, log):
         if a.schedule != "constant" or a.warmup_steps:
             for group in opt.param_groups:
                 group["lr"] = scheduled_rate(a.lr, step, a.steps, a.schedule, a.end_factor, a.warmup_steps)
-        opt.step()
+        # Switch after k completed updates; preserve all optimizer state.
+        switched = getattr(a, "switch_after", None) is not None and step == a.switch_after + 1
+        if switched:
+            for group in opt.param_groups:
+                group["lr"] = a.switch_lr
+        opt.step(skip_adaptation=switched)
         fallback.step()
         if a.device.startswith("cuda"):
             torch.cuda.synchronize(a.device)
         update_seconds += time.monotonic() - start
         row = dict(step=step, train_loss=train_loss, rates=opt.rates(), update_seconds=update_seconds)
+        if switched:
+            row["intervention"] = {"after": a.switch_after, "rate": a.switch_lr}
         if opt.signals:
             row["hypergradient_signal"] = opt.signals
         if a.device.startswith("cuda"):
@@ -205,7 +212,15 @@ def main():
     p.add_argument("--checkpoint-dtype", choices=["float32", "bfloat16"], default="float32")
     p.add_argument("--no-gradient-checkpointing", action="store_true")
     p.add_argument("--smoke", action="store_true")
+    p.add_argument("--switch-after", type=int, help="Number of completed updates before switching")
+    p.add_argument("--switch-lr", type=float, help="Exact Muon rate on the first post-switch update")
     a = p.parse_args()
+    if (a.switch_after is None) != (a.switch_lr is None):
+        p.error("Provide both switch arguments")
+    if a.switch_after is not None and not (0 < a.switch_after < a.steps and
+            math.isfinite(a.switch_lr) and a.switch_lr > 0 and
+            a.schedule == "constant" and not a.warmup_steps):
+        p.error("Switch requires an interior update, positive finite rate and constant schedule without warmup")
     if min(a.steps, a.eval_every, a.batch_size, a.microbatch, a.val_size, a.max_length) < 1:
         p.error("step counts, batch sizes, validation size and context length must be positive")
     if a.train_size is not None and a.train_size < 1:
