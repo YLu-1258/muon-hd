@@ -156,6 +156,10 @@ def train(a, log):
         if switched:
             for group in opt.param_groups:
                 group["lr"] = a.switch_lr
+        if switched and a.reset_muon_momentum:
+            for state in opt.state.values():
+                if "momentum" in state:
+                    state["momentum"].zero_()
         opt.step(skip_adaptation=switched)
         fallback.step()
         if a.device.startswith("cuda"):
@@ -164,6 +168,8 @@ def train(a, log):
         row = dict(step=step, train_loss=train_loss, rates=opt.rates(), update_seconds=update_seconds)
         if switched:
             row["intervention"] = {"after": a.switch_after, "rate": a.switch_lr}
+        if switched and a.reset_muon_momentum:
+            row["muon_momentum_reset"] = True
         if opt.signals:
             row["hypergradient_signal"] = opt.signals
         if a.device.startswith("cuda"):
@@ -214,7 +220,10 @@ def main():
     p.add_argument("--smoke", action="store_true")
     p.add_argument("--switch-after", type=int, help="Number of completed updates before switching")
     p.add_argument("--switch-lr", type=float, help="Exact Muon rate on the first post-switch update")
+    p.add_argument("--reset-muon-momentum", action="store_true")
     a = p.parse_args()
+    if a.reset_muon_momentum and (a.switch_after is None or a.mode != "fixed"):
+        p.error("Momentum reset requires a fixed-mode switch")
     if (a.switch_after is None) != (a.switch_lr is None):
         p.error("Provide both switch arguments")
     if a.switch_after is not None and not (0 < a.switch_after < a.steps and
