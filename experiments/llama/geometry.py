@@ -18,7 +18,7 @@ def main():
     p.add_argument('--gpus', nargs='+', default=['0','1','2','3'])
     p.add_argument('--tasks', nargs='+', choices=['gsm8k','race'], default=['gsm8k','race'])
     p.add_argument('--seeds', nargs='+', type=int, default=[1,2,3])
-    p.add_argument('--modes', nargs='+', choices=['multiplicative','spectral','spectral-exact'], default=['multiplicative','spectral'])
+    p.add_argument('--modes', nargs='+', choices=['multiplicative','spectral','spectral-exact','gain','gain-asymmetric','spectral-asymmetric'], default=['multiplicative','spectral'])
     p.add_argument('--beta', type=float, default=.75)
     p.add_argument('--plan-only', action='store_true')
     a = p.parse_args()

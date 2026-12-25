@@ -11,7 +11,7 @@ class Muon(torch.optim.Optimizer):
     def __init__(self, matrices, lr, mode, beta, granularity):
         if not math.isfinite(lr) or lr <= 0 or not math.isfinite(beta) or beta < 0:
             raise ValueError("Expected positive initial LR and nonnegative finite beta")
-        if mode in ("multiplicative", "spectral", "spectral-exact") and beta >= 1:
+        if mode in ("multiplicative", "spectral", "spectral-exact", "gain", "spectral-asymmetric", "gain-asymmetric", "spectral-diagnostic") and beta >= 1:
             raise ValueError("Multiplicative beta must be below 1")
         groups = (
             [dict(params=[p], name=name) for name, p in matrices]
@@ -21,7 +21,7 @@ class Muon(torch.optim.Optimizer):
         super().__init__(groups, dict(lr=lr))
         self.mode, self.beta = mode, beta
         self.signals = {}
-        self.geometry = mode in ("spectral", "spectral-exact")
+        self.geometry = mode in ("spectral", "spectral-exact", "spectral-asymmetric", "spectral-diagnostic")
 
     @torch.no_grad()
     def step(self, skip_adaptation=False):
@@ -38,14 +38,28 @@ class Muon(torch.optim.Optimizer):
                                  for p in params if "previous" in self.state[p]], self.mode == "spectral-exact")
                 if not all(math.isfinite(v) for v in stats.values()):
                     raise FloatingPointError("Nonfinite spectral statistics")
-                value = max(-1., min(1., stats["spectral_raw"]))
+                if self.mode == "spectral-diagnostic":
+                    exact = signals([(p.grad, self.state[p]["previous"], self.state[p]["previous_exact"])
+                                     for p in params if "previous" in self.state[p]], True)
+                    stats.update({"exact_" + k: v for k, v in exact.items()})
+                raw = stats["spectral_raw"]
+                if self.mode == "spectral-diagnostic" or (self.mode == "spectral-asymmetric" and stats["cosine"] >= 0):
+                    raw = stats["cosine"]
+                value = max(-1., min(1., raw))
                 group["lr"] = old_lr * (1 + self.beta * value)
                 if not math.isfinite(group["lr"]) or group["lr"] <= 0:
                     raise FloatingPointError("Invalid spectral learning rate")
                 self.signals[group["name"]] = dict(kind="spectral", value=value, **stats)
+            elif self.mode in ("gain", "gain-asymmetric") and pairs and self.beta and not skip_adaptation:
+                base = adapt(old_lr, self.beta, "multiplicative", pairs)
+                cosine = (base / old_lr - 1) / self.beta
+                raw = 3 * cosine if self.mode == "gain" or cosine < 0 else cosine
+                value = max(-1., min(1., raw))
+                group["lr"] = old_lr * (1 + self.beta * value)
+                self.signals[group["name"]] = dict(kind=self.mode, value=value, cosine=cosine, raw=raw)
             else:
                 group["lr"] = old_lr if skip_adaptation or self.geometry else adapt(old_lr, self.beta, self.mode, pairs)
-            if not self.geometry and not skip_adaptation and pairs and self.beta and self.mode != "fixed":
+            if not self.geometry and not skip_adaptation and pairs and self.beta and self.mode not in ("fixed", "gain", "gain-asymmetric"):
                 signal = ((group["lr"] / old_lr - 1) / self.beta if self.mode == "multiplicative"
                           else (group["lr"] - old_lr) / self.beta)
                 self.signals[group['name']] = dict(kind='cosine' if self.mode == 'multiplicative' else 'dot',
@@ -64,6 +78,9 @@ class Muon(torch.optim.Optimizer):
                     state["previous"] = direction.float()
                     if self.geometry:
                         state["previous_spectral"] = spectral_norm(state["previous"], self.mode == "spectral-exact")
+
+                    if self.mode == "spectral-diagnostic":
+                        state["previous_exact"] = spectral_norm(state["previous"], True)
 
     def rates(self):
         return {g["name"]: g["lr"] for g in self.param_groups}

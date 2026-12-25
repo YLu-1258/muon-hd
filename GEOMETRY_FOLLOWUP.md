@@ -1,0 +1,6 @@
+# Geometry follow-up
+Overlay on the previously installed muon-geometry patch. Existing modes unchanged. New modes: gain (clip 3*cosine), spectral-asymmetric (spectral only for negative cosine), gain-asymmetric (3x only for negative cosine, optional matched control), spectral-diagnostic (vanilla updates with both exact and approximate norms logged at every adaptive step). All use beta=.75 by default. Exact SVD is expensive; diagnostic is not part of the main campaign.
+
+Run the geometry launcher with --modes gain spectral-asymmetric for 24 runs, or add gain-asymmetric for 36. Use a fresh output directory. Existing pilot data required. Diagnostic: copy a command from the new plan.json, change mode to spectral-diagnostic, steps to 5, eval-every to 5, output to a new directory; use a free GPU (CUDA_VISIBLE_DEVICES=4 if command uses cuda:0). Short diagnostic does not match full-run sampling metadata. Compare spectral_raw to exact_spectral_raw and denominators on identical states; exact norms are not used to update LR.
+
+CPU TinyLM 3-step smoke tests passed for all four new modes. GPU testing pending. Approximate norms can violate exact dual bounds (clipping retained); observed on synthetic rank-one example. Constant gain 3 is prespecified from prior observed median amplification, not tuned on new results.
