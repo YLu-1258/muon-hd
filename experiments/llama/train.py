@@ -188,7 +188,7 @@ def train(a, log):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--mode", choices=["fixed", "additive", "multiplicative"], required=True)
+    p.add_argument("--mode", choices=["fixed", "additive", "multiplicative", "spectral", "spectral-exact"], required=True)
     p.add_argument("--output", required=True)
     p.add_argument("--lr", type=float, required=True)
     p.add_argument("--beta", type=float)
@@ -245,7 +245,7 @@ def main():
     if a.dataset_revision is None:
         a.dataset_revision = "main" if a.model == LLAMA and a.task == "gsm8k" else data.REVISIONS[a.task]
     if a.beta is None:
-        a.beta = {"fixed": 0, "additive": .001, "multiplicative": .02}[a.mode]
+        a.beta = {"fixed": 0, "additive": .001, "multiplicative": .02, "spectral": .75, "spectral-exact": .75}[a.mode]
     log = Log(a.output, dict(vars(a), ns_steps=5, muon_momentum=.95,
                              weight_decay=0, auxiliary_betas=[.9, .95], torch_version=torch.__version__))
     try:
