@@ -2,6 +2,7 @@ import argparse
 import contextlib
 import hashlib
 import math
+import json
 import os
 import platform
 import struct
@@ -35,6 +36,8 @@ def scheduled_rate(initial, step, steps, schedule="constant", end_factor=0.0, wa
         return initial
     start = warmup if warmup else 1
     progress = (step - start) / max(steps - start, 1)
+    if schedule == "exponential":
+        return initial * end_factor ** progress
     decay = 1 - progress if schedule == "linear" else .5 * (1 + math.cos(math.pi * progress))
     return initial * (end_factor + (1 - end_factor) * decay)
 
@@ -122,7 +125,7 @@ def train(a, log):
     matrices = [(n, p) for n, p in model.named_parameters() if p.ndim == 2 and id(p) not in excluded]
     ids = {id(p) for _, p in matrices}
     aux = [p for p in model.parameters() if id(p) not in ids]
-    opt = Muon(matrices, a.lr, a.mode, a.beta, a.granularity)
+    opt = Muon(matrices, a.lr, a.mode, a.beta, a.granularity, getattr(a, "gain", 3.), getattr(a, "randomize_sign", False), a.seed + 100003)
     fallback = torch.optim.AdamW(aux, lr=a.aux_lr, betas=(.9, .95), weight_decay=0)
     rows, split = data.prepare(a, tokenizer)
     log.write("split.json", split)
@@ -138,6 +141,13 @@ def train(a, log):
         return loss_pass(model, rows["validation"], a, pad)
 
     log.record(step=0, validation_loss=validate(), rates=opt.rates())
+    replay = None
+    if getattr(a, "replay", None):
+        replay = [json.loads(line) for line in open(a.replay)]
+        if [r["step"] for r in replay] != list(range(a.steps + 1)):
+            raise ValueError("Replay must cover every update")
+        if any(not math.isfinite(r["rates"]["global"]) or r["rates"]["global"] <= 0 for r in replay):
+            raise ValueError("Invalid replay rate")
     update_seconds = 0.0
     for step in range(1, a.steps + 1):
         if a.device.startswith("cuda"):
@@ -151,6 +161,8 @@ def train(a, log):
         if a.schedule != "constant" or a.warmup_steps:
             for group in opt.param_groups:
                 group["lr"] = scheduled_rate(a.lr, step, a.steps, a.schedule, a.end_factor, a.warmup_steps)
+        if replay is not None:
+            opt.param_groups[0]["lr"] = replay[step]["rates"]["global"]
         # Switch after k completed updates; preserve all optimizer state.
         switched = getattr(a, "switch_after", None) is not None and step == a.switch_after + 1
         if switched:
@@ -192,13 +204,16 @@ def main():
     p.add_argument("--output", required=True)
     p.add_argument("--lr", type=float, required=True)
     p.add_argument("--beta", type=float)
+    p.add_argument("--gain", type=float, default=3.)
+    p.add_argument("--randomize-sign", action="store_true")
+    p.add_argument("--replay")
     p.add_argument("--granularity", choices=["global", "matrix"], default="global")
     p.add_argument("--steps", type=int, default=120)
     p.add_argument("--eval-every", type=int, default=10)
     p.add_argument("--batch-size", type=int, default=128)
     p.add_argument("--microbatch", type=int, default=1)
     p.add_argument("--validation-microbatch", type=int, help="Inference-only microbatch for development loss")
-    p.add_argument("--schedule", choices=["constant", "linear", "cosine"], default="constant")
+    p.add_argument("--schedule", choices=["constant", "linear", "cosine", "exponential"], default="constant")
     p.add_argument("--end-factor", type=float, default=0.0)
     p.add_argument("--warmup-steps", type=int, default=0)
     p.add_argument("--aux-lr", type=float, default=2e-5)
@@ -238,6 +253,12 @@ def main():
         p.error("--validation-microbatch must be positive")
     if not 0 <= a.end_factor <= 1 or not 0 <= a.warmup_steps < a.steps:
         p.error("Require end-factor in [0,1] and warmup-steps in [0,steps)")
+    if a.randomize_sign and a.mode != "spectral-asymmetric":
+        p.error("Randomized signs require spectral-asymmetric")
+    if a.schedule == "exponential" and a.end_factor <= 0:
+        p.error("Exponential schedule requires positive end-factor")
+    if a.replay and (a.mode != "fixed" or a.granularity != "global" or a.schedule != "constant" or a.warmup_steps or a.switch_after is not None):
+        p.error("Replay requires fixed global mode without other schedules")
     if a.mode != "fixed" and (a.schedule != "constant" or a.warmup_steps):
         p.error("External schedules are fixed-mode baselines; do not combine them with HD")
     if a.model_revision is None:

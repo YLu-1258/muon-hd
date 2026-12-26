@@ -1,4 +1,5 @@
 import math
+import random
 
 import torch
 
@@ -8,7 +9,7 @@ from vendor.muon.muon import muon_update
 
 
 class Muon(torch.optim.Optimizer):
-    def __init__(self, matrices, lr, mode, beta, granularity):
+    def __init__(self, matrices, lr, mode, beta, granularity, gain=3., randomize_sign=False, signal_seed=0):
         if not math.isfinite(lr) or lr <= 0 or not math.isfinite(beta) or beta < 0:
             raise ValueError("Expected positive initial LR and nonnegative finite beta")
         if mode in ("multiplicative", "spectral", "spectral-exact", "gain", "spectral-asymmetric", "gain-asymmetric", "spectral-diagnostic") and beta >= 1:
@@ -20,6 +21,11 @@ class Muon(torch.optim.Optimizer):
         )
         super().__init__(groups, dict(lr=lr))
         self.mode, self.beta = mode, beta
+        if not math.isfinite(gain) or gain <= 0:
+            raise ValueError("gain must be positive and finite")
+        self.gain = gain
+        self.randomize_sign = randomize_sign
+        self.signal_rng = random.Random(signal_seed)
         self.signals = {}
         self.geometry = mode in ("spectral", "spectral-exact", "spectral-asymmetric", "spectral-diagnostic")
 
@@ -42,18 +48,19 @@ class Muon(torch.optim.Optimizer):
                     exact = signals([(p.grad, self.state[p]["previous"], self.state[p]["previous_exact"])
                                      for p in params if "previous" in self.state[p]], True)
                     stats.update({"exact_" + k: v for k, v in exact.items()})
-                raw = stats["spectral_raw"]
-                if self.mode == "spectral-diagnostic" or (self.mode == "spectral-asymmetric" and stats["cosine"] >= 0):
-                    raw = stats["cosine"]
+                sign = self.signal_rng.choice((-1, 1)) if self.randomize_sign else (1 if stats["cosine"] >= 0 else -1)
+                raw = sign * abs(stats["spectral_raw"]) if self.randomize_sign else stats["spectral_raw"]
+                if self.mode == "spectral-diagnostic" or (self.mode == "spectral-asymmetric" and sign >= 0):
+                    raw = sign * abs(stats["cosine"])
                 value = max(-1., min(1., raw))
                 group["lr"] = old_lr * (1 + self.beta * value)
                 if not math.isfinite(group["lr"]) or group["lr"] <= 0:
                     raise FloatingPointError("Invalid spectral learning rate")
-                self.signals[group["name"]] = dict(kind="spectral", value=value, **stats)
+                self.signals[group["name"]] = dict(kind="spectral", value=value, raw=raw, feedback_sign=sign, **stats)
             elif self.mode in ("gain", "gain-asymmetric") and pairs and self.beta and not skip_adaptation:
                 base = adapt(old_lr, self.beta, "multiplicative", pairs)
                 cosine = (base / old_lr - 1) / self.beta
-                raw = 3 * cosine if self.mode == "gain" or cosine < 0 else cosine
+                raw = self.gain * cosine if self.mode == "gain" or cosine < 0 else cosine
                 value = max(-1., min(1., raw))
                 group["lr"] = old_lr * (1 + self.beta * value)
                 self.signals[group["name"]] = dict(kind=self.mode, value=value, cosine=cosine, raw=raw)
